@@ -63,13 +63,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/12-Prayers-for-Every-Month-2027-KJV-FREE",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "tomy",
     "image_file": "prayer-journal-2027-v1.png",
     "buffer_image_file": "prayer-journal-2027-v1.jpg",
     "planned_slot_utc": "2026-12-11T14:00:00Z",
     "priority": 4,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0ef47372f2be0305703ee8",
+    "buffer_status": "draft"
   },
   {
     "id": "study-journal-2027-v1",
@@ -135,13 +135,13 @@
     "link_or_substack_draft_id": "substack_draft:227348403",
     "destination_type": "substack",
     "substack_slug_hint": "christian-gift-ideas-for-sister",
-    "image_source": "pending",
+    "image_source": "tomy",
     "image_file": "sister-gift-v2.png",
     "buffer_image_file": "sister-gift-v2.jpg",
     "planned_slot_utc": "2026-12-13T14:00:00Z",
     "priority": 8,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0ef4702a649b4aa975b6f5",
+    "buffer_status": "draft"
   },
   {
     "id": "books-for-men-v2",
@@ -207,13 +207,13 @@
     "link_or_substack_draft_id": "substack_draft:227348463",
     "destination_type": "substack",
     "substack_slug_hint": "prayer-journal-2027",
-    "image_source": "pending",
+    "image_source": "tomy",
     "image_file": "prayer-journal-2027-v2.png",
     "buffer_image_file": "prayer-journal-2027-v2.jpg",
     "planned_slot_utc": "2026-12-15T14:00:00Z",
     "priority": 12,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0ef47678acef949a86420a",
+    "buffer_status": "draft"
   },
   {
     "id": "study-journal-2027-v2",
@@ -333,13 +333,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/The-Quiet-Hour-Guided-Prayer-Journal",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "tomy",
     "image_file": "ask-god-miracle-v1.png",
     "buffer_image_file": "ask-god-miracle-v1.jpg",
     "planned_slot_utc": "2026-12-19T02:00:00Z",
     "priority": 19,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0ef47a78acef949a86433a",
+    "buffer_status": "draft"
   },
   {
     "id": "psalm-91-v1",
@@ -477,13 +477,13 @@
     "link_or_substack_draft_id": "substack_draft:227348294",
     "destination_type": "substack",
     "substack_slug_hint": "ask-god-for-a-miracle",
-    "image_source": "pending",
+    "image_source": "tomy",
     "image_file": "ask-god-miracle-v2.png",
     "buffer_image_file": "ask-god-miracle-v2.jpg",
     "planned_slot_utc": "2026-12-23T02:00:00Z",
     "priority": 27,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0ef47d26548dda8f3041ba",
+    "buffer_status": "draft"
   },
   {
     "id": "psalm-91-v2",
