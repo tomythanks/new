@@ -13,7 +13,8 @@
     "priority": 1,
     "planned_slot_utc": "2026-12-10T02:00:00Z",
     "image_file": "prayer-board-v1.png",
-    "buffer_image_file": "prayer-board-v1.jpg"
+    "buffer_image_file": "prayer-board-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "sister-gift-v1",
@@ -29,7 +30,8 @@
     "priority": 2,
     "planned_slot_utc": "2026-12-10T14:00:00Z",
     "image_file": "sister-gift-v1.png",
-    "buffer_image_file": "sister-gift-v1.jpg"
+    "buffer_image_file": "sister-gift-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "books-for-men-v1",
@@ -40,12 +42,14 @@
     "alt_text": "List of 10 best Christian books for men as a gift guide",
     "board_id": "511580907611703894",
     "board_name": "Christian Gifts Ideas",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:christian-books-for-men",
+    "link_or_substack_draft_id": "substack_draft:227348391",
     "destination_type": "substack",
     "priority": 3,
     "planned_slot_utc": "2026-12-11T02:00:00Z",
     "image_file": "books-for-men-v1.png",
-    "buffer_image_file": "books-for-men-v1.jpg"
+    "buffer_image_file": "books-for-men-v1.jpg",
+    "substack_slug_hint": "christian-books-for-men",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "prayer-journal-2027-v1",
@@ -61,7 +65,8 @@
     "priority": 4,
     "planned_slot_utc": "2026-12-11T14:00:00Z",
     "image_file": "prayer-journal-2027-v1.png",
-    "buffer_image_file": "prayer-journal-2027-v1.jpg"
+    "buffer_image_file": "prayer-journal-2027-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "study-journal-2027-v1",
@@ -77,7 +82,8 @@
     "priority": 5,
     "planned_slot_utc": "2026-12-12T02:00:00Z",
     "image_file": "study-journal-2027-v1.png",
-    "buffer_image_file": "study-journal-2027-v1.jpg"
+    "buffer_image_file": "study-journal-2027-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "reading-guide-v1",
@@ -93,7 +99,8 @@
     "priority": 6,
     "planned_slot_utc": "2026-12-12T14:00:00Z",
     "image_file": "reading-guide-v1.png",
-    "buffer_image_file": "reading-guide-v1.jpg"
+    "buffer_image_file": "reading-guide-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "bible-roadmap-v1",
@@ -109,7 +116,8 @@
     "priority": 7,
     "planned_slot_utc": "2026-12-13T02:00:00Z",
     "image_file": "bible-roadmap-v1.png",
-    "buffer_image_file": "bible-roadmap-v1.jpg"
+    "buffer_image_file": "bible-roadmap-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "sister-gift-v2",
@@ -120,12 +128,14 @@
     "alt_text": "Flat-lay of handmade Christian gifts for a sister: verse jar, handwritten card and memory book",
     "board_id": "511580907611703894",
     "board_name": "Christian Gifts Ideas",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:christian-gift-ideas-for-sister",
+    "link_or_substack_draft_id": "substack_draft:227348403",
     "destination_type": "substack",
     "priority": 2,
     "planned_slot_utc": "2026-12-13T14:00:00Z",
     "image_file": "sister-gift-v2.png",
-    "buffer_image_file": "sister-gift-v2.jpg"
+    "buffer_image_file": "sister-gift-v2.jpg",
+    "substack_slug_hint": "christian-gift-ideas-for-sister",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "books-for-men-v2",
@@ -136,12 +146,14 @@
     "alt_text": "Stack of wrapped and unwrapped hardcover books with a leather Bible, coffee and pine on linen",
     "board_id": "511580907611703894",
     "board_name": "Christian Gifts Ideas",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:christian-books-for-men",
+    "link_or_substack_draft_id": "substack_draft:227348391",
     "destination_type": "substack",
     "priority": 3,
     "planned_slot_utc": "2026-12-14T02:00:00Z",
     "image_file": "books-for-men-v2.png",
-    "buffer_image_file": "books-for-men-v2.jpg"
+    "buffer_image_file": "books-for-men-v2.jpg",
+    "substack_slug_hint": "christian-books-for-men",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "prayer-board-v2",
@@ -152,12 +164,14 @@
     "alt_text": "Infographic listing five steps to make a DIY prayer wall at home",
     "board_id": "511580907611711456",
     "board_name": "Christian Home & Prayer Spaces",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:diy-prayer-board",
+    "link_or_substack_draft_id": "substack_draft:227348417",
     "destination_type": "substack",
     "priority": 1,
     "planned_slot_utc": "2026-12-14T14:00:00Z",
     "image_file": "prayer-board-v2.png",
-    "buffer_image_file": "prayer-board-v2.jpg"
+    "buffer_image_file": "prayer-board-v2.jpg",
+    "substack_slug_hint": "diy-prayer-board",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "verse-cards-v1",
@@ -173,7 +187,8 @@
     "priority": 8,
     "planned_slot_utc": "2026-12-15T02:00:00Z",
     "image_file": "verse-cards-v1.png",
-    "buffer_image_file": "verse-cards-v1.jpg"
+    "buffer_image_file": "verse-cards-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "prayer-journal-2027-v2",
@@ -184,12 +199,14 @@
     "alt_text": "Infographic of the PRAYS prayer journal method with five steps",
     "board_id": "511580907611711058",
     "board_name": "Building a Relationship with God",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:prayer-journal-2027",
+    "link_or_substack_draft_id": "substack_draft:227348463",
     "destination_type": "substack",
     "priority": 4,
     "planned_slot_utc": "2026-12-15T14:00:00Z",
     "image_file": "prayer-journal-2027-v2.png",
-    "buffer_image_file": "prayer-journal-2027-v2.jpg"
+    "buffer_image_file": "prayer-journal-2027-v2.jpg",
+    "substack_slug_hint": "prayer-journal-2027",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "study-journal-2027-v2",
@@ -200,12 +217,14 @@
     "alt_text": "Infographic showing five parts of a Bible study journal page",
     "board_id": "511580907611711058",
     "board_name": "Building a Relationship with God",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:bible-study-reflection-journal-2027",
+    "link_or_substack_draft_id": "substack_draft:227348367",
     "destination_type": "substack",
     "priority": 5,
     "planned_slot_utc": "2026-12-16T02:00:00Z",
     "image_file": "study-journal-2027-v2.png",
-    "buffer_image_file": "study-journal-2027-v2.jpg"
+    "buffer_image_file": "study-journal-2027-v2.jpg",
+    "substack_slug_hint": "bible-study-reflection-journal-2027",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "reading-guide-v2",
@@ -216,12 +235,14 @@
     "alt_text": "Open leather Bible with tabs, highlighters and a notebook on ivory linen with roses and coffee",
     "board_id": "511580907611711058",
     "board_name": "Building a Relationship with God",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:six-ways-to-study-the-bible",
+    "link_or_substack_draft_id": "substack_draft:227348488",
     "destination_type": "substack",
     "priority": 6,
     "planned_slot_utc": "2026-12-16T14:00:00Z",
     "image_file": "reading-guide-v2.png",
-    "buffer_image_file": "reading-guide-v2.jpg"
+    "buffer_image_file": "reading-guide-v2.jpg",
+    "substack_slug_hint": "six-ways-to-study-the-bible",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "bible-roadmap-v2",
@@ -232,12 +253,14 @@
     "alt_text": "Black leather Bible with a folded paper map, compass and roses on ivory linen",
     "board_id": "511580907611714104",
     "board_name": "Books of the Bible",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:bible-roadmap-9-sections",
+    "link_or_substack_draft_id": "substack_draft:227348345",
     "destination_type": "substack",
     "priority": 7,
     "planned_slot_utc": "2026-12-17T02:00:00Z",
     "image_file": "bible-roadmap-v2.png",
-    "buffer_image_file": "bible-roadmap-v2.jpg"
+    "buffer_image_file": "bible-roadmap-v2.jpg",
+    "substack_slug_hint": "bible-roadmap-9-sections",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "ask-god-sign-v1",
@@ -253,7 +276,8 @@
     "priority": 9,
     "planned_slot_utc": "2026-12-17T14:00:00Z",
     "image_file": "ask-god-sign-v1.png",
-    "buffer_image_file": "ask-god-sign-v1.jpg"
+    "buffer_image_file": "ask-god-sign-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "coloring-bookmarks-v1",
@@ -269,7 +293,8 @@
     "priority": 10,
     "planned_slot_utc": "2026-12-18T02:00:00Z",
     "image_file": "coloring-bookmarks-v1.png",
-    "buffer_image_file": "coloring-bookmarks-v1.jpg"
+    "buffer_image_file": "coloring-bookmarks-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "genesis-notes-v1",
@@ -285,7 +310,8 @@
     "priority": 11,
     "planned_slot_utc": "2026-12-18T14:00:00Z",
     "image_file": "genesis-notes-v1.png",
-    "buffer_image_file": "genesis-notes-v1.jpg"
+    "buffer_image_file": "genesis-notes-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "verse-cards-v2",
@@ -296,12 +322,14 @@
     "alt_text": "Infographic of encouraging Bible verses grouped by need for verse cards",
     "board_id": "511580907611700256",
     "board_name": "Bible Verses for Women | Faith Quotes",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:encouraging-bible-verse-cards",
+    "link_or_substack_draft_id": "substack_draft:227348434",
     "destination_type": "substack",
     "priority": 8,
     "planned_slot_utc": "2026-12-19T02:00:00Z",
     "image_file": "verse-cards-v2.png",
-    "buffer_image_file": "verse-cards-v2.jpg"
+    "buffer_image_file": "verse-cards-v2.jpg",
+    "substack_slug_hint": "encouraging-bible-verse-cards",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "ask-god-miracle-v1",
@@ -317,7 +345,8 @@
     "priority": 12,
     "planned_slot_utc": "2026-12-19T14:00:00Z",
     "image_file": "ask-god-miracle-v1.png",
-    "buffer_image_file": "ask-god-miracle-v1.jpg"
+    "buffer_image_file": "ask-god-miracle-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "psalm-91-v1",
@@ -333,7 +362,8 @@
     "priority": 13,
     "planned_slot_utc": "2026-12-20T02:00:00Z",
     "image_file": "psalm-91-v1.png",
-    "buffer_image_file": "psalm-91-v1.jpg"
+    "buffer_image_file": "psalm-91-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "war-room-v1",
@@ -349,7 +379,8 @@
     "priority": 14,
     "planned_slot_utc": "2026-12-20T14:00:00Z",
     "image_file": "war-room-v1.png",
-    "buffer_image_file": "war-room-v1.jpg"
+    "buffer_image_file": "war-room-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "ask-god-sign-v2",
@@ -360,12 +391,14 @@
     "alt_text": "Infographic listing five ways God guides you, with Bible verses for guidance",
     "board_id": "511580907611700256",
     "board_name": "Bible Verses for Women | Faith Quotes",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:ask-god-for-a-sign",
+    "link_or_substack_draft_id": "substack_draft:227348312",
     "destination_type": "substack",
     "priority": 9,
     "planned_slot_utc": "2026-12-21T02:00:00Z",
     "image_file": "ask-god-sign-v2.png",
-    "buffer_image_file": "ask-god-sign-v2.jpg"
+    "buffer_image_file": "ask-god-sign-v2.jpg",
+    "substack_slug_hint": "ask-god-for-a-sign",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "color-code-v1",
@@ -381,7 +414,8 @@
     "priority": 15,
     "planned_slot_utc": "2026-12-21T14:00:00Z",
     "image_file": "color-code-v1.png",
-    "buffer_image_file": "color-code-v1.jpg"
+    "buffer_image_file": "color-code-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "trust-seasons-v1",
@@ -397,7 +431,8 @@
     "priority": 16,
     "planned_slot_utc": "2026-12-22T02:00:00Z",
     "image_file": "trust-seasons-v1.png",
-    "buffer_image_file": "trust-seasons-v1.jpg"
+    "buffer_image_file": "trust-seasons-v1.jpg",
+    "buffer_mode": "schedule if a slot is free, else draft"
   },
   {
     "id": "coloring-bookmarks-v2",
@@ -408,12 +443,14 @@
     "alt_text": "Handmade coloring bookmarks with ribbon tassels, colored pencils and a Bible on linen",
     "board_id": "511580907611698075",
     "board_name": "Free Bible Verse Coloring Pages",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:bible-verse-coloring-bookmarks",
+    "link_or_substack_draft_id": "substack_draft:227348381",
     "destination_type": "substack",
     "priority": 10,
     "planned_slot_utc": "2026-12-22T14:00:00Z",
     "image_file": "coloring-bookmarks-v2.png",
-    "buffer_image_file": "coloring-bookmarks-v2.jpg"
+    "buffer_image_file": "coloring-bookmarks-v2.jpg",
+    "substack_slug_hint": "bible-verse-coloring-bookmarks",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "genesis-notes-v2",
@@ -424,12 +461,14 @@
     "alt_text": "Infographic of the book of Genesis in five parts with chapter ranges",
     "board_id": "511580907611714104",
     "board_name": "Books of the Bible",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:genesis-study-notes",
+    "link_or_substack_draft_id": "substack_draft:227348447",
     "destination_type": "substack",
     "priority": 11,
     "planned_slot_utc": "2026-12-23T02:00:00Z",
     "image_file": "genesis-notes-v2.png",
-    "buffer_image_file": "genesis-notes-v2.jpg"
+    "buffer_image_file": "genesis-notes-v2.jpg",
+    "substack_slug_hint": "genesis-study-notes",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "ask-god-miracle-v2",
@@ -440,12 +479,14 @@
     "alt_text": "Lit candle beside an open Bible and white roses in soft evening light on linen",
     "board_id": "511580907611719063",
     "board_name": "Prayers for Anxiety & Peace",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:ask-god-for-a-miracle",
+    "link_or_substack_draft_id": "substack_draft:227348294",
     "destination_type": "substack",
     "priority": 12,
     "planned_slot_utc": "2026-12-23T14:00:00Z",
     "image_file": "ask-god-miracle-v2.png",
-    "buffer_image_file": "ask-god-miracle-v2.jpg"
+    "buffer_image_file": "ask-god-miracle-v2.jpg",
+    "substack_slug_hint": "ask-god-for-a-miracle",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "psalm-91-v2",
@@ -456,12 +497,14 @@
     "alt_text": "Infographic of Psalm 91 broken into four parts with verse ranges",
     "board_id": "511580907611700256",
     "board_name": "Bible Verses for Women | Faith Quotes",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:psalm-91-study-notes",
+    "link_or_substack_draft_id": "substack_draft:227348470",
     "destination_type": "substack",
     "priority": 13,
     "planned_slot_utc": "2026-12-24T02:00:00Z",
     "image_file": "psalm-91-v2.png",
-    "buffer_image_file": "psalm-91-v2.jpg"
+    "buffer_image_file": "psalm-91-v2.jpg",
+    "substack_slug_hint": "psalm-91-study-notes",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "war-room-v2",
@@ -472,12 +515,14 @@
     "alt_text": "Cozy prayer closet corner with a cushion, Bible, candle and blank cards pinned to the wall",
     "board_id": "511580907611711456",
     "board_name": "Christian Home & Prayer Spaces",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:war-room-biblical-truths",
+    "link_or_substack_draft_id": "substack_draft:227348521",
     "destination_type": "substack",
     "priority": 14,
     "planned_slot_utc": "2026-12-24T14:00:00Z",
     "image_file": "war-room-v2.png",
-    "buffer_image_file": "war-room-v2.jpg"
+    "buffer_image_file": "war-room-v2.jpg",
+    "substack_slug_hint": "war-room-biblical-truths",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "color-code-v2",
@@ -488,12 +533,14 @@
     "alt_text": "Infographic of a seven-color Bible journaling highlighting code",
     "board_id": "511580907611711058",
     "board_name": "Building a Relationship with God",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:bible-journaling-color-code",
+    "link_or_substack_draft_id": "substack_draft:227348325",
     "destination_type": "substack",
     "priority": 15,
     "planned_slot_utc": "2026-12-25T02:00:00Z",
     "image_file": "color-code-v2.png",
-    "buffer_image_file": "color-code-v2.jpg"
+    "buffer_image_file": "color-code-v2.jpg",
+    "substack_slug_hint": "bible-journaling-color-code",
+    "buffer_mode": "draft (waiting for Substack publish)"
   },
   {
     "id": "trust-seasons-v2",
@@ -504,11 +551,13 @@
     "alt_text": "Infographic of five seasons of life with a verse about trusting God",
     "board_id": "511580907611700256",
     "board_name": "Bible Verses for Women | Faith Quotes",
-    "link_or_substack_draft_id": "SUBSTACK_DRAFT:trust-god-in-every-season",
+    "link_or_substack_draft_id": "substack_draft:227348500",
     "destination_type": "substack",
     "priority": 16,
     "planned_slot_utc": "2026-12-25T14:00:00Z",
     "image_file": "trust-seasons-v2.png",
-    "buffer_image_file": "trust-seasons-v2.jpg"
+    "buffer_image_file": "trust-seasons-v2.jpg",
+    "substack_slug_hint": "trust-god-in-every-season",
+    "buffer_mode": "draft (waiting for Substack publish)"
   }
 ]
