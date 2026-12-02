@@ -255,7 +255,8 @@
     "planned_slot_utc": "2026-12-16T14:00:00Z",
     "priority": 14,
     "buffer_post_id": "6b0f979cf77e1a4f4aab2658",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/6-ways-to-study-the-bible-a-simple"
   },
   {
     "id": "bible-roadmap-v2",
@@ -513,7 +514,8 @@
     "planned_slot_utc": "2026-12-23T14:00:00Z",
     "priority": 28,
     "buffer_post_id": "6b0f97ab4d8d8b8a735f80e7",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/psalm-91-study-notes-a-verse-by-verse"
   },
   {
     "id": "war-room-v2",
