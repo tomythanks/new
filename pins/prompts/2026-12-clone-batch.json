@@ -33,7 +33,7 @@
     "planned_slot_utc": "2026-12-10T14:00:00Z",
     "priority": 2,
     "buffer_post_id": "6b0ef31f26548dda8f2f711d",
-    "buffer_status": "draft"
+    "buffer_status": "scheduled"
   },
   {
     "id": "books-for-men-v1",
@@ -51,7 +51,8 @@
     "planned_slot_utc": "2026-12-11T02:00:00Z",
     "priority": 3,
     "buffer_post_id": "6b0eea0081f82481810e8466",
-    "buffer_status": "draft"
+    "buffer_status": "scheduled",
+    "link_live": "https://pathoftheheartusa.substack.com/p/10-christian-books-for-men-a-gift"
   },
   {
     "id": "prayer-journal-2027-v1",
@@ -99,13 +100,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/2027-KJV-Chronological-Bible-Reading-Plan-FREE",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending-fix",
+    "image_source": "tomy (Claude corrected subline/badge)",
     "image_file": "reading-guide-v1.png",
     "buffer_image_file": "reading-guide-v1.jpg",
     "planned_slot_utc": "2026-12-12T14:00:00Z",
     "priority": 6,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97955cc14d2c86c22afe",
+    "buffer_status": "draft"
   },
   {
     "id": "bible-roadmap-v1",
@@ -117,13 +118,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/Grace-Days-KJV-Bible-Reading-Plan",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "claude (rendered with real Gumroad cover)",
     "image_file": "bible-roadmap-v1.png",
     "buffer_image_file": "bible-roadmap-v1.jpg",
     "planned_slot_utc": "2026-12-13T02:00:00Z",
     "priority": 7,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97984d8d8b8a735f7c59",
+    "buffer_status": "draft"
   },
   {
     "id": "sister-gift-v2",
@@ -141,7 +142,8 @@
     "planned_slot_utc": "2026-12-13T14:00:00Z",
     "priority": 8,
     "buffer_post_id": "6b0ef4702a649b4aa975b6f5",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/christian-gift-ideas-for-your-sister"
   },
   {
     "id": "books-for-men-v2",
@@ -159,7 +161,8 @@
     "planned_slot_utc": "2026-12-14T02:00:00Z",
     "priority": 9,
     "buffer_post_id": "6b0eea0369fcab047acc7ff2",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/10-christian-books-for-men-a-gift"
   },
   {
     "id": "prayer-board-v2",
@@ -177,7 +180,8 @@
     "planned_slot_utc": "2026-12-14T14:00:00Z",
     "priority": 10,
     "buffer_post_id": "6b0ef0a826548dda8f2e0db3",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-make-a-prayer-board-a-simple"
   },
   {
     "id": "verse-cards-v1",
@@ -213,7 +217,8 @@
     "planned_slot_utc": "2026-12-15T14:00:00Z",
     "priority": 12,
     "buffer_post_id": "6b0ef47678acef949a86420a",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-start-a-prayer-journal-for"
   },
   {
     "id": "study-journal-2027-v2",
@@ -231,7 +236,8 @@
     "planned_slot_utc": "2026-12-16T02:00:00Z",
     "priority": 13,
     "buffer_post_id": "6b0ef33c72f2be03056f8edb",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-keep-a-bible-study-and-reflection"
   },
   {
     "id": "reading-guide-v2",
@@ -248,8 +254,8 @@
     "buffer_image_file": "reading-guide-v2.jpg",
     "planned_slot_utc": "2026-12-16T14:00:00Z",
     "priority": 14,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f979cf77e1a4f4aab2658",
+    "buffer_status": "draft"
   },
   {
     "id": "bible-roadmap-v2",
@@ -267,7 +273,8 @@
     "planned_slot_utc": "2026-12-17T02:00:00Z",
     "priority": 15,
     "buffer_post_id": "6b0eea0681f82481810e86a4",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/the-bible-roadmap-the-9-sections"
   },
   {
     "id": "ask-god-sign-v1",
@@ -321,7 +328,8 @@
     "planned_slot_utc": "2026-12-18T14:00:00Z",
     "priority": 18,
     "buffer_post_id": "6b0eea0981f82481810e87fe",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/15-encouraging-kjv-bible-verses-to"
   },
   {
     "id": "ask-god-miracle-v1",
@@ -351,13 +359,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/free-psalm-91-study-notes-printable",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending-fix",
+    "image_source": "tomy (Claude corrected subline/badge)",
     "image_file": "psalm-91-v1.png",
     "buffer_image_file": "psalm-91-v1.jpg",
     "planned_slot_utc": "2026-12-19T14:00:00Z",
     "priority": 20,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f979ec64318af5266618f",
+    "buffer_status": "draft"
   },
   {
     "id": "war-room-v1",
@@ -369,13 +377,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/Prayer-Board-Kit-KJV",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "claude (rendered with real Gumroad cover)",
     "image_file": "war-room-v1.png",
     "buffer_image_file": "war-room-v1.jpg",
     "planned_slot_utc": "2026-12-20T02:00:00Z",
     "priority": 21,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97a1667b9591ec0a3d3e",
+    "buffer_status": "draft"
   },
   {
     "id": "ask-god-sign-v2",
@@ -393,7 +401,8 @@
     "planned_slot_utc": "2026-12-20T14:00:00Z",
     "priority": 22,
     "buffer_post_id": "6b0eea0d69fcab047acc8585",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-ask-god-for-a-sign-12-kjv"
   },
   {
     "id": "color-code-v1",
@@ -405,13 +414,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/Bible-Journaling-Color-Code-FREE",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "claude (rendered with real Gumroad cover)",
     "image_file": "color-code-v1.png",
     "buffer_image_file": "color-code-v1.jpg",
     "planned_slot_utc": "2026-12-21T02:00:00Z",
     "priority": 23,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97a5f77e1a4f4aab27f2",
+    "buffer_status": "draft"
   },
   {
     "id": "trust-seasons-v1",
@@ -423,13 +432,13 @@
     "link_or_substack_draft_id": "https://pathoftheheart.gumroad.com/l/7-Heart-Check-Cards",
     "destination_type": "gumroad",
     "substack_slug_hint": null,
-    "image_source": "pending",
+    "image_source": "claude (rendered with real Gumroad cover)",
     "image_file": "trust-seasons-v1.png",
     "buffer_image_file": "trust-seasons-v1.jpg",
     "planned_slot_utc": "2026-12-21T14:00:00Z",
     "priority": 24,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97a8a547c92df83bfa8e",
+    "buffer_status": "draft"
   },
   {
     "id": "coloring-bookmarks-v2",
@@ -447,7 +456,8 @@
     "planned_slot_utc": "2026-12-22T02:00:00Z",
     "priority": 25,
     "buffer_post_id": "6b0eea130d7293102dbaeafe",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-make-bible-verse-coloring"
   },
   {
     "id": "genesis-notes-v2",
@@ -465,7 +475,8 @@
     "planned_slot_utc": "2026-12-22T14:00:00Z",
     "priority": 26,
     "buffer_post_id": "6b0ef0b326548dda8f2e1db2",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/book-of-genesis-study-notes-for-beginners"
   },
   {
     "id": "ask-god-miracle-v2",
@@ -483,7 +494,8 @@
     "planned_slot_utc": "2026-12-23T02:00:00Z",
     "priority": 27,
     "buffer_post_id": "6b0ef47d26548dda8f3041ba",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/how-to-ask-god-for-a-miracle-kjv"
   },
   {
     "id": "psalm-91-v2",
@@ -500,8 +512,8 @@
     "buffer_image_file": "psalm-91-v2.jpg",
     "planned_slot_utc": "2026-12-23T14:00:00Z",
     "priority": 28,
-    "buffer_post_id": null,
-    "buffer_status": "waiting for image"
+    "buffer_post_id": "6b0f97ab4d8d8b8a735f80e7",
+    "buffer_status": "draft"
   },
   {
     "id": "war-room-v2",
@@ -519,7 +531,8 @@
     "planned_slot_utc": "2026-12-24T02:00:00Z",
     "priority": 29,
     "buffer_post_id": "6b0eea1c570f67d1beb04d2e",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/10-biblical-truths-to-remember-in"
   },
   {
     "id": "color-code-v2",
@@ -537,7 +550,8 @@
     "planned_slot_utc": "2026-12-24T14:00:00Z",
     "priority": 30,
     "buffer_post_id": "6b0eea22570f67d1beb04f88",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/bible-journaling-color-code-a-simple"
   },
   {
     "id": "trust-seasons-v2",
@@ -555,7 +569,8 @@
     "planned_slot_utc": "2026-12-25T02:00:00Z",
     "priority": 31,
     "buffer_post_id": "6b0eea2b69fcab047acc9827",
-    "buffer_status": "draft"
+    "buffer_status": "draft",
+    "link_live": "https://pathoftheheartusa.substack.com/p/trust-god-in-every-season-kjv-verses"
   },
   {
     "id": "coloring-bookmarks-v1",
