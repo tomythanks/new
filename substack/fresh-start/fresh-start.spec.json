@@ -1,0 +1,44 @@
+{
+  "slug": "fresh-start",
+  "theme": "fresh start new year hope mercy morning light",
+  "backgrounds": {
+    "left": "auto",
+    "garland": "auto"
+  },
+  "title": {
+    "small": "Prayer for a",
+    "big": "Fresh Start"
+  },
+  "ref": "Lamentations 3:22-23",
+  "greeting": "Heavenly Father,",
+  "prayer": [
+    "You are faithful, Lord. Every morning You meet me with mercy I did not earn.",
+    "This year I made promises I did not keep, and I carried things You asked me to lay down. Forgive me.",
+    "“It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.” Give me a fresh start, one day at a time.",
+    "I give You the old year, with its regrets and its unfinished plans.",
+    "“Behold, I will do a new thing.” Quiet my heart, and let me begin again with You."
+  ],
+  "closing": "In Jesus’ name, Amen.",
+  "short": {
+    "kicker": "A 1-Minute",
+    "text": "Heavenly Father, I give You this old year and all it held. “They are new every morning: great is thy faithfulness.” Help me begin again with You, one morning at a time. In Jesus’ name, Amen.",
+    "ref": "Lamentations 3:23 KJV",
+    "cta_title": "FREE: January 2027 Scripture Plan",
+    "cta_sub": "31 KJV verses to write by hand, large print"
+  },
+  "large": {
+    "verse": "It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+    "ref": "Lamentations 3:22-23 KJV",
+    "product": "Hide It in My Heart",
+    "product_sub": "2027 KJV Scripture Writing Plan, one verse a day"
+  },
+  "cover": {
+    "small": "A Prayer for a",
+    "big": "Fresh Start",
+    "line": "“They are new every morning: great is thy faithfulness.” Lamentations 3:23"
+  },
+  "links": {
+    "free": "https://pathoftheheart.gumroad.com/l/free-january-2027-kjv-scripture-writing-plan",
+    "paid": "https://pathoftheheart.gumroad.com/l/hide-it-in-my-heart-2027-kjv-scripture-writing-plan"
+  }
+}
