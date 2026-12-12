@@ -1,0 +1,122 @@
+{
+  "slug": "christian-books-for-dads",
+  "folder": "dads",
+  "audience": "men",
+  "keyword": "christian books for dads",
+  "theme": {
+    "bg": "#E8E1D6",
+    "main": "#1F2D44",
+    "accent": "#B4562A",
+    "edge": "#D6CAB6",
+    "ink": "#282828",
+    "grey": "#5A5A5A"
+  },
+  "hook": {
+    "l1": "9 CHRISTIAN",
+    "big": "BOOKS",
+    "l3": "EVERY DAD",
+    "banner": "SHOULD READ"
+  },
+  "header": "BOOKS EVERY DAD SHOULD READ",
+  "end": {
+    "l1": "CHRISTIAN BOOKS",
+    "l3": "FOR DADS"
+  },
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-dads-and-grandpas",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Shopping for Dad? Nine Christian books every dad should read.",
+  "cta": {
+    "save": "Save this list for Father's Day & birthdays",
+    "links": "Full list + links:",
+    "vo": "Save this list for Father's Day and birthdays. Links are in the description."
+  },
+  "books": [
+    {
+      "n": 1,
+      "isbn": "1589973097",
+      "title": "Raising a Modern-Day Knight",
+      "author": "Robert Lewis",
+      "reason": "A dad's plan for raising a son",
+      "vo": "Number one, Raising a Modern-Day Knight, for raising a son."
+    },
+    {
+      "n": 2,
+      "isbn": "1414318022",
+      "title": "Quiet Strength",
+      "author": "Tony Dungy",
+      "reason": "Faith and family from a Super Bowl coach",
+      "vo": "Two, Quiet Strength, by Super Bowl-winning coach Tony Dungy."
+    },
+    {
+      "n": 3,
+      "isbn": "1621576434",
+      "title": "Strong Fathers, Strong Daughters",
+      "author": "Meg Meeker",
+      "reason": "Why his daughter needs him so much",
+      "vo": "Three, Strong Fathers, Strong Daughters, for every girl's dad."
+    },
+    {
+      "n": 4,
+      "isbn": "1414391331",
+      "title": "Bringing Up Boys",
+      "author": "James Dobson",
+      "reason": "The well-known classic on raising sons",
+      "vo": "Four, Bringing Up Boys, the classic on raising sons."
+    },
+    {
+      "n": 5,
+      "isbn": "1628622776",
+      "title": "30 Ways a Father Can Bless His Children",
+      "author": "John Trent",
+      "reason": "Short, practical, easy to finish",
+      "vo": "Five, Thirty Ways a Father Can Bless His Children, short and practical."
+    },
+    {
+      "n": 6,
+      "isbn": "1576737268",
+      "title": "Finishing Strong",
+      "author": "Steve Farrar",
+      "reason": "Going the distance for his family",
+      "vo": "Six, Finishing Strong, on going the distance."
+    },
+    {
+      "n": 7,
+      "isbn": "0764231294",
+      "title": "Discipling Your Grandchildren",
+      "author": "Josh Mulvihill",
+      "reason": "Simple ways to pass on his faith",
+      "vo": "Seven, Discipling Your Grandchildren, to pass on his faith."
+    },
+    {
+      "n": 8,
+      "isbn": "0764231316",
+      "title": "Long-Distance Grandparenting",
+      "author": "Wayne Rice",
+      "reason": "For grandpas who live far away",
+      "vo": "Eight, Long-Distance Grandparenting, for grandpas far away."
+    },
+    {
+      "n": 9,
+      "isbn": "0834120372",
+      "title": "The Power of a Godly Grandparent",
+      "author": "Stephen & Janet Bly",
+      "reason": "Leaving a spiritual legacy",
+      "vo": "Nine, The Power of a Godly Grandparent, on leaving a legacy."
+    }
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books Every Dad Should Read #shorts",
+      "description": "Shopping for the dad, husband or grandpa who says he needs nothing? These 9 Christian books for dads make thoughtful gifts for Father's Day, birthdays and Christmas.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianbooks #booksforfathers #fathersday #christiandad #giftsforgrandpa"
+    },
+    "pinterest": {
+      "title": "9 Christian Books for Dads: Father's Day Christian Books & Gifts",
+      "description": "Christian books for dads and grandpas, picked for the women shopping for them. Gifts for a Christian dad for Father's Day, birthdays and Christmas: Quiet Strength, Raising a Modern-Day Knight, Strong Fathers Strong Daughters and more. Tap for the full list of books for fathers and Christian books for grandpas. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Men"
+    },
+    "substack_note": "9 Christian books every dad should read, in 20 seconds. Save it for Father's Day, birthdays and the grandpa who says he needs nothing.\n\nFull list with links: {list_url}"
+  }
+}
