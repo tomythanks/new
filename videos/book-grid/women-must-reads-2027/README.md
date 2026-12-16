@@ -10,4 +10,4 @@ List = pin `pins/books-for-women/A1.jpg` + Substack post https://pathoftheheartu
 - `sheets/`: one frame per second, 6 frames per sheet, red lines = safe area (top 150 / bottom 300 px)
 - `covers/`: manual cover (#5 Stepping Heavenward)
 - `source/`: Remotion source + build scripts (includes fixes: christianbook SKU with letters, s16 before AAC so peaks stay under -1 dB, music key/tempo per list)
-- Theme: women's palette (plum #6E4256, gold #9C7C3E, ivory #FBF7F0) on the men's pin layout.
+- Theme: same navy/rust/beige as the Dads video (Tomy, 2026-12-16).
