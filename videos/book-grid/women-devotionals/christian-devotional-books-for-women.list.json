@@ -1,0 +1,55 @@
+{
+  "slug": "christian-devotional-books-for-women",
+  "folder": "women-devotionals",
+  "audience": "women",
+  "keyword": "christian devotional books for women, best devotionals 2027",
+  "pin": "tomythanks/new pins/christian-books-devotionals-teens/christian-books-for-women-devotionals-pin1-v2.jpg",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "F major (C +5)", "transpose": 5, "bpm_a": 96, "bpm_b": 88},
+  "hook": {"l1": "CHRISTIAN", "big": "DEVOTIONALS", "l3": "FOR WOMEN", "banner": "START IN JANUARY"},
+  "header": "ONE PAGE A DAY IN 2027",
+  "end": {"l1": "DEVOTIONALS", "l3": "FOR HER"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-devotionals",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Starting a morning habit in January? Nine devotionals for women, one page a day.",
+  "cta": {
+    "save": "Save this for your January mornings",
+    "links": "Full list + links:",
+    "vo": "Pick one and keep it by the coffee. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1627078770", "title": "My Utmost for His Highest", "author": "Oswald Chambers",
+     "reason": "One short reading for every day", "vo": "Number one, My Utmost for His Highest, the classic."},
+    {"n": 2, "isbn": "0800722523", "title": "Each New Day", "author": "Corrie ten Boom",
+     "reason": "365 reflections from Corrie's own life", "vo": "Two, Each New Day, from Corrie ten Boom's own life."},
+    {"n": 3, "isbn": "0849996201", "title": "Hope for Each Day", "author": "Billy Graham",
+     "reason": "Read one page, then stop and think", "vo": "Three, Hope for Each Day, small and simple."},
+    {"n": 4, "isbn": "0310346770", "title": "A Spectacle of Glory", "author": "Joni Eareckson Tada",
+     "reason": "Daily readings from a life in a wheelchair", "vo": "Four, A Spectacle of Glory, by Joni Eareckson Tada."},
+    {"n": 5, "isbn": "0785206787", "title": "Beside Still Waters", "author": "Charles Spurgeon",
+     "reason": "Reach for this one on hard days", "vo": "Five, Beside Still Waters, for a hard day."},
+    {"n": 6, "isbn": "1400310296", "title": "Embraced", "author": "Lysa TerKeurst",
+     "reason": "Only 100 devotions, the easiest start", "vo": "Six, Embraced. New to devotionals? Start here."},
+    {"n": 7, "isbn": "0310451892", "title": "Fixing My Eyes on Jesus", "author": "Anne Graham Lotz",
+     "reason": "A lovely gift for a Bible reader", "vo": "Seven, Fixing My Eyes on Jesus, a lovely gift."},
+    {"n": 8, "isbn": "1400278023", "title": "Seeking His Face", "author": "Charles Stanley",
+     "reason": "A few quiet minutes each morning", "vo": "Eight, Seeking His Face, for quiet mornings."},
+    {"n": 9, "isbn": "1965859828", "title": "Walking in Grace 2027", "author": "Guideposts",
+     "reason": "Daily devotions dated for the new year", "vo": "Nine, Walking in Grace, dated for twenty twenty-seven."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Devotional Books for Women to Start in 2027 #shorts",
+      "description": "Want to start a morning habit with God in January? These 9 Christian devotional books for women give you one page a day: classics like My Utmost for His Highest, gentle starts like Embraced, and Walking in Grace 2027. Pick one and keep it by the coffee.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christiandevotional #christianwomen #devotionals2027 #newyear #christianbooks"
+    },
+    "pinterest": {
+      "title": "Christian Devotional Books for Women: 9 Best Devotionals for 2027",
+      "description": "Christian devotional books for women to start in January: the best devotionals for 2027, one page a day. My Utmost for His Highest, Each New Day by Corrie ten Boom, Embraced, Beside Still Waters, Walking in Grace 2027 and more. Tap for the full list of daily devotionals for women. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine devotionals for women, one page a day, in 20 seconds. New to the habit? Start with Embraced: only 100 devotions.\n\nFull list with links: {list_url}"
+  }
+}
