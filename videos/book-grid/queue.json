@@ -1,5 +1,5 @@
 {
- "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts).",
+ "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts). Theme for every list: Dads navy/rust/beige (Tomy, 2026-12-16).",
  "statuses": "todo | review | blocked | done",
  "items": [
   {
@@ -17,10 +17,35 @@
    "keywords": "christian books for women, christian books to read in 2027",
    "season": "New Year 2027 reading list",
    "suggested_date": "2026-12-26",
-   "status": "review",
+   "status": "done",
    "slug": "christian-books-for-women-2027",
    "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-2027",
-   "built": "2026-12-16"
+   "built": "2026-12-16",
+   "posts": {
+    "youtube_short_B": {
+     "tool": "Zernio",
+     "id": "6b22c12c00afbb21ecf1278e",
+     "status": "scheduled",
+     "date": "2026-12-26 21:00 ICT"
+    },
+    "pinterest_video_A": {
+     "tool": "Buffer",
+     "id": "6b22c122fc129efdca50df7e",
+     "status": "scheduled",
+     "board": "Christian Books for Women",
+     "date": "2026-12-26 21:00 ICT"
+    },
+    "substack_note_A": {
+     "tool": "Buffer",
+     "id": "6b22c124382a1f2772981a45",
+     "status": "draft (Substack channel full, 10/10)",
+     "date": "2026-12-26 20:00 ICT"
+    }
+   },
+   "video_urls": {
+    "A": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-music-20s.mp4",
+    "B": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-voiceover.mp4"
+   }
   },
   {
    "folder": "women-devotionals",
