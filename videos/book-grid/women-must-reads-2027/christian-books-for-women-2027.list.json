@@ -1,0 +1,129 @@
+{
+  "slug": "christian-books-for-women-2027",
+  "folder": "women-must-reads-2027",
+  "audience": "women",
+  "keyword": "christian books for women, christian books to read in 2027",
+  "pin": "tomythanks/new pins/books-for-women/A1.jpg (A2.jpg same 9 books)",
+  "theme": {
+    "bg": "#FBF7F0",
+    "main": "#6E4256",
+    "accent": "#9C7C3E",
+    "edge": "#EADFCC",
+    "ink": "#3A2A32",
+    "grey": "#6A5A60"
+  },
+  "music": {
+    "key": "D major (C +2)",
+    "transpose": 2,
+    "bpm_a": 108,
+    "bpm_b": 84
+  },
+  "hook": {
+    "l1": "2027 CHRISTIAN",
+    "big": "BOOKS",
+    "l3": "FOR WOMEN",
+    "banner": "MUST READS"
+  },
+  "header": "YOUR 2027 READING LIST",
+  "end": {
+    "l1": "MUST READS",
+    "l3": "FOR 2027"
+  },
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-2027",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Want a deeper year with God? Nine Christian books for women to read in 2027.",
+  "cta": {
+    "save": "Save this for your New Year reading",
+    "links": "Full list + links:",
+    "vo": "Pick three and start in January. Links are in the description."
+  },
+  "books": [
+    {
+      "n": 1,
+      "isbn": "0802425348",
+      "title": "Lies Women Believe",
+      "author": "Nancy DeMoss Wolgemuth",
+      "reason": "Quiet untruths, answered from Scripture",
+      "vo": "Number one, Lies Women Believe. Read it with a pen."
+    },
+    {
+      "n": 2,
+      "isbn": "0736959629",
+      "title": "A Woman After God's Own Heart",
+      "author": "Elizabeth George",
+      "reason": "Ordering your days around God first",
+      "vo": "Two, A Woman After God's Own Heart, a practical classic."
+    },
+    {
+      "n": 3,
+      "isbn": "084231394X",
+      "title": "Hinds' Feet on High Places",
+      "author": "Hannah Hurnard",
+      "reason": "An allegory of following the Shepherd",
+      "vo": "Three, Hinds' Feet on High Places, a gentle allegory."
+    },
+    {
+      "n": 4,
+      "isbn": "1433549832",
+      "title": "None Like Him",
+      "author": "Jen Wilkin",
+      "reason": "Start here: ten ways God is different",
+      "vo": "Four, None Like Him. If you read only one, start here."
+    },
+    {
+      "n": 5,
+      "isbn": "1643523074",
+      "title": "Stepping Heavenward",
+      "author": "Elizabeth Prentiss",
+      "reason": "A young woman's diary of growing faith",
+      "vo": "Five, Stepping Heavenward, a novel many women reread."
+    },
+    {
+      "n": 6,
+      "isbn": "0802456561",
+      "title": "The Christian's Secret of a Happy Life",
+      "author": "Hannah Whitall Smith",
+      "reason": "An 1870s classic on trusting God daily",
+      "vo": "Six, The Christian's Secret of a Happy Life, on trusting God."
+    },
+    {
+      "n": 7,
+      "isbn": "0842321616",
+      "title": "Let Me Be a Woman",
+      "author": "Elisabeth Elliot",
+      "reason": "Essays to her daughter before her wedding",
+      "vo": "Seven, Let Me Be a Woman, written to her daughter."
+    },
+    {
+      "n": 8,
+      "isbn": "0310364191",
+      "title": "Joni",
+      "author": "Joni Eareckson Tada",
+      "reason": "A true story of faith after paralysis",
+      "vo": "Eight, Joni, a true story of faith through paralysis."
+    },
+    {
+      "n": 9,
+      "isbn": "0718039858",
+      "title": "It's Not Supposed to Be This Way",
+      "author": "Lysa TerKeurst",
+      "reason": "For a year that went off plan",
+      "vo": "Nine, It's Not Supposed to Be This Way, for a hard year."
+    }
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Women to Read in 2027 #shorts",
+      "description": "Planning a deeper year with God? Here are 9 Christian books for women to read in 2027: a few classics, a few recent ones, and one to start with in January. Pick three, not nine.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianbooks #christianwomen #readinglist2027 #newyear #faithbooks"
+    },
+    "pinterest": {
+      "title": "Christian Books for Women: 9 Must Reads for Your 2027 Reading List",
+      "description": "Christian books for women to read in 2027, for a New Year reading list that sends you back to the Bible. None Like Him, Hinds' Feet on High Places, Stepping Heavenward, Lies Women Believe and more classic and recent picks. Tap for the full list of Christian books for women. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian books for women to read in 2027, in 20 seconds. Pick three, not nine: one classic, one practical, one story. Start with #4.\n\nFull list with links: {list_url}"
+  }
+}

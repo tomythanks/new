@@ -1,0 +1,854 @@
+{
+ "theme": {
+  "bg": "#FBF7F0",
+  "main": "#6E4256",
+  "accent": "#9C7C3E",
+  "edge": "#EADFCC",
+  "ink": "#3A2A32",
+  "grey": "#6A5A60"
+ },
+ "hook": {
+  "l1": "2027 CHRISTIAN",
+  "big": "BOOKS",
+  "l3": "FOR WOMEN",
+  "banner": "MUST READS"
+ },
+ "header": "YOUR 2027 READING LIST",
+ "end": {
+  "l1": "MUST READS",
+  "l3": "FOR 2027"
+ },
+ "cta": {
+  "save": "Save this for your New Year reading",
+  "links": "Full list + links:",
+  "vo": "Pick three and start in January. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "0802425348",
+   "title": "Lies Women Believe",
+   "author": "Nancy DeMoss Wolgemuth",
+   "reason": "Quiet untruths, answered from Scripture",
+   "aspect": 0.6633
+  },
+  "2": {
+   "isbn": "0736959629",
+   "title": "A Woman After God's Own Heart",
+   "author": "Elizabeth George",
+   "reason": "Ordering your days around God first",
+   "aspect": 0.6483
+  },
+  "3": {
+   "isbn": "084231394X",
+   "title": "Hinds' Feet on High Places",
+   "author": "Hannah Hurnard",
+   "reason": "An allegory of following the Shepherd",
+   "aspect": 0.62
+  },
+  "4": {
+   "isbn": "1433549832",
+   "title": "None Like Him",
+   "author": "Jen Wilkin",
+   "reason": "Start here: ten ways God is different",
+   "aspect": 0.6575
+  },
+  "5": {
+   "isbn": "1643523074",
+   "title": "Stepping Heavenward",
+   "author": "Elizabeth Prentiss",
+   "reason": "A young woman's diary of growing faith",
+   "aspect": 0.6083
+  },
+  "6": {
+   "isbn": "0802456561",
+   "title": "The Christian's Secret of a Happy Life",
+   "author": "Hannah Whitall Smith",
+   "reason": "An 1870s classic on trusting God daily",
+   "aspect": 0.715
+  },
+  "7": {
+   "isbn": "0842321616",
+   "title": "Let Me Be a Woman",
+   "author": "Elisabeth Elliot",
+   "reason": "Essays to her daughter before her wedding",
+   "aspect": 0.66
+  },
+  "8": {
+   "isbn": "0310364191",
+   "title": "Joni",
+   "author": "Joni Eareckson Tada",
+   "reason": "A true story of faith after paralysis",
+   "aspect": 0.6567
+  },
+  "9": {
+   "isbn": "0718039858",
+   "title": "It's Not Supposed to Be This Way",
+   "author": "Lysa TerKeurst",
+   "reason": "For a year that went off plan",
+   "aspect": 0.6517
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 181,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Want",
+      9,
+      16
+     ],
+     [
+      "a",
+      16,
+      20
+     ],
+     [
+      "deeper",
+      20,
+      30
+     ],
+     [
+      "year",
+      30,
+      37
+     ],
+     [
+      "with",
+      37,
+      44
+     ],
+     [
+      "God?",
+      44,
+      51
+     ],
+     [
+      "Nine",
+      65,
+      76
+     ],
+     [
+      "Christian",
+      76,
+      96
+     ],
+     [
+      "books",
+      96,
+      109
+     ],
+     [
+      "for",
+      109,
+      118
+     ],
+     [
+      "women",
+      118,
+      131
+     ],
+     [
+      "to",
+      131,
+      138
+     ],
+     [
+      "read",
+      138,
+      149
+     ],
+     [
+      "in",
+      149,
+      157
+     ],
+     [
+      "2027.",
+      157,
+      168
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 181,
+    "frames": 105,
+    "vo": 189,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      190,
+      198
+     ],
+     [
+      "It's",
+      198,
+      204
+     ],
+     [
+      "Not",
+      204,
+      211
+     ],
+     [
+      "Supposed",
+      211,
+      224
+     ],
+     [
+      "to",
+      224,
+      229
+     ],
+     [
+      "Be",
+      229,
+      234
+     ],
+     [
+      "This",
+      234,
+      242
+     ],
+     [
+      "Way,",
+      242,
+      249
+     ],
+     [
+      "for",
+      249,
+      255
+     ],
+     [
+      "a",
+      255,
+      259
+     ],
+     [
+      "hard",
+      259,
+      267
+     ],
+     [
+      "year.",
+      267,
+      275
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 286,
+    "frames": 113,
+    "vo": 294,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      295,
+      318
+     ],
+     [
+      "Joni,",
+      327,
+      357
+     ],
+     [
+      "a",
+      361,
+      363
+     ],
+     [
+      "true",
+      363,
+      366
+     ],
+     [
+      "story",
+      366,
+      370
+     ],
+     [
+      "of",
+      370,
+      372
+     ],
+     [
+      "faith",
+      372,
+      376
+     ],
+     [
+      "through",
+      376,
+      382
+     ],
+     [
+      "paralysis.",
+      382,
+      388
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 399,
+    "frames": 94,
+    "vo": 407,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      408,
+      417
+     ],
+     [
+      "Let",
+      417,
+      423
+     ],
+     [
+      "Me",
+      423,
+      428
+     ],
+     [
+      "Be",
+      428,
+      433
+     ],
+     [
+      "a",
+      433,
+      437
+     ],
+     [
+      "Woman,",
+      437,
+      446
+     ],
+     [
+      "written",
+      446,
+      457
+     ],
+     [
+      "to",
+      457,
+      462
+     ],
+     [
+      "her",
+      462,
+      469
+     ],
+     [
+      "daughter.",
+      469,
+      481
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 493,
+    "frames": 124,
+    "vo": 501,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      502,
+      509
+     ],
+     [
+      "The",
+      509,
+      517
+     ],
+     [
+      "Christian's",
+      517,
+      535
+     ],
+     [
+      "Secret",
+      535,
+      547
+     ],
+     [
+      "of",
+      547,
+      553
+     ],
+     [
+      "a",
+      553,
+      557
+     ],
+     [
+      "Happy",
+      557,
+      568
+     ],
+     [
+      "Life,",
+      568,
+      577
+     ],
+     [
+      "on",
+      577,
+      583
+     ],
+     [
+      "trusting",
+      583,
+      598
+     ],
+     [
+      "God.",
+      598,
+      605
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 617,
+    "frames": 115,
+    "vo": 625,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      626,
+      636
+     ],
+     [
+      "Stepping",
+      636,
+      652
+     ],
+     [
+      "Heavenward,",
+      652,
+      671
+     ],
+     [
+      "a",
+      671,
+      676
+     ],
+     [
+      "novel",
+      676,
+      687
+     ],
+     [
+      "many",
+      687,
+      697
+     ],
+     [
+      "women",
+      697,
+      708
+     ],
+     [
+      "reread.",
+      708,
+      721
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 732,
+    "frames": 104,
+    "vo": 740,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      741,
+      749
+     ],
+     [
+      "None",
+      749,
+      757
+     ],
+     [
+      "Like",
+      757,
+      765
+     ],
+     [
+      "Him.",
+      765,
+      772
+     ],
+     [
+      "If",
+      772,
+      777
+     ],
+     [
+      "you",
+      777,
+      784
+     ],
+     [
+      "read",
+      784,
+      792
+     ],
+     [
+      "only",
+      792,
+      800
+     ],
+     [
+      "one,",
+      800,
+      807
+     ],
+     [
+      "start",
+      807,
+      816
+     ],
+     [
+      "here.",
+      816,
+      824
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 836,
+    "frames": 115,
+    "vo": 844,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      845,
+      856
+     ],
+     [
+      "Hinds'",
+      856,
+      867
+     ],
+     [
+      "Feet",
+      867,
+      877
+     ],
+     [
+      "on",
+      877,
+      883
+     ],
+     [
+      "High",
+      883,
+      893
+     ],
+     [
+      "Places,",
+      893,
+      906
+     ],
+     [
+      "a",
+      906,
+      910
+     ],
+     [
+      "gentle",
+      910,
+      923
+     ],
+     [
+      "allegory.",
+      923,
+      939
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 951,
+    "frames": 120,
+    "vo": 959,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      960,
+      968
+     ],
+     [
+      "A",
+      968,
+      972
+     ],
+     [
+      "Woman",
+      972,
+      983
+     ],
+     [
+      "After",
+      983,
+      994
+     ],
+     [
+      "God's",
+      994,
+      1004
+     ],
+     [
+      "Own",
+      1004,
+      1012
+     ],
+     [
+      "Heart,",
+      1012,
+      1023
+     ],
+     [
+      "a",
+      1023,
+      1027
+     ],
+     [
+      "practical",
+      1027,
+      1045
+     ],
+     [
+      "classic.",
+      1045,
+      1059
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 1071,
+    "frames": 103,
+    "vo": 1079,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      1080,
+      1091
+     ],
+     [
+      "one,",
+      1091,
+      1098
+     ],
+     [
+      "Lies",
+      1098,
+      1106
+     ],
+     [
+      "Women",
+      1106,
+      1116
+     ],
+     [
+      "Believe.",
+      1116,
+      1129
+     ],
+     [
+      "Read",
+      1129,
+      1137
+     ],
+     [
+      "it",
+      1137,
+      1143
+     ],
+     [
+      "with",
+      1143,
+      1151
+     ],
+     [
+      "a",
+      1151,
+      1155
+     ],
+     [
+      "pen.",
+      1155,
+      1162
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1174,
+    "frames": 152,
+    "vo": 1182,
+    "wav": "cta",
+    "words": [
+     [
+      "Pick",
+      1183,
+      1191
+     ],
+     [
+      "three",
+      1191,
+      1200
+     ],
+     [
+      "and",
+      1200,
+      1206
+     ],
+     [
+      "start",
+      1206,
+      1216
+     ],
+     [
+      "in",
+      1216,
+      1221
+     ],
+     [
+      "January.",
+      1221,
+      1233
+     ],
+     [
+      "Links",
+      1245,
+      1253
+     ],
+     [
+      "are",
+      1253,
+      1259
+     ],
+     [
+      "in",
+      1259,
+      1264
+     ],
+     [
+      "the",
+      1264,
+      1269
+     ],
+     [
+      "description.",
+      1269,
+      1284
+     ]
+    ]
+   }
+  ],
+  "total": 1326
+ }
+}
