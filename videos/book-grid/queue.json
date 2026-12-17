@@ -45,7 +45,8 @@
    "video_urls": {
     "A": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-music-20s.mp4",
     "B": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-voiceover.mp4"
-   }
+   },
+   "bluesky_buffer_B": "6b2374c7df101201b0d672f2"
   },
   {
    "folder": "women-devotionals",
@@ -81,7 +82,8 @@
    "video_urls": {
     "A": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-music-20s.mp4",
     "B": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-voiceover.mp4"
-   }
+   },
+   "bluesky_buffer_B": "6b2374c9f2e4ce8c6e61beaa"
   },
   {
    "folder": "bible-study-guides",
@@ -97,7 +99,8 @@
    "youtube_zernio": "6b236af053397707088b6950",
    "pinterest_buffer": "6b236aebdf101201b0d36cd2",
    "substack_note_draft": "6b236aeef2e4ce8c6e5ecf4a",
-   "buffer_video_asset": "6b236a9133370e5eb9cdc281"
+   "buffer_video_asset": "6b236a9133370e5eb9cdc281",
+   "bluesky_buffer_B": "6b2374cab22d0a9fb24c9197"
   },
   {
    "folder": "prayer",
@@ -113,7 +116,8 @@
    "youtube_zernio": "6b237042cdd3c5ad8387a232",
    "pinterest_buffer": "6b2370497f34d5a51fd96262",
    "substack_note_draft": "6b23704b9e2b71323a187616",
-   "buffer_video_asset": "6b237010a1932889a03545ff"
+   "buffer_video_asset": "6b237010a1932889a03545ff",
+   "bluesky_buffer_B": "6b2374ccf2e4ce8c6e61c81c"
   },
   {
    "folder": "men-new-list",
@@ -129,7 +133,8 @@
    "youtube_zernio": "6b23741e4d7a315c5a33b35f",
    "pinterest_buffer": "6b237425f2e4ce8c6e619ce4",
    "substack_note_draft": "6b237428b22d0a9fb24c5df2",
-   "buffer_video_asset": "6b23741aa4a1a0822c68506b"
+   "buffer_video_asset": "6b23741aa4a1a0822c68506b",
+   "bluesky_buffer_B": "6b2374ceb22d0a9fb24c91ad"
   },
   {
    "folder": "teens",
