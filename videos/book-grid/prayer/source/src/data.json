@@ -1,0 +1,844 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "9 BOOKS ON",
+  "big": "PRAYER",
+  "l3": "FOR YOUR YEAR",
+  "banner": "LEARN TO PRAY"
+ },
+ "header": "GROW YOUR PRAYER LIFE",
+ "end": {
+  "l1": "BOOKS ON",
+  "l3": "PRAYER"
+ },
+ "cta": {
+  "save": "Save this for your quiet time",
+  "links": "Full list + links:",
+  "vo": "Read one chapter a week, then pray it. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "0143108581",
+   "title": "Prayer",
+   "author": "Timothy Keller",
+   "reason": "Prayer as both awe and closeness",
+   "aspect": 0.6683
+  },
+  "2": {
+   "isbn": "1514007886",
+   "title": "Praying",
+   "author": "J.I. Packer & Carolyn Nystrom",
+   "reason": "When prayer feels like a duty",
+   "aspect": 0.6833
+  },
+  "3": {
+   "isbn": "0310348048",
+   "title": "Praying the Scriptures for Your Adult Children",
+   "author": "Jodie Berndt",
+   "reason": "For mothers of grown children",
+   "aspect": 0.7167
+  },
+  "4": {
+   "isbn": "0718078128",
+   "title": "Before Amen",
+   "author": "Max Lucado",
+   "reason": "192 pages on one simple prayer",
+   "aspect": 0.6567
+  },
+  "5": {
+   "isbn": "0800793137",
+   "title": "The Hour That Changes the World",
+   "author": "Dick Eastman",
+   "reason": "A plan for one full hour",
+   "aspect": 0.6467
+  },
+  "6": {
+   "isbn": "0310334918",
+   "title": "The Kneeling Christian",
+   "author": "An Unknown Christian",
+   "reason": "Only 125 pages, the shortest here",
+   "aspect": 0.665
+  },
+  "7": {
+   "isbn": "1641581883",
+   "title": "How to Pray",
+   "author": "Pete Greig",
+   "reason": "For when you don't know what to say",
+   "aspect": 0.6667
+  },
+  "8": {
+   "isbn": "0883681064",
+   "title": "With Christ in the School of Prayer",
+   "author": "Andrew Murray",
+   "reason": "Pocket size, it fits in a purse",
+   "aspect": 0.6633
+  },
+  "9": {
+   "isbn": "0310321719",
+   "title": "Prayer: Conversing with God",
+   "author": "Rosalind Rinker",
+   "reason": "Talking with God like a friend",
+   "aspect": 0.67
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 183,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Want",
+      9,
+      21
+     ],
+     [
+      "to",
+      21,
+      30
+     ],
+     [
+      "pray",
+      30,
+      42
+     ],
+     [
+      "more",
+      42,
+      54
+     ],
+     [
+      "in",
+      54,
+      63
+     ],
+     [
+      "2027,",
+      63,
+      75
+     ],
+     [
+      "but",
+      82,
+      88
+     ],
+     [
+      "you",
+      88,
+      93
+     ],
+     [
+      "run",
+      93,
+      99
+     ],
+     [
+      "out",
+      99,
+      104
+     ],
+     [
+      "of",
+      104,
+      109
+     ],
+     [
+      "words?",
+      109,
+      117
+     ],
+     [
+      "Here",
+      128,
+      135
+     ],
+     [
+      "are",
+      135,
+      141
+     ],
+     [
+      "nine",
+      141,
+      148
+     ],
+     [
+      "books",
+      148,
+      156
+     ],
+     [
+      "on",
+      156,
+      161
+     ],
+     [
+      "prayer.",
+      161,
+      170
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 183,
+    "frames": 118,
+    "vo": 191,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      192,
+      202
+     ],
+     [
+      "Prayer,",
+      202,
+      215
+     ],
+     [
+      "Conversing",
+      215,
+      235
+     ],
+     [
+      "with",
+      235,
+      245
+     ],
+     [
+      "God,",
+      245,
+      253
+     ],
+     [
+      "by",
+      253,
+      259
+     ],
+     [
+      "Rosalind",
+      259,
+      276
+     ],
+     [
+      "Rinker.",
+      276,
+      289
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 301,
+    "frames": 109,
+    "vo": 309,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      310,
+      318
+     ],
+     [
+      "With",
+      318,
+      325
+     ],
+     [
+      "Christ",
+      325,
+      335
+     ],
+     [
+      "in",
+      335,
+      340
+     ],
+     [
+      "the",
+      340,
+      346
+     ],
+     [
+      "School",
+      346,
+      355
+     ],
+     [
+      "of",
+      355,
+      360
+     ],
+     [
+      "Prayer.",
+      360,
+      370
+     ],
+     [
+      "It",
+      370,
+      374
+     ],
+     [
+      "fits",
+      374,
+      382
+     ],
+     [
+      "in",
+      382,
+      386
+     ],
+     [
+      "a",
+      386,
+      390
+     ],
+     [
+      "purse.",
+      390,
+      398
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 410,
+    "frames": 97,
+    "vo": 418,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      419,
+      427
+     ],
+     [
+      "How",
+      427,
+      433
+     ],
+     [
+      "to",
+      433,
+      438
+     ],
+     [
+      "Pray,",
+      438,
+      445
+     ],
+     [
+      "for",
+      445,
+      451
+     ],
+     [
+      "when",
+      451,
+      458
+     ],
+     [
+      "you",
+      458,
+      464
+     ],
+     [
+      "don't",
+      464,
+      471
+     ],
+     [
+      "know",
+      471,
+      478
+     ],
+     [
+      "what",
+      478,
+      485
+     ],
+     [
+      "to",
+      485,
+      490
+     ],
+     [
+      "say.",
+      490,
+      496
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 507,
+    "frames": 107,
+    "vo": 515,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      516,
+      523
+     ],
+     [
+      "The",
+      523,
+      530
+     ],
+     [
+      "Kneeling",
+      530,
+      544
+     ],
+     [
+      "Christian.",
+      544,
+      560
+     ],
+     [
+      "Short",
+      560,
+      570
+     ],
+     [
+      "on",
+      570,
+      575
+     ],
+     [
+      "time?",
+      575,
+      584
+     ],
+     [
+      "Start",
+      584,
+      594
+     ],
+     [
+      "here.",
+      594,
+      602
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 614,
+    "frames": 122,
+    "vo": 622,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      624,
+      633
+     ],
+     [
+      "The",
+      633,
+      640
+     ],
+     [
+      "Hour",
+      640,
+      649
+     ],
+     [
+      "That",
+      649,
+      657
+     ],
+     [
+      "Changes",
+      657,
+      671
+     ],
+     [
+      "the",
+      671,
+      678
+     ],
+     [
+      "World,",
+      678,
+      688
+     ],
+     [
+      "a",
+      688,
+      692
+     ],
+     [
+      "plan",
+      692,
+      701
+     ],
+     [
+      "for",
+      701,
+      708
+     ],
+     [
+      "one",
+      708,
+      716
+     ],
+     [
+      "hour.",
+      716,
+      724
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 736,
+    "frames": 90,
+    "vo": 744,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      746,
+      757
+     ],
+     [
+      "Before",
+      757,
+      772
+     ],
+     [
+      "Amen,",
+      772,
+      783
+     ],
+     [
+      "by",
+      783,
+      790
+     ],
+     [
+      "Max",
+      790,
+      800
+     ],
+     [
+      "Lucado.",
+      800,
+      814
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 826,
+    "frames": 94,
+    "vo": 834,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      835,
+      844
+     ],
+     [
+      "Praying",
+      849,
+      859
+     ],
+     [
+      "the",
+      859,
+      864
+     ],
+     [
+      "Scriptures",
+      864,
+      877
+     ],
+     [
+      "for",
+      877,
+      883
+     ],
+     [
+      "Your",
+      883,
+      890
+     ],
+     [
+      "Adult",
+      890,
+      897
+     ],
+     [
+      "Children.",
+      897,
+      908
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 920,
+    "frames": 97,
+    "vo": 928,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      929,
+      936
+     ],
+     [
+      "Praying,",
+      936,
+      948
+     ],
+     [
+      "for",
+      948,
+      955
+     ],
+     [
+      "when",
+      955,
+      964
+     ],
+     [
+      "prayer",
+      964,
+      975
+     ],
+     [
+      "feels",
+      975,
+      985
+     ],
+     [
+      "like",
+      985,
+      993
+     ],
+     [
+      "a",
+      993,
+      997
+     ],
+     [
+      "duty.",
+      997,
+      1005
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 1017,
+    "frames": 90,
+    "vo": 1025,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      1026,
+      1037
+     ],
+     [
+      "one,",
+      1037,
+      1044
+     ],
+     [
+      "Prayer,",
+      1044,
+      1055
+     ],
+     [
+      "by",
+      1055,
+      1061
+     ],
+     [
+      "Timothy",
+      1061,
+      1074
+     ],
+     [
+      "Keller.",
+      1074,
+      1085
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1107,
+    "frames": 159,
+    "vo": 1115,
+    "wav": "cta",
+    "words": [
+     [
+      "Read",
+      1116,
+      1124
+     ],
+     [
+      "one",
+      1124,
+      1131
+     ],
+     [
+      "chapter",
+      1131,
+      1143
+     ],
+     [
+      "a",
+      1143,
+      1147
+     ],
+     [
+      "week,",
+      1147,
+      1156
+     ],
+     [
+      "then",
+      1156,
+      1164
+     ],
+     [
+      "pray",
+      1164,
+      1172
+     ],
+     [
+      "it.",
+      1172,
+      1178
+     ],
+     [
+      "Links",
+      1178,
+      1187
+     ],
+     [
+      "are",
+      1187,
+      1194
+     ],
+     [
+      "in",
+      1194,
+      1200
+     ],
+     [
+      "the",
+      1200,
+      1206
+     ],
+     [
+      "description.",
+      1206,
+      1224
+     ]
+    ]
+   }
+  ],
+  "total": 1266
+ }
+}

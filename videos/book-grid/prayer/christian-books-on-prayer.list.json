@@ -1,0 +1,55 @@
+{
+  "slug": "christian-books-on-prayer",
+  "folder": "prayer",
+  "audience": "women",
+  "keyword": "christian books on prayer, books about prayer",
+  "pin": "tomythanks/new pins/book-grid-prayer-fiction-2026-12/christian-books-on-prayer-pin1.jpg",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "A major (C +9)", "transpose": 9, "bpm_a": 98, "bpm_b": 86},
+  "hook": {"l1": "9 BOOKS ON", "big": "PRAYER", "l3": "FOR YOUR YEAR", "banner": "LEARN TO PRAY"},
+  "header": "GROW YOUR PRAYER LIFE",
+  "end": {"l1": "BOOKS ON", "l3": "PRAYER"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-on-prayer",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Want to pray more in 2027, but you run out of words? Here are nine books on prayer.",
+  "cta": {
+    "save": "Save this for your quiet time",
+    "links": "Full list + links:",
+    "vo": "Read one chapter a week, then pray it. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "0143108581", "title": "Prayer", "author": "Timothy Keller",
+     "reason": "Prayer as both awe and closeness", "vo": "Number one, Prayer, by Timothy Keller."},
+    {"n": 2, "isbn": "1514007886", "title": "Praying", "author": "J.I. Packer & Carolyn Nystrom",
+     "reason": "When prayer feels like a duty", "vo": "Two, Praying, for when prayer feels like a duty."},
+    {"n": 3, "isbn": "0310348048", "title": "Praying the Scriptures for Your Adult Children", "author": "Jodie Berndt",
+     "reason": "For mothers of grown children", "vo": "Three, Praying the Scriptures for Your Adult Children."},
+    {"n": 4, "isbn": "0718078128", "title": "Before Amen", "author": "Max Lucado",
+     "reason": "192 pages on one simple prayer", "vo": "Four, Before Amen, by Max Lucado."},
+    {"n": 5, "isbn": "0800793137", "title": "The Hour That Changes the World", "author": "Dick Eastman",
+     "reason": "A plan for one full hour", "vo": "Five, The Hour That Changes the World, a plan for one hour."},
+    {"n": 6, "isbn": "0310334918", "title": "The Kneeling Christian", "author": "An Unknown Christian",
+     "reason": "Only 125 pages, the shortest here", "vo": "Six, The Kneeling Christian. Short on time? Start here."},
+    {"n": 7, "isbn": "1641581883", "title": "How to Pray", "author": "Pete Greig",
+     "reason": "For when you don't know what to say", "vo": "Seven, How to Pray, for when you don't know what to say."},
+    {"n": 8, "isbn": "0883681064", "title": "With Christ in the School of Prayer", "author": "Andrew Murray",
+     "reason": "Pocket size, it fits in a purse", "vo": "Eight, With Christ in the School of Prayer. It fits in a purse."},
+    {"n": 9, "isbn": "0310321719", "title": "Prayer: Conversing with God", "author": "Rosalind Rinker",
+     "reason": "Talking with God like a friend", "vo": "Nine, Prayer, Conversing with God, by Rosalind Rinker."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books on Prayer to Grow Your Prayer Life in 2027 #shorts",
+      "description": "Want to pray more in 2027, but you run out of words or time? These 9 Christian books on prayer are a mix of short classics and newer guides, for women who have prayed for years and still want to learn. Short on time? Start with The Kneeling Christian: only 125 pages.\n\nKeep your King James Bible open as you read, and pray the verses you find there.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#prayer #christianwomen #christianbooks #prayerlife #newyear"
+    },
+    "pinterest": {
+      "title": "Christian Books on Prayer: 9 Books About Prayer for 2027",
+      "description": "Christian books on prayer to grow your prayer life in 2027: 9 books about prayer for women, from short classics to newer guides. Prayer by Timothy Keller, Before Amen, The Kneeling Christian, How to Pray and more. Tap for the full list of books on prayer. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine books on prayer, in 20 seconds. Short on time? Start with #6: only 125 pages.\n\nFull list with links: {list_url}"
+  }
+}
