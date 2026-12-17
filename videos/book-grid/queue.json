@@ -53,10 +53,35 @@
    "keywords": "christian devotional books for women, best devotionals 2027",
    "season": "New Year: start a devotional in January",
    "suggested_date": "2026-12-29",
-   "status": "review",
+   "status": "done",
    "slug": "christian-devotional-books-for-women",
    "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-devotionals",
-   "built": "2026-12-16"
+   "built": "2026-12-16",
+   "posts": {
+    "youtube_short_B": {
+     "tool": "Zernio",
+     "id": "6b23677a06a7587b947389a2",
+     "status": "scheduled",
+     "date": "2026-12-29 21:00 ICT"
+    },
+    "pinterest_video_A": {
+     "tool": "Buffer",
+     "id": "6b2367669e2b71323a159c62",
+     "status": "scheduled",
+     "board": "Christian Books for Women",
+     "date": "2026-12-29 21:00 ICT"
+    },
+    "substack_note_A": {
+     "tool": "Buffer",
+     "id": "6b23677e7f34d5a51fd67bfe",
+     "status": "draft (Substack channel full, 10/10)",
+     "date": "2026-12-29 20:00 ICT"
+    }
+   },
+   "video_urls": {
+    "A": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-music-20s.mp4",
+    "B": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-voiceover.mp4"
+   }
   },
   {
    "folder": "bible-study-guides",
