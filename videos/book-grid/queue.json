@@ -142,10 +142,18 @@
    "keywords": "christian books for teens, gifts for christian teens",
    "season": "New Year; birthdays, graduation",
    "suggested_date": "2027-01-10",
-   "status": "review",
+   "status": "done",
    "slug": "christian-books-for-teens",
    "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-teens",
-   "built": "2026-12-17"
+   "built": "2026-12-17",
+   "scheduled": "2027-01-10 21:00 ICT (YouTube 21:15)",
+   "pinterest_board": "Christian Books for Kids (no teens board, Tomy OK)",
+   "youtube_zernio": "6b237b7f064cc88d1efe5e3f",
+   "pinterest_buffer": "6b237b8bb22d0a9fb24eb24d",
+   "bluesky_buffer_B": "6b237b8e4de1011d29ff1f2a",
+   "substack_note_draft": "6b237b907f34d5a51fdc720a",
+   "buffer_video_asset": "6b2377cd3cbe995058304d17",
+   "buffer_video_asset_B": "6b2377cf161fdbf878361db0"
   },
   {
    "folder": "women-over-50",
