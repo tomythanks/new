@@ -255,10 +255,46 @@
       "keywords": "christian fiction books for women, faith fiction",
       "season": "Winter reading; New Year",
       "suggested_date": "2027-01-19",
-      "status": "review",
+      "status": "done",
       "slug": "christian-books-for-women-faith-fiction",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-faith-fiction",
-      "built": "2026-12-17"
+      "built": "2026-12-17",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b23844a4cd1bb0cc2587c5c",
+          "status": "scheduled",
+          "date": "2027-01-19 21:01 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b238454f2e4ce8c6e669caa",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2027-01-19 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b2384569e2b71323a1eb310",
+          "status": "scheduled",
+          "date": "2027-01-19 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b2384597f34d5a51fdf594b",
+          "status": "draft (Substack channel full)",
+          "date": "2027-01-19 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/f06cad827fd9bce76d9dbb5242d25c701d199f92/videos/book-grid/faith-fiction/christian-books-for-women-faith-fiction-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/f06cad827fd9bce76d9dbb5242d25c701d199f92/videos/book-grid/faith-fiction/christian-books-for-women-faith-fiction-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b23844ba1932889a0355615",
+        "B": "6b23844c161fdbf878362767"
+      },
+      "bluesky_buffer_B": "6b2384569e2b71323a1eb310"
     },
     {
       "folder": "husbands",
