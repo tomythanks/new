@@ -161,10 +161,46 @@
       "keywords": "christian books for women over 50, aging with grace books",
       "season": "New Year; Mother's Day",
       "suggested_date": "2027-01-13",
-      "status": "review",
+      "status": "done",
       "slug": "christian-books-for-women-over-50",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-over-50",
-      "built": "2026-12-17"
+      "built": "2026-12-17",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b237e9356341632ec8531c0",
+          "status": "scheduled",
+          "date": "2027-01-13 21:01 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b237e9d7f34d5a51fddb30f",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2027-01-13 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b237ea09e2b71323a1cf061",
+          "status": "scheduled",
+          "date": "2027-01-13 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b237ea14de1011d290033d3",
+          "status": "draft (Substack channel full)",
+          "date": "2027-01-13 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/42c4c9595ed25b2d57818e46c03b2fbf649a33db/videos/book-grid/women-over-50/christian-books-for-women-over-50-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/42c4c9595ed25b2d57818e46c03b2fbf649a33db/videos/book-grid/women-over-50/christian-books-for-women-over-50-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b237e95161fdbf878362327",
+        "B": "6b237e963cbe99505830529c"
+      },
+      "bluesky_buffer_B": "6b237ea09e2b71323a1cf061"
     },
     {
       "folder": "anxiety-worry",
