@@ -1,0 +1,9 @@
+#1 1601428294 Do Hard Things: christianbook (389, 600)  https://www.christianbook.com/apps/search?Ntt=9781601428295
+#2 1496488261 More Than a Carpenter: christianbook (384, 600)  https://www.christianbook.com/apps/search?Ntt=9781496488268
+#3 006062213X Shadow of the Almighty: christianbook (265, 400)  https://www.christianbook.com/apps/search?Ntt=9780060622138
+#4 0736959769 A Young Woman After God's Own Heart: christianbook (396, 600)  https://www.christianbook.com/apps/search?Ntt=9780736959766
+#5 0736959785 A Young Man After God's Own Heart: christianbook (394, 600)  https://www.christianbook.com/apps/search?Ntt=9780736959780
+#6 0802415288 Lies Young Women Believe: christianbook (400, 600)  https://www.christianbook.com/apps/search?Ntt=9780802415288
+#7 1400255899 Live Fearless: christianbook (440, 600)  https://www.christianbook.com/apps/search?Ntt=9781400255894
+#8 143006403X Foundations: A Teen Devotional: christianbook (442, 600)  https://www.christianbook.com/apps/search?Ntt=9781430064039
+#9 088264128X Wurmbrand: Tortured for Christ: manual /tmp/claude-0/s/044952788432/scratchpad/wb/covers/088264128X.jpg (420, 680)  https://www.christianbook.com/apps/search?Ntt=9780882641287

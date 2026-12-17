@@ -142,7 +142,10 @@
    "keywords": "christian books for teens, gifts for christian teens",
    "season": "New Year; birthdays, graduation",
    "suggested_date": "2027-01-10",
-   "status": "todo"
+   "status": "review",
+   "slug": "christian-books-for-teens",
+   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-teens",
+   "built": "2026-12-17"
   },
   {
    "folder": "women-over-50",

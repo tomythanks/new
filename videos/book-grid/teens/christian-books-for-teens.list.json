@@ -1,0 +1,56 @@
+{
+  "slug": "christian-books-for-teens",
+  "folder": "teens",
+  "audience": "women (grandmas, moms) buying for teens",
+  "keyword": "christian books for teens, gifts for christian teens",
+  "pin": "tomythanks/new pins/christian-books-devotionals-teens/christian-books-for-teens-pin1-v2.jpg",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "Bb major (C +10)", "transpose": 10, "bpm_a": 110, "bpm_b": 82},
+  "hook": {"l1": "9 BOOKS FOR", "big": "TEENS", "l3": "GIFTS THEY KEEP", "banner": "AGES 13 AND UP"},
+  "header": "FOR YOUR GRANDCHILD",
+  "end": {"l1": "BOOKS TO GIVE", "l3": "A TEENAGER"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-teens",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Shopping for a teenager? Nine Christian books for teens, for ages thirteen and up.",
+  "cta": {
+    "save": "Save this for their birthday",
+    "links": "Full list + links:",
+    "vo": "Write a note inside the cover. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1601428294", "title": "Do Hard Things", "author": "Alex & Brett Harris",
+     "reason": "Written by twin brothers for teens", "vo": "Number one, Do Hard Things, written by twin brothers."},
+    {"n": 2, "isbn": "1496488261", "title": "More Than a Carpenter", "author": "Josh & Sean McDowell",
+     "reason": "For a teen asking who Jesus is", "vo": "Two, More Than a Carpenter, for a teen with questions."},
+    {"n": 3, "isbn": "006062213X", "title": "Shadow of the Almighty", "author": "Elisabeth Elliot",
+     "reason": "The true story of Jim Elliot", "vo": "Three, Shadow of the Almighty, a true missionary story."},
+    {"n": 4, "isbn": "0736959769", "title": "A Young Woman After God's Own Heart", "author": "Elizabeth George",
+     "reason": "Short devotions, each with a prayer", "vo": "Four, A Young Woman After God's Own Heart, for a granddaughter."},
+    {"n": 5, "isbn": "0736959785", "title": "A Young Man After God's Own Heart", "author": "Jim George",
+     "reason": "The grandson's version, full of adventure", "vo": "Five, A Young Man After God's Own Heart, for a grandson."},
+    {"n": 6, "isbn": "0802415288", "title": "Lies Young Women Believe", "author": "Nancy DeMoss Wolgemuth & Dannah Gresh",
+     "reason": "The Bible's truth beside each lie", "vo": "Six, Lies Young Women Believe, for teen girls."},
+    {"n": 7, "isbn": "1400255899", "title": "Live Fearless", "author": "Sadie Robertson Huff",
+     "reason": "Newest on the list, ages 13 to 16", "vo": "Seven, Live Fearless, by Sadie Robertson Huff."},
+    {"n": 8, "isbn": "143006403X", "title": "Foundations: A Teen Devotional", "author": "Robby & Kandi Gallaty",
+     "reason": "A 260-day Bible reading plan", "vo": "Eight, Foundations, a Bible reading plan for busy teens."},
+    {"n": 9, "isbn": "088264128X", "title": "Wurmbrand: Tortured for Christ", "author": "The Voice of the Martyrs",
+     "reason": "For older teens, a hard true story", "vo": "Nine, Wurmbrand, the true story of a pastor in prison."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Teens: Gifts for Christian Teens #shorts",
+      "description": "Shopping for a teenager, a grandson or a granddaughter? These 9 Christian books for teens suit readers about 13 and up: true stories, honest questions about faith, and books for young women and young men. Write a note inside the cover before you give it.\n\nKeep a King James Bible beside the gift, and mark 1 Timothy 4:12 for them.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianbooks #christianteens #giftsforteens #grandma #newyear"
+    },
+    "pinterest": {
+      "title": "Christian Books for Teens: 9 Gifts for Christian Teens and Grandkids",
+      "description": "Christian books for teens 13 and up: 9 gifts for Christian teens, for a birthday, graduation or the new year. Do Hard Things, More Than a Carpenter, A Young Woman After God's Own Heart, Live Fearless and more. Tap for the full list of Christian books for teens. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "TBD (check get_channel)"
+    },
+    "substack_note": "Nine Christian books for teens, in 20 seconds. Write a note inside the cover before you give it.\n\nFull list with links: {list_url}",
+    "bluesky": "Shopping for a teenager? Nine Christian books for teens, ages 13 and up: true stories, honest faith questions, and books for young women and young men.\n\nFull list with links: {list_url}\n\n#ChristianBooks"
+  }
+}

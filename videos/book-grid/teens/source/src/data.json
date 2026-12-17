@@ -1,0 +1,819 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "9 BOOKS FOR",
+  "big": "TEENS",
+  "l3": "GIFTS THEY KEEP",
+  "banner": "AGES 13 AND UP"
+ },
+ "header": "FOR YOUR GRANDCHILD",
+ "end": {
+  "l1": "BOOKS TO GIVE",
+  "l3": "A TEENAGER"
+ },
+ "cta": {
+  "save": "Save this for their birthday",
+  "links": "Full list + links:",
+  "vo": "Write a note inside the cover. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "1601428294",
+   "title": "Do Hard Things",
+   "author": "Alex & Brett Harris",
+   "reason": "Written by twin brothers for teens",
+   "aspect": 0.6483
+  },
+  "2": {
+   "isbn": "1496488261",
+   "title": "More Than a Carpenter",
+   "author": "Josh & Sean McDowell",
+   "reason": "For a teen asking who Jesus is",
+   "aspect": 0.64
+  },
+  "3": {
+   "isbn": "006062213X",
+   "title": "Shadow of the Almighty",
+   "author": "Elisabeth Elliot",
+   "reason": "The true story of Jim Elliot",
+   "aspect": 0.6625
+  },
+  "4": {
+   "isbn": "0736959769",
+   "title": "A Young Woman After God's Own Heart",
+   "author": "Elizabeth George",
+   "reason": "Short devotions, each with a prayer",
+   "aspect": 0.66
+  },
+  "5": {
+   "isbn": "0736959785",
+   "title": "A Young Man After God's Own Heart",
+   "author": "Jim George",
+   "reason": "The grandson's version, full of adventure",
+   "aspect": 0.6567
+  },
+  "6": {
+   "isbn": "0802415288",
+   "title": "Lies Young Women Believe",
+   "author": "Nancy DeMoss Wolgemuth & Dannah Gresh",
+   "reason": "The Bible's truth beside each lie",
+   "aspect": 0.6667
+  },
+  "7": {
+   "isbn": "1400255899",
+   "title": "Live Fearless",
+   "author": "Sadie Robertson Huff",
+   "reason": "Newest on the list, ages 13 to 16",
+   "aspect": 0.7333
+  },
+  "8": {
+   "isbn": "143006403X",
+   "title": "Foundations: A Teen Devotional",
+   "author": "Robby & Kandi Gallaty",
+   "reason": "A 260-day Bible reading plan",
+   "aspect": 0.7367
+  },
+  "9": {
+   "isbn": "088264128X",
+   "title": "Wurmbrand: Tortured for Christ",
+   "author": "The Voice of the Martyrs",
+   "reason": "For older teens, a hard true story",
+   "aspect": 0.6176
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 173,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Shopping",
+      9,
+      22
+     ],
+     [
+      "for",
+      22,
+      29
+     ],
+     [
+      "a",
+      29,
+      32
+     ],
+     [
+      "teenager?",
+      32,
+      46
+     ],
+     [
+      "Nine",
+      58,
+      67
+     ],
+     [
+      "Christian",
+      67,
+      82
+     ],
+     [
+      "books",
+      82,
+      91
+     ],
+     [
+      "for",
+      91,
+      98
+     ],
+     [
+      "teens,",
+      98,
+      108
+     ],
+     [
+      "for",
+      117,
+      123
+     ],
+     [
+      "ages",
+      123,
+      131
+     ],
+     [
+      "thirteen",
+      131,
+      145
+     ],
+     [
+      "and",
+      145,
+      152
+     ],
+     [
+      "up.",
+      152,
+      157
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 173,
+    "frames": 112,
+    "vo": 181,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      182,
+      191
+     ],
+     [
+      "Wurmbrand,",
+      191,
+      207
+     ],
+     [
+      "the",
+      207,
+      215
+     ],
+     [
+      "true",
+      215,
+      223
+     ],
+     [
+      "story",
+      223,
+      234
+     ],
+     [
+      "of",
+      234,
+      240
+     ],
+     [
+      "a",
+      240,
+      244
+     ],
+     [
+      "pastor",
+      244,
+      256
+     ],
+     [
+      "in",
+      256,
+      262
+     ],
+     [
+      "prison.",
+      262,
+      274
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 285,
+    "frames": 122,
+    "vo": 293,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      294,
+      305
+     ],
+     [
+      "Foundations,",
+      305,
+      326
+     ],
+     [
+      "a",
+      326,
+      331
+     ],
+     [
+      "Bible",
+      331,
+      343
+     ],
+     [
+      "reading",
+      343,
+      357
+     ],
+     [
+      "plan",
+      357,
+      367
+     ],
+     [
+      "for",
+      367,
+      375
+     ],
+     [
+      "busy",
+      375,
+      385
+     ],
+     [
+      "teens.",
+      385,
+      396
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 407,
+    "frames": 101,
+    "vo": 415,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      416,
+      427
+     ],
+     [
+      "Live",
+      427,
+      436
+     ],
+     [
+      "Fearless,",
+      436,
+      451
+     ],
+     [
+      "by",
+      451,
+      457
+     ],
+     [
+      "Sadie",
+      457,
+      468
+     ],
+     [
+      "Robertson",
+      468,
+      484
+     ],
+     [
+      "Huff.",
+      484,
+      494
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 508,
+    "frames": 94,
+    "vo": 516,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      517,
+      524
+     ],
+     [
+      "Lies",
+      524,
+      532
+     ],
+     [
+      "Young",
+      532,
+      542
+     ],
+     [
+      "Women",
+      542,
+      552
+     ],
+     [
+      "Believe,",
+      552,
+      565
+     ],
+     [
+      "for",
+      565,
+      572
+     ],
+     [
+      "teen",
+      572,
+      581
+     ],
+     [
+      "girls.",
+      581,
+      591
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 602,
+    "frames": 115,
+    "vo": 610,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      612,
+      621
+     ],
+     [
+      "A",
+      621,
+      625
+     ],
+     [
+      "Young",
+      625,
+      636
+     ],
+     [
+      "Man",
+      636,
+      643
+     ],
+     [
+      "After",
+      643,
+      653
+     ],
+     [
+      "God's",
+      653,
+      662
+     ],
+     [
+      "Own",
+      662,
+      669
+     ],
+     [
+      "Heart,",
+      669,
+      679
+     ],
+     [
+      "for",
+      679,
+      687
+     ],
+     [
+      "a",
+      687,
+      691
+     ],
+     [
+      "grandson.",
+      691,
+      706
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 717,
+    "frames": 117,
+    "vo": 725,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      726,
+      737
+     ],
+     [
+      "A",
+      741,
+      745
+     ],
+     [
+      "Young",
+      745,
+      754
+     ],
+     [
+      "Woman",
+      754,
+      763
+     ],
+     [
+      "After",
+      763,
+      772
+     ],
+     [
+      "God's",
+      772,
+      779
+     ],
+     [
+      "Own",
+      779,
+      786
+     ],
+     [
+      "Heart,",
+      786,
+      795
+     ],
+     [
+      "for",
+      802,
+      807
+     ],
+     [
+      "a",
+      807,
+      809
+     ],
+     [
+      "granddaughter.",
+      809,
+      823
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 834,
+    "frames": 109,
+    "vo": 842,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      843,
+      853
+     ],
+     [
+      "Shadow",
+      853,
+      864
+     ],
+     [
+      "of",
+      864,
+      870
+     ],
+     [
+      "the",
+      870,
+      877
+     ],
+     [
+      "Almighty,",
+      877,
+      892
+     ],
+     [
+      "a",
+      892,
+      896
+     ],
+     [
+      "true",
+      896,
+      905
+     ],
+     [
+      "missionary",
+      905,
+      922
+     ],
+     [
+      "story.",
+      922,
+      932
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 943,
+    "frames": 104,
+    "vo": 951,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      952,
+      959
+     ],
+     [
+      "More",
+      959,
+      967
+     ],
+     [
+      "Than",
+      967,
+      975
+     ],
+     [
+      "a",
+      975,
+      979
+     ],
+     [
+      "Carpenter,",
+      979,
+      994
+     ],
+     [
+      "for",
+      994,
+      1001
+     ],
+     [
+      "a",
+      1001,
+      1005
+     ],
+     [
+      "teen",
+      1005,
+      1013
+     ],
+     [
+      "with",
+      1013,
+      1021
+     ],
+     [
+      "questions.",
+      1021,
+      1036
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 1047,
+    "frames": 105,
+    "vo": 1055,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      1056,
+      1066
+     ],
+     [
+      "one,",
+      1066,
+      1073
+     ],
+     [
+      "Do",
+      1077,
+      1082
+     ],
+     [
+      "Hard",
+      1082,
+      1090
+     ],
+     [
+      "Things,",
+      1090,
+      1101
+     ],
+     [
+      "written",
+      1106,
+      1117
+     ],
+     [
+      "by",
+      1117,
+      1122
+     ],
+     [
+      "twin",
+      1122,
+      1129
+     ],
+     [
+      "brothers.",
+      1129,
+      1141
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1152,
+    "frames": 150,
+    "vo": 1160,
+    "wav": "cta",
+    "words": [
+     [
+      "Write",
+      1161,
+      1169
+     ],
+     [
+      "a",
+      1169,
+      1172
+     ],
+     [
+      "note",
+      1172,
+      1179
+     ],
+     [
+      "inside",
+      1179,
+      1188
+     ],
+     [
+      "the",
+      1188,
+      1194
+     ],
+     [
+      "cover.",
+      1194,
+      1202
+     ],
+     [
+      "Links",
+      1213,
+      1221
+     ],
+     [
+      "are",
+      1221,
+      1226
+     ],
+     [
+      "in",
+      1226,
+      1231
+     ],
+     [
+      "the",
+      1231,
+      1236
+     ],
+     [
+      "description.",
+      1236,
+      1251
+     ]
+    ]
+   }
+  ],
+  "total": 1302
+ }
+}
