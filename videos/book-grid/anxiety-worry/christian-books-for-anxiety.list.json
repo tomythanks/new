@@ -1,0 +1,56 @@
+{
+  "slug": "christian-books-for-anxiety",
+  "folder": "anxiety-worry",
+  "audience": "women",
+  "keyword": "christian books for anxiety, christian books on worry",
+  "pin": "tomythanks/new pins/books-for-women/D1.jpg (+ D2.jpg, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "Ab major (C +8)", "transpose": 8, "bpm_a": 90, "bpm_b": 72},
+  "hook": {"l1": "BOOKS FOR", "big": "ANXIETY", "l3": "AND WORRY", "banner": "FOR THE 3 A.M. MIND"},
+  "header": "FOR THE WOMAN WHO WORRIES",
+  "end": {"l1": "BOOKS FOR", "l3": "AN ANXIOUS HEART"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-anxiety",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Does worry wake you at three in the morning? Nine Christian books for an anxious heart.",
+  "cta": {
+    "save": "Save this for a sleepless night",
+    "links": "Full list + links:",
+    "vo": "Start with number six tonight. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1641583002", "title": "Calm My Anxious Heart", "author": "Linda Dillow",
+     "reason": "A woman's study on contentment and trust", "vo": "Number one, Calm My Anxious Heart, by Linda Dillow."},
+    {"n": 2, "isbn": "0978556755", "title": "Running Scared", "author": "Edward T. Welch",
+     "reason": "A counselor answers what fear keeps saying", "vo": "Two, Running Scared, fear and the God of rest."},
+    {"n": 3, "isbn": "1631467921", "title": "Trusting God", "author": "Jerry Bridges",
+     "reason": "When obeying feels easier than trusting", "vo": "Three, Trusting God, by Jerry Bridges."},
+    {"n": 4, "isbn": "1601429649", "title": "Get Out of Your Head", "author": "Jennie Allen",
+     "reason": "For thoughts that loop and spiral", "vo": "Four, Get Out of Your Head, by Jennie Allen."},
+    {"n": 5, "isbn": "0310363543", "title": "Winning the War in Your Mind", "author": "Craig Groeschel",
+     "reason": "Swap the lies for what is true", "vo": "Five, Winning the War in Your Mind, for the lies on repeat."},
+    {"n": 6, "isbn": "1433511851", "title": "Be Still, My Soul", "author": "Nancy Guthrie, editor",
+     "reason": "Keep this one on the nightstand", "vo": "Six, Be Still, My Soul. Keep this one by the bed."},
+    {"n": 7, "isbn": "0736905898", "title": "Overcoming Fear, Worry, and Anxiety", "author": "Elyse Fitzpatrick",
+     "reason": "Written for women, with Bible steps", "vo": "Seven, Overcoming Fear, Worry, and Anxiety, by Elyse Fitzpatrick."},
+    {"n": 8, "isbn": "0801019346", "title": "Fear Fighting", "author": "Kelly Balarie",
+     "reason": "Short bravery practices, plus a 12-week study", "vo": "Eight, Fear Fighting, small brave steps."},
+    {"n": 9, "isbn": "0718074246", "title": "Unshakable Hope", "author": "Max Lucado",
+     "reason": "Twelve promises for shaky seasons", "vo": "Nine, Unshakable Hope, by Max Lucado."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Anxiety and Worry #shorts",
+      "description": "Does worry wake you at three in the morning? These 9 Christian books for anxiety and worry are gentle companions for an anxious heart, from a women's study on contentment to 25 short readings to keep by the bed (#6, Be Still, My Soul).\n\nA gentle note: these books are faith companions, not medical care. If anxiety is affecting your sleep or health, please talk with your doctor or a Christian counselor too.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianwomen #anxiety #christianbooks #worry #faith"
+    },
+    "pinterest": {
+      "title": "Christian Books for Anxiety and Worry: 9 to Calm an Anxious Heart",
+      "description": "Christian books for anxiety and worry: 9 gentle reads for the woman who worries. Calm My Anxious Heart, Trusting God, Be Still, My Soul, Unshakable Hope and more. Tap for the full list of Christian books on anxiety, plus 20 free KJV verse cards. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian books for anxiety and worry, in 20 seconds. If you only get one, make it #6: short readings to keep by the bed.\n\nFull list with links: {list_url}",
+    "bluesky": "Does worry wake you at three in the morning? Nine Christian books for an anxious heart. If you only get one, make it #6, Be Still, My Soul: short readings for a sleepless hour.\n\nFull list with links: {list_url}\n\n#ChristianWomen"
+  }
+}
