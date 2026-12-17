@@ -1,0 +1,56 @@
+{
+  "slug": "christian-books-for-women-over-50",
+  "folder": "women-over-50",
+  "audience": "women 50+",
+  "keyword": "christian books for women over 50, aging with grace books",
+  "pin": "tomythanks/new pins/books-for-women/B1.jpg (+ B2.jpg, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "Eb major (C +3)", "transpose": 3, "bpm_a": 94, "bpm_b": 76},
+  "hook": {"l1": "BOOKS FOR WOMEN", "big": "OVER 50", "l3": "AGING WITH GRACE", "banner": "FOR THIS SEASON"},
+  "header": "FOR THE YEARS AFTER 50",
+  "end": {"l1": "BOOKS FOR", "l3": "WOMEN OVER 50"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-over-50",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Past fifty, and the questions are changing? Nine Christian books for women over fifty.",
+  "cta": {
+    "save": "Save this for your reading chair",
+    "links": "Full list + links:",
+    "vo": "Pick one and read it with a younger woman. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "0849964822", "title": "Nearing Home", "author": "Billy Graham",
+     "reason": "Written in his nineties, on finishing well", "vo": "Number one, Nearing Home, by Billy Graham."},
+    {"n": 2, "isbn": "1433570076", "title": "Aging with Grace", "author": "Sharon Betters & Susan Hunt",
+     "reason": "The gospel's answer to anti-aging culture", "vo": "Two, Aging with Grace, for an anti-aging world."},
+    {"n": 3, "isbn": "0802419003", "title": "Adorned", "author": "Nancy DeMoss Wolgemuth",
+     "reason": "Older and younger women, life to life", "vo": "Three, Adorned, a study of Titus two."},
+    {"n": 4, "isbn": "1433541068", "title": "Finishing Our Course with Joy", "author": "J.I. Packer",
+     "reason": "Old age is for learning, not coasting", "vo": "Four, Finishing Our Course with Joy, by J I Packer."},
+    {"n": 5, "isbn": "0800740963", "title": "Keep a Quiet Heart", "author": "Elisabeth Elliot",
+     "reason": "One hundred short readings", "vo": "Five, Keep a Quiet Heart, short readings for loud days."},
+    {"n": 6, "isbn": "1433552396", "title": "Spiritual Mothering", "author": "Susan Hunt",
+     "reason": "Younger women at church still need you", "vo": "Six, Spiritual Mothering. The younger women still need you."},
+    {"n": 7, "isbn": "0802466427", "title": "A Place of Quiet Rest", "author": "Nancy Leigh DeMoss",
+     "reason": "When quiet time feels like a duty", "vo": "Seven, A Place of Quiet Rest, for your daily quiet time."},
+    {"n": 8, "isbn": "0425186296", "title": "Tramp for the Lord", "author": "Corrie ten Boom",
+     "reason": "Corrie's years after The Hiding Place", "vo": "Eight, Tramp for the Lord, by Corrie ten Boom."},
+    {"n": 9, "isbn": "1433503999", "title": "Rethinking Retirement", "author": "John Piper",
+     "reason": "Only 32 pages, and the boldest", "vo": "Nine, Rethinking Retirement. Only thirty-two pages."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Women Over 50: Aging with Grace #shorts",
+      "description": "Past fifty, and the questions are changing? These 9 Christian books for women over 50 are about aging with grace, finishing well and walking with younger women. Several were written in their authors' eighties and nineties. Short on time? Rethinking Retirement is only 32 pages.\n\nRead them with your King James Bible open, and choose large print or audio when your eyes are tired.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianwomen #agingwithgrace #christianbooks #womenover50 #newyear"
+    },
+    "pinterest": {
+      "title": "Christian Books for Women Over 50: 9 Aging with Grace Books",
+      "description": "Christian books for women over 50: 9 aging with grace books about growing older, finishing well and mentoring younger women. Nearing Home by Billy Graham, Aging with Grace, Adorned, Keep a Quiet Heart and more. Tap for the full list of Christian books for women over 50. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian books for women over 50, in 20 seconds. Short on time? Start with #9: only 32 pages.\n\nFull list with links: {list_url}",
+    "bluesky": "Past fifty, and the questions are changing? Nine Christian books for women over 50 on aging with grace and finishing well. Short on time? Start with #9: only 32 pages.\n\nFull list with links: {list_url}\n\n#ChristianWomen"
+  }
+}

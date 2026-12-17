@@ -1,0 +1,799 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "BOOKS FOR WOMEN",
+  "big": "OVER 50",
+  "l3": "AGING WITH GRACE",
+  "banner": "FOR THIS SEASON"
+ },
+ "header": "FOR THE YEARS AFTER 50",
+ "end": {
+  "l1": "BOOKS FOR",
+  "l3": "WOMEN OVER 50"
+ },
+ "cta": {
+  "save": "Save this for your reading chair",
+  "links": "Full list + links:",
+  "vo": "Pick one and read it with a younger woman. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "0849964822",
+   "title": "Nearing Home",
+   "author": "Billy Graham",
+   "reason": "Written in his nineties, on finishing well",
+   "aspect": 0.665
+  },
+  "2": {
+   "isbn": "1433570076",
+   "title": "Aging with Grace",
+   "author": "Sharon Betters & Susan Hunt",
+   "reason": "The gospel's answer to anti-aging culture",
+   "aspect": 0.6583
+  },
+  "3": {
+   "isbn": "0802419003",
+   "title": "Adorned",
+   "author": "Nancy DeMoss Wolgemuth",
+   "reason": "Older and younger women, life to life",
+   "aspect": 0.6517
+  },
+  "4": {
+   "isbn": "1433541068",
+   "title": "Finishing Our Course with Joy",
+   "author": "J.I. Packer",
+   "reason": "Old age is for learning, not coasting",
+   "aspect": 0.6567
+  },
+  "5": {
+   "isbn": "0800740963",
+   "title": "Keep a Quiet Heart",
+   "author": "Elisabeth Elliot",
+   "reason": "One hundred short readings",
+   "aspect": 0.6683
+  },
+  "6": {
+   "isbn": "1433552396",
+   "title": "Spiritual Mothering",
+   "author": "Susan Hunt",
+   "reason": "Younger women at church still need you",
+   "aspect": 0.6467
+  },
+  "7": {
+   "isbn": "0802466427",
+   "title": "A Place of Quiet Rest",
+   "author": "Nancy Leigh DeMoss",
+   "reason": "When quiet time feels like a duty",
+   "aspect": 0.668
+  },
+  "8": {
+   "isbn": "0425186296",
+   "title": "Tramp for the Lord",
+   "author": "Corrie ten Boom",
+   "reason": "Corrie's years after The Hiding Place",
+   "aspect": 0.64
+  },
+  "9": {
+   "isbn": "1433503999",
+   "title": "Rethinking Retirement",
+   "author": "John Piper",
+   "reason": "Only 32 pages, and the boldest",
+   "aspect": 0.6667
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 171,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Past",
+      9,
+      20
+     ],
+     [
+      "fifty,",
+      20,
+      32
+     ],
+     [
+      "and",
+      36,
+      42
+     ],
+     [
+      "the",
+      42,
+      47
+     ],
+     [
+      "questions",
+      47,
+      60
+     ],
+     [
+      "are",
+      60,
+      65
+     ],
+     [
+      "changing?",
+      65,
+      76
+     ],
+     [
+      "Nine",
+      90,
+      99
+     ],
+     [
+      "Christian",
+      99,
+      114
+     ],
+     [
+      "books",
+      114,
+      124
+     ],
+     [
+      "for",
+      124,
+      130
+     ],
+     [
+      "women",
+      130,
+      140
+     ],
+     [
+      "over",
+      140,
+      149
+     ],
+     [
+      "fifty.",
+      149,
+      158
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 171,
+    "frames": 116,
+    "vo": 179,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      180,
+      191
+     ],
+     [
+      "Rethinking",
+      191,
+      212
+     ],
+     [
+      "Retirement.",
+      212,
+      233
+     ],
+     [
+      "Only",
+      233,
+      244
+     ],
+     [
+      "thirty-two",
+      244,
+      263
+     ],
+     [
+      "pages.",
+      263,
+      276
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 287,
+    "frames": 92,
+    "vo": 295,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      296,
+      305
+     ],
+     [
+      "Tramp",
+      305,
+      315
+     ],
+     [
+      "for",
+      315,
+      321
+     ],
+     [
+      "the",
+      321,
+      328
+     ],
+     [
+      "Lord,",
+      328,
+      336
+     ],
+     [
+      "by",
+      336,
+      342
+     ],
+     [
+      "Corrie",
+      342,
+      352
+     ],
+     [
+      "ten",
+      352,
+      359
+     ],
+     [
+      "Boom.",
+      359,
+      367
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 379,
+    "frames": 118,
+    "vo": 387,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      388,
+      398
+     ],
+     [
+      "A",
+      398,
+      403
+     ],
+     [
+      "Place",
+      403,
+      413
+     ],
+     [
+      "of",
+      413,
+      419
+     ],
+     [
+      "Quiet",
+      419,
+      430
+     ],
+     [
+      "Rest,",
+      430,
+      439
+     ],
+     [
+      "for",
+      439,
+      447
+     ],
+     [
+      "your",
+      447,
+      456
+     ],
+     [
+      "daily",
+      456,
+      466
+     ],
+     [
+      "quiet",
+      466,
+      477
+     ],
+     [
+      "time.",
+      477,
+      486
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 497,
+    "frames": 116,
+    "vo": 505,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      506,
+      513
+     ],
+     [
+      "Spiritual",
+      513,
+      529
+     ],
+     [
+      "Mothering.",
+      529,
+      545
+     ],
+     [
+      "The",
+      545,
+      552
+     ],
+     [
+      "younger",
+      552,
+      565
+     ],
+     [
+      "women",
+      565,
+      575
+     ],
+     [
+      "still",
+      575,
+      585
+     ],
+     [
+      "need",
+      585,
+      594
+     ],
+     [
+      "you.",
+      594,
+      601
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 613,
+    "frames": 109,
+    "vo": 621,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      623,
+      631
+     ],
+     [
+      "Keep",
+      631,
+      640
+     ],
+     [
+      "a",
+      640,
+      644
+     ],
+     [
+      "Quiet",
+      644,
+      654
+     ],
+     [
+      "Heart,",
+      654,
+      663
+     ],
+     [
+      "short",
+      663,
+      673
+     ],
+     [
+      "readings",
+      673,
+      687
+     ],
+     [
+      "for",
+      687,
+      694
+     ],
+     [
+      "loud",
+      694,
+      702
+     ],
+     [
+      "days.",
+      702,
+      711
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 722,
+    "frames": 109,
+    "vo": 730,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      731,
+      740
+     ],
+     [
+      "Finishing",
+      740,
+      757
+     ],
+     [
+      "Our",
+      757,
+      764
+     ],
+     [
+      "Course",
+      764,
+      776
+     ],
+     [
+      "with",
+      776,
+      785
+     ],
+     [
+      "Joy,",
+      785,
+      792
+     ],
+     [
+      "by",
+      792,
+      798
+     ],
+     [
+      "J",
+      798,
+      803
+     ],
+     [
+      "I",
+      803,
+      807
+     ],
+     [
+      "Packer.",
+      807,
+      819
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 831,
+    "frames": 90,
+    "vo": 839,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      840,
+      851
+     ],
+     [
+      "Adorned,",
+      851,
+      865
+     ],
+     [
+      "a",
+      865,
+      869
+     ],
+     [
+      "study",
+      869,
+      880
+     ],
+     [
+      "of",
+      880,
+      886
+     ],
+     [
+      "Titus",
+      886,
+      897
+     ],
+     [
+      "two.",
+      897,
+      905
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 921,
+    "frames": 108,
+    "vo": 929,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      930,
+      938
+     ],
+     [
+      "Aging",
+      938,
+      950
+     ],
+     [
+      "with",
+      950,
+      960
+     ],
+     [
+      "Grace,",
+      960,
+      972
+     ],
+     [
+      "for",
+      972,
+      980
+     ],
+     [
+      "an",
+      980,
+      987
+     ],
+     [
+      "anti-aging",
+      987,
+      1006
+     ],
+     [
+      "world.",
+      1006,
+      1017
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 1029,
+    "frames": 90,
+    "vo": 1037,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      1038,
+      1049
+     ],
+     [
+      "one,",
+      1049,
+      1057
+     ],
+     [
+      "Nearing",
+      1057,
+      1070
+     ],
+     [
+      "Home,",
+      1070,
+      1078
+     ],
+     [
+      "by",
+      1078,
+      1084
+     ],
+     [
+      "Billy",
+      1084,
+      1094
+     ],
+     [
+      "Graham.",
+      1094,
+      1106
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1119,
+    "frames": 162,
+    "vo": 1127,
+    "wav": "cta",
+    "words": [
+     [
+      "Pick",
+      1128,
+      1134
+     ],
+     [
+      "one",
+      1134,
+      1140
+     ],
+     [
+      "and",
+      1140,
+      1145
+     ],
+     [
+      "read",
+      1145,
+      1152
+     ],
+     [
+      "it",
+      1152,
+      1157
+     ],
+     [
+      "with",
+      1157,
+      1163
+     ],
+     [
+      "a",
+      1163,
+      1167
+     ],
+     [
+      "younger",
+      1167,
+      1177
+     ],
+     [
+      "woman.",
+      1177,
+      1185
+     ],
+     [
+      "Links",
+      1198,
+      1206
+     ],
+     [
+      "are",
+      1206,
+      1212
+     ],
+     [
+      "in",
+      1212,
+      1217
+     ],
+     [
+      "the",
+      1217,
+      1223
+     ],
+     [
+      "description.",
+      1223,
+      1239
+     ]
+    ]
+   }
+  ],
+  "total": 1281
+ }
+}

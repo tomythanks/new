@@ -1,239 +1,242 @@
 {
- "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts). Theme for every list: Dads navy/rust/beige (Tomy, 2026-12-16). Version B also goes to Bluesky via Buffer, same day 21:00 ICT (Tomy, 2026-12-17).",
- "statuses": "todo | review | blocked | done",
- "items": [
-  {
-   "folder": "dads",
-   "pin_folder": "men-books-2026-12 (dads)",
-   "keywords": "christian books for dads",
-   "season": "Father's Day, birthdays",
-   "suggested_date": null,
-   "status": "done",
-   "note": "made before the queue existed"
-  },
-  {
-   "folder": "women-must-reads-2027",
-   "pin_folder": "books-for-women (A)",
-   "keywords": "christian books for women, christian books to read in 2027",
-   "season": "New Year 2027 reading list",
-   "suggested_date": "2026-12-26",
-   "status": "done",
-   "slug": "christian-books-for-women-2027",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-2027",
-   "built": "2026-12-16",
-   "posts": {
-    "youtube_short_B": {
-     "tool": "Zernio",
-     "id": "6b22c12c00afbb21ecf1278e",
-     "status": "scheduled",
-     "date": "2026-12-26 21:00 ICT"
+  "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts). Theme for every list: Dads navy/rust/beige (Tomy, 2026-12-16). Version B also goes to Bluesky via Buffer, same day 21:00 ICT (Tomy, 2026-12-17).",
+  "statuses": "todo | review | blocked | done",
+  "items": [
+    {
+      "folder": "dads",
+      "pin_folder": "men-books-2026-12 (dads)",
+      "keywords": "christian books for dads",
+      "season": "Father's Day, birthdays",
+      "suggested_date": null,
+      "status": "done",
+      "note": "made before the queue existed"
     },
-    "pinterest_video_A": {
-     "tool": "Buffer",
-     "id": "6b22c122fc129efdca50df7e",
-     "status": "scheduled",
-     "board": "Christian Books for Women",
-     "date": "2026-12-26 21:00 ICT"
+    {
+      "folder": "women-must-reads-2027",
+      "pin_folder": "books-for-women (A)",
+      "keywords": "christian books for women, christian books to read in 2027",
+      "season": "New Year 2027 reading list",
+      "suggested_date": "2026-12-26",
+      "status": "done",
+      "slug": "christian-books-for-women-2027",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-2027",
+      "built": "2026-12-16",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b22c12c00afbb21ecf1278e",
+          "status": "scheduled",
+          "date": "2026-12-26 21:00 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b22c122fc129efdca50df7e",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2026-12-26 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b22c124382a1f2772981a45",
+          "status": "draft (Substack channel full, 10/10)",
+          "date": "2026-12-26 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-voiceover.mp4"
+      },
+      "bluesky_buffer_B": "6b2374c7df101201b0d672f2"
     },
-    "substack_note_A": {
-     "tool": "Buffer",
-     "id": "6b22c124382a1f2772981a45",
-     "status": "draft (Substack channel full, 10/10)",
-     "date": "2026-12-26 20:00 ICT"
+    {
+      "folder": "women-devotionals",
+      "pin_folder": "christian-books-devotionals-teens (women devotionals)",
+      "keywords": "christian devotional books for women, best devotionals 2027",
+      "season": "New Year: start a devotional in January",
+      "suggested_date": "2026-12-29",
+      "status": "done",
+      "slug": "christian-devotional-books-for-women",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-devotionals",
+      "built": "2026-12-16",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b23677a06a7587b947389a2",
+          "status": "scheduled",
+          "date": "2026-12-29 21:00 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b2367669e2b71323a159c62",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2026-12-29 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b23677e7f34d5a51fd67bfe",
+          "status": "draft (Substack channel full, 10/10)",
+          "date": "2026-12-29 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-voiceover.mp4"
+      },
+      "bluesky_buffer_B": "6b2374c9f2e4ce8c6e61beaa"
+    },
+    {
+      "folder": "bible-study-guides",
+      "pin_folder": "book-grid-romance-study-2026-12 (bible study guides)",
+      "keywords": "bible study books for women, christian bible study guides",
+      "season": "New Year: a study for 2027",
+      "suggested_date": "2027-01-01",
+      "status": "done",
+      "slug": "bible-study-books-for-women",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-bible-study-guides",
+      "built": "2026-12-17",
+      "scheduled": "2027-01-01 21:00 ICT",
+      "youtube_zernio": "6b236af053397707088b6950",
+      "pinterest_buffer": "6b236aebdf101201b0d36cd2",
+      "substack_note_draft": "6b236aeef2e4ce8c6e5ecf4a",
+      "buffer_video_asset": "6b236a9133370e5eb9cdc281",
+      "bluesky_buffer_B": "6b2374cab22d0a9fb24c9197"
+    },
+    {
+      "folder": "prayer",
+      "pin_folder": "book-grid-prayer-fiction-2026-12 (prayer)",
+      "keywords": "christian books on prayer, books about prayer",
+      "season": "New Year: grow your prayer life in 2027",
+      "suggested_date": "2027-01-04",
+      "status": "done",
+      "slug": "christian-books-on-prayer",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-on-prayer",
+      "built": "2026-12-17",
+      "scheduled": "2027-01-04 21:00 ICT",
+      "youtube_zernio": "6b237042cdd3c5ad8387a232",
+      "pinterest_buffer": "6b2370497f34d5a51fd96262",
+      "substack_note_draft": "6b23704b9e2b71323a187616",
+      "buffer_video_asset": "6b237010a1932889a03545ff",
+      "bluesky_buffer_B": "6b2374ccf2e4ce8c6e61c81c"
+    },
+    {
+      "folder": "men-new-list",
+      "pin_folder": "men-books-2026-12 (men vol2 / new list)",
+      "keywords": "christian books for men, books for christian husbands to read",
+      "season": "New Year reading for him; birthdays",
+      "suggested_date": "2027-01-07",
+      "status": "done",
+      "slug": "christian-books-for-men-new-list",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-men-new-list",
+      "built": "2026-12-17",
+      "scheduled": "2027-01-07 21:00 ICT",
+      "youtube_zernio": "6b23741e4d7a315c5a33b35f",
+      "pinterest_buffer": "6b237425f2e4ce8c6e619ce4",
+      "substack_note_draft": "6b237428b22d0a9fb24c5df2",
+      "buffer_video_asset": "6b23741aa4a1a0822c68506b",
+      "bluesky_buffer_B": "6b2374ceb22d0a9fb24c91ad"
+    },
+    {
+      "folder": "teens",
+      "pin_folder": "christian-books-devotionals-teens (teens)",
+      "keywords": "christian books for teens, gifts for christian teens",
+      "season": "New Year; birthdays, graduation",
+      "suggested_date": "2027-01-10",
+      "status": "done",
+      "slug": "christian-books-for-teens",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-teens",
+      "built": "2026-12-17",
+      "scheduled": "2027-01-10 21:00 ICT (YouTube 21:15)",
+      "pinterest_board": "Christian Books for Kids (no teens board, Tomy OK)",
+      "youtube_zernio": "6b237b7f064cc88d1efe5e3f",
+      "pinterest_buffer": "6b237b8bb22d0a9fb24eb24d",
+      "bluesky_buffer_B": "6b237b8e4de1011d29ff1f2a",
+      "substack_note_draft": "6b237b907f34d5a51fdc720a",
+      "buffer_video_asset": "6b2377cd3cbe995058304d17",
+      "buffer_video_asset_B": "6b2377cf161fdbf878361db0"
+    },
+    {
+      "folder": "women-over-50",
+      "pin_folder": "books-for-women (B)",
+      "keywords": "christian books for women over 50, aging with grace books",
+      "season": "New Year; Mother's Day",
+      "suggested_date": "2027-01-13",
+      "status": "review",
+      "slug": "christian-books-for-women-over-50",
+      "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-over-50",
+      "built": "2026-12-17"
+    },
+    {
+      "folder": "anxiety-worry",
+      "pin_folder": "books-for-women (D)",
+      "keywords": "christian books for anxiety, christian books on worry",
+      "season": "New Year, calm start; evergreen. Gentle tone, no hype",
+      "suggested_date": "2027-01-16",
+      "status": "todo"
+    },
+    {
+      "folder": "faith-fiction",
+      "pin_folder": "book-grid-prayer-fiction-2026-12 (faith fiction)",
+      "keywords": "christian fiction books for women, faith fiction",
+      "season": "Winter reading; New Year",
+      "suggested_date": "2027-01-19",
+      "status": "todo"
+    },
+    {
+      "folder": "husbands",
+      "pin_folder": "men-books-2026-12 (husbands)",
+      "keywords": "christian books for husbands, gift for christian husband",
+      "season": "Valentine's Day",
+      "suggested_date": "2027-01-24",
+      "status": "todo"
+    },
+    {
+      "folder": "marriage-wives",
+      "pin_folder": "books-for-women (E)",
+      "keywords": "christian marriage books for wives",
+      "season": "Valentine's Day",
+      "suggested_date": "2027-01-28",
+      "status": "todo"
+    },
+    {
+      "folder": "romance",
+      "pin_folder": "book-grid-romance-study-2026-12 (romance)",
+      "keywords": "christian romance books, clean christian romance",
+      "season": "Valentine's Day",
+      "suggested_date": "2027-02-01",
+      "status": "todo"
+    },
+    {
+      "folder": "kids-4-8",
+      "pin_folder": "kids-books-2026-12 (m)",
+      "keywords": "christian books for kids ages 4-8, christian picture books",
+      "season": "Birthdays and Easter baskets; copy aimed at grandmas. Don't push the Christmas titles in the copy",
+      "suggested_date": "2027-02-05",
+      "status": "todo"
+    },
+    {
+      "folder": "kids-8-12",
+      "pin_folder": "kids-books-2026-12 (o)",
+      "keywords": "christian books for kids 8-12, christian chapter books",
+      "season": "Birthdays and Easter baskets; for grandmas",
+      "suggested_date": "2027-02-09",
+      "status": "todo"
+    },
+    {
+      "folder": "toddlers",
+      "pin_folder": "kids-books-2026-12 (t)",
+      "keywords": "christian board books for toddlers, baby christian books",
+      "season": "Baby showers, birthdays, Easter; for grandmas",
+      "suggested_date": "2027-02-13",
+      "status": "todo"
+    },
+    {
+      "folder": "grief",
+      "pin_folder": "books-for-women (C)",
+      "keywords": "christian books on grief, books for a grieving friend",
+      "season": "Evergreen, sympathy gift. Soft, slow music; no \"sale\" or gift-hype wording; CTA \"Save this for a friend who is grieving\"",
+      "suggested_date": "2027-02-17",
+      "status": "todo"
     }
-   },
-   "video_urls": {
-    "A": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-music-20s.mp4",
-    "B": "https://raw.githubusercontent.com/tomythanks/new/ca15732f36d7b53f46d5f78205fa79e7260b5666/videos/book-grid/women-must-reads-2027/christian-books-for-women-2027-voiceover.mp4"
-   },
-   "bluesky_buffer_B": "6b2374c7df101201b0d672f2"
-  },
-  {
-   "folder": "women-devotionals",
-   "pin_folder": "christian-books-devotionals-teens (women devotionals)",
-   "keywords": "christian devotional books for women, best devotionals 2027",
-   "season": "New Year: start a devotional in January",
-   "suggested_date": "2026-12-29",
-   "status": "done",
-   "slug": "christian-devotional-books-for-women",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-devotionals",
-   "built": "2026-12-16",
-   "posts": {
-    "youtube_short_B": {
-     "tool": "Zernio",
-     "id": "6b23677a06a7587b947389a2",
-     "status": "scheduled",
-     "date": "2026-12-29 21:00 ICT"
-    },
-    "pinterest_video_A": {
-     "tool": "Buffer",
-     "id": "6b2367669e2b71323a159c62",
-     "status": "scheduled",
-     "board": "Christian Books for Women",
-     "date": "2026-12-29 21:00 ICT"
-    },
-    "substack_note_A": {
-     "tool": "Buffer",
-     "id": "6b23677e7f34d5a51fd67bfe",
-     "status": "draft (Substack channel full, 10/10)",
-     "date": "2026-12-29 20:00 ICT"
-    }
-   },
-   "video_urls": {
-    "A": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-music-20s.mp4",
-    "B": "https://raw.githubusercontent.com/tomythanks/new/c4c81e230a37a753e5eecafbfdf183117e77a9f6/videos/book-grid/women-devotionals/christian-devotional-books-for-women-voiceover.mp4"
-   },
-   "bluesky_buffer_B": "6b2374c9f2e4ce8c6e61beaa"
-  },
-  {
-   "folder": "bible-study-guides",
-   "pin_folder": "book-grid-romance-study-2026-12 (bible study guides)",
-   "keywords": "bible study books for women, christian bible study guides",
-   "season": "New Year: a study for 2027",
-   "suggested_date": "2027-01-01",
-   "status": "done",
-   "slug": "bible-study-books-for-women",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-bible-study-guides",
-   "built": "2026-12-17",
-   "scheduled": "2027-01-01 21:00 ICT",
-   "youtube_zernio": "6b236af053397707088b6950",
-   "pinterest_buffer": "6b236aebdf101201b0d36cd2",
-   "substack_note_draft": "6b236aeef2e4ce8c6e5ecf4a",
-   "buffer_video_asset": "6b236a9133370e5eb9cdc281",
-   "bluesky_buffer_B": "6b2374cab22d0a9fb24c9197"
-  },
-  {
-   "folder": "prayer",
-   "pin_folder": "book-grid-prayer-fiction-2026-12 (prayer)",
-   "keywords": "christian books on prayer, books about prayer",
-   "season": "New Year: grow your prayer life in 2027",
-   "suggested_date": "2027-01-04",
-   "status": "done",
-   "slug": "christian-books-on-prayer",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-on-prayer",
-   "built": "2026-12-17",
-   "scheduled": "2027-01-04 21:00 ICT",
-   "youtube_zernio": "6b237042cdd3c5ad8387a232",
-   "pinterest_buffer": "6b2370497f34d5a51fd96262",
-   "substack_note_draft": "6b23704b9e2b71323a187616",
-   "buffer_video_asset": "6b237010a1932889a03545ff",
-   "bluesky_buffer_B": "6b2374ccf2e4ce8c6e61c81c"
-  },
-  {
-   "folder": "men-new-list",
-   "pin_folder": "men-books-2026-12 (men vol2 / new list)",
-   "keywords": "christian books for men, books for christian husbands to read",
-   "season": "New Year reading for him; birthdays",
-   "suggested_date": "2027-01-07",
-   "status": "done",
-   "slug": "christian-books-for-men-new-list",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-men-new-list",
-   "built": "2026-12-17",
-   "scheduled": "2027-01-07 21:00 ICT",
-   "youtube_zernio": "6b23741e4d7a315c5a33b35f",
-   "pinterest_buffer": "6b237425f2e4ce8c6e619ce4",
-   "substack_note_draft": "6b237428b22d0a9fb24c5df2",
-   "buffer_video_asset": "6b23741aa4a1a0822c68506b",
-   "bluesky_buffer_B": "6b2374ceb22d0a9fb24c91ad"
-  },
-  {
-   "folder": "teens",
-   "pin_folder": "christian-books-devotionals-teens (teens)",
-   "keywords": "christian books for teens, gifts for christian teens",
-   "season": "New Year; birthdays, graduation",
-   "suggested_date": "2027-01-10",
-   "status": "done",
-   "slug": "christian-books-for-teens",
-   "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-teens",
-   "built": "2026-12-17",
-   "scheduled": "2027-01-10 21:00 ICT (YouTube 21:15)",
-   "pinterest_board": "Christian Books for Kids (no teens board, Tomy OK)",
-   "youtube_zernio": "6b237b7f064cc88d1efe5e3f",
-   "pinterest_buffer": "6b237b8bb22d0a9fb24eb24d",
-   "bluesky_buffer_B": "6b237b8e4de1011d29ff1f2a",
-   "substack_note_draft": "6b237b907f34d5a51fdc720a",
-   "buffer_video_asset": "6b2377cd3cbe995058304d17",
-   "buffer_video_asset_B": "6b2377cf161fdbf878361db0"
-  },
-  {
-   "folder": "women-over-50",
-   "pin_folder": "books-for-women (B)",
-   "keywords": "christian books for women over 50, aging with grace books",
-   "season": "New Year; Mother's Day",
-   "suggested_date": "2027-01-13",
-   "status": "todo"
-  },
-  {
-   "folder": "anxiety-worry",
-   "pin_folder": "books-for-women (D)",
-   "keywords": "christian books for anxiety, christian books on worry",
-   "season": "New Year, calm start; evergreen. Gentle tone, no hype",
-   "suggested_date": "2027-01-16",
-   "status": "todo"
-  },
-  {
-   "folder": "faith-fiction",
-   "pin_folder": "book-grid-prayer-fiction-2026-12 (faith fiction)",
-   "keywords": "christian fiction books for women, faith fiction",
-   "season": "Winter reading; New Year",
-   "suggested_date": "2027-01-19",
-   "status": "todo"
-  },
-  {
-   "folder": "husbands",
-   "pin_folder": "men-books-2026-12 (husbands)",
-   "keywords": "christian books for husbands, gift for christian husband",
-   "season": "Valentine's Day",
-   "suggested_date": "2027-01-24",
-   "status": "todo"
-  },
-  {
-   "folder": "marriage-wives",
-   "pin_folder": "books-for-women (E)",
-   "keywords": "christian marriage books for wives",
-   "season": "Valentine's Day",
-   "suggested_date": "2027-01-28",
-   "status": "todo"
-  },
-  {
-   "folder": "romance",
-   "pin_folder": "book-grid-romance-study-2026-12 (romance)",
-   "keywords": "christian romance books, clean christian romance",
-   "season": "Valentine's Day",
-   "suggested_date": "2027-02-01",
-   "status": "todo"
-  },
-  {
-   "folder": "kids-4-8",
-   "pin_folder": "kids-books-2026-12 (m)",
-   "keywords": "christian books for kids ages 4-8, christian picture books",
-   "season": "Birthdays and Easter baskets; copy aimed at grandmas. Don't push the Christmas titles in the copy",
-   "suggested_date": "2027-02-05",
-   "status": "todo"
-  },
-  {
-   "folder": "kids-8-12",
-   "pin_folder": "kids-books-2026-12 (o)",
-   "keywords": "christian books for kids 8-12, christian chapter books",
-   "season": "Birthdays and Easter baskets; for grandmas",
-   "suggested_date": "2027-02-09",
-   "status": "todo"
-  },
-  {
-   "folder": "toddlers",
-   "pin_folder": "kids-books-2026-12 (t)",
-   "keywords": "christian board books for toddlers, baby christian books",
-   "season": "Baby showers, birthdays, Easter; for grandmas",
-   "suggested_date": "2027-02-13",
-   "status": "todo"
-  },
-  {
-   "folder": "grief",
-   "pin_folder": "books-for-women (C)",
-   "keywords": "christian books on grief, books for a grieving friend",
-   "season": "Evergreen, sympathy gift. Soft, slow music; no \"sale\" or gift-hype wording; CTA \"Save this for a friend who is grieving\"",
-   "suggested_date": "2027-02-17",
-   "status": "todo"
-  }
- ]
+  ]
 }
