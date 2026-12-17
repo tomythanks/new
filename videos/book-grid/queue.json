@@ -89,10 +89,15 @@
    "keywords": "bible study books for women, christian bible study guides",
    "season": "New Year: a study for 2027",
    "suggested_date": "2027-01-01",
-   "status": "review",
+   "status": "done",
    "slug": "bible-study-books-for-women",
    "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-bible-study-guides",
-   "built": "2026-12-17"
+   "built": "2026-12-17",
+   "scheduled": "2027-01-01 21:00 ICT",
+   "youtube_zernio": "6b236af053397707088b6950",
+   "pinterest_buffer": "6b236aebdf101201b0d36cd2",
+   "substack_note_draft": "6b236aeef2e4ce8c6e5ecf4a",
+   "buffer_video_asset": "6b236a9133370e5eb9cdc281"
   },
   {
    "folder": "prayer",
