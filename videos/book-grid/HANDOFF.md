@@ -9,10 +9,7 @@
 - Mọi id đã đăng nằm trong `queue.json` (posts / video_urls / buffer_video_asset / bluesky_buffer_B).
 
 ## 2. Skill ở đâu (QUAN TRỌNG)
-- Skill `poh-book-grid-video` CHƯA có trên `main` của tomythanks/path-of-the-heart. Nó chỉ nằm trên branch `claude/jolly-clarke-5e0e9d` (commits aeb9b6c, 404cbdd, 3d1e2ec).
-- Phiên mới phải lấy skill từ branch đó:
-  `git fetch origin claude/jolly-clarke-5e0e9d && git checkout origin/claude/jolly-clarke-5e0e9d -- .claude/skills/poh-book-grid-video`
-  (hoặc Tomy duyệt merge branch đó vào main một lần để khỏi phải làm bước này).
+- Skill `poh-book-grid-video` đã ở `main` của tomythanks/path-of-the-heart (`.claude/skills/poh-book-grid-video`, merge 2026-12-17, commit 1bce966). Phiên mới mở từ main là có skill.
 - Bản sao script đã dùng cho mỗi video cũng nằm trong `videos/book-grid/<folder>/source/scripts/`.
 - Lệnh: `build.py prep --list <list.json> --work <dir>` → `stills` → `render` → `sheets` (xem SKILL.md).
 - Cài: `pip install --break-system-packages kokoro-onnx soundfile scipy pillow numpy`; node 22, ffmpeg, Chrome `/usr/bin/google-chrome`. `prep` tự tải Kokoro và chạy npm install.
