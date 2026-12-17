@@ -1,0 +1,55 @@
+{
+  "slug": "bible-study-books-for-women",
+  "folder": "bible-study-guides",
+  "audience": "women",
+  "keyword": "bible study books for women, christian bible study guides",
+  "pin": "tomythanks/new pins/book-grid-romance-study-2026-12/christian-books-for-women-bible-study-guides-pin1.jpg",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "G major (C +7)", "transpose": 7, "bpm_a": 104, "bpm_b": 80},
+  "hook": {"l1": "9 WOMEN'S", "big": "STUDIES", "l3": "FOR WINTER", "banner": "SOLO OR GROUP"},
+  "header": "A BIBLE STUDY FOR 2027",
+  "end": {"l1": "BIBLE STUDIES", "l3": "TO START"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-bible-study-guides",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Is your church starting a women's study in January? Here are nine Bible study guides.",
+  "cta": {
+    "save": "Save this for your women's group",
+    "links": "Full list + links:",
+    "vo": "Start with the shortest one and finish it. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1430096950", "title": "Breaking Free", "author": "Beth Moore",
+     "reason": "Beth Moore's study on freedom in Christ", "vo": "Number one, Breaking Free, on freedom in Christ."},
+    {"n": 2, "isbn": "1087776074", "title": "Revelation", "author": "Jen Wilkin",
+     "reason": "A study of the Bible's last book", "vo": "Two, Revelation, by Jen Wilkin."},
+    {"n": 3, "isbn": "1430093269", "title": "Psalm 23", "author": "Jennifer Rothschild",
+     "reason": "A whole study on one psalm", "vo": "Three, Psalm twenty-three, a whole study on one psalm."},
+    {"n": 4, "isbn": "1087788943", "title": "Luke in the Land", "author": "Kristi McLelland",
+     "reason": "Through the Gospel of Luke, with video", "vo": "Four, Luke in the Land, through the Gospel of Luke."},
+    {"n": 5, "isbn": "0310170419", "title": "The Lie You Don't Know You Believe", "author": "Jennie Allen",
+     "reason": "Jesus and the devil in Matthew", "vo": "Five, The Lie You Don't Know You Believe, from Matthew."},
+    {"n": 6, "isbn": "0310105838", "title": "Jesus Study Guide", "author": "Max Lucado",
+     "reason": "Only 128 pages, the easiest to finish", "vo": "Six, the Jesus Study Guide. New to studies? Start here."},
+    {"n": 7, "isbn": "0310169453", "title": "Song of Songs", "author": "Lisa Harper",
+     "reason": "A 144-page study on Song of Songs", "vo": "Seven, Song of Songs, by Lisa Harper."},
+    {"n": 8, "isbn": "0310179831", "title": "He Chose the Nails", "author": "Max Lucado",
+     "reason": "A study on the cross, with video", "vo": "Eight, He Chose the Nails, on the cross."},
+    {"n": 9, "isbn": "0310173892", "title": "A Jesus-Shaped Life", "author": "Lisa Harper",
+     "reason": "For women ready to go deeper", "vo": "Nine, A Jesus-Shaped Life, for going deeper."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Bible Study Books for Women to Start in 2027 #shorts",
+      "description": "Is your church starting a women's Bible study in January, or do you want one to work through alone? These 9 Bible study books for women are study guides, made to be done a session at a time, most with video. New to studies? Start with the Jesus Study Guide: only 128 pages.\n\nKeep your King James Bible open beside you and read each verse there first.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#biblestudy #christianwomen #womensbiblestudy #newyear #christianbooks"
+    },
+    "pinterest": {
+      "title": "Bible Study Books for Women: 9 Christian Bible Study Guides for 2027",
+      "description": "Bible study books for women to start in January: 9 Christian Bible study guides for a women's group or for studying alone. Breaking Free, Luke in the Land, Psalm 23, Jesus Study Guide and more, most with video. Tap for the full list of women's Bible study guides. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Bible study guides for women, in 20 seconds. Never finished a study? Start with #6: only 128 pages.\n\nFull list with links: {list_url}"
+  }
+}

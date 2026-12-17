@@ -1,0 +1,48 @@
+{
+ "bible-study-books-for-women-music-20s.mp4": {
+  "duration": 19.9,
+  "size_mb": 8.3,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1"
+   },
+   {
+    "codec_type": "audio",
+    "codec_name": "aac",
+    "width": null,
+    "height": null,
+    "r_frame_rate": "0/0"
+   }
+  ],
+  "mean_db": "-16.1",
+  "max_db": "-1.5",
+  "decode_errors": "none"
+ },
+ "bible-study-books-for-women-voiceover.mp4": {
+  "duration": 39.966667,
+  "size_mb": 13.36,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1"
+   },
+   {
+    "codec_type": "audio",
+    "codec_name": "aac",
+    "width": null,
+    "height": null,
+    "r_frame_rate": "0/0"
+   }
+  ],
+  "mean_db": "-17.0",
+  "max_db": "-1.4",
+  "decode_errors": "none"
+ }
+}
