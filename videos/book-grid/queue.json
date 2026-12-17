@@ -208,10 +208,46 @@
       "keywords": "christian books for anxiety, christian books on worry",
       "season": "New Year, calm start; evergreen. Gentle tone, no hype",
       "suggested_date": "2027-01-16",
-      "status": "review",
+      "status": "done",
       "slug": "christian-books-for-anxiety",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-anxiety",
-      "built": "2026-12-17"
+      "built": "2026-12-17",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b2381564cd1bb0cc2587411",
+          "status": "scheduled",
+          "date": "2027-01-16 21:01 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b238161f2e4ce8c6e65b5f0",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2027-01-16 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b238164df101201b0dabdbe",
+          "status": "scheduled",
+          "date": "2027-01-16 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b2381677f34d5a51fde5f19",
+          "status": "draft (Substack channel full)",
+          "date": "2027-01-16 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/aa478f80d06409ab30b0eb363c6bc3e9321b2f26/videos/book-grid/anxiety-worry/christian-books-for-anxiety-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/aa478f80d06409ab30b0eb363c6bc3e9321b2f26/videos/book-grid/anxiety-worry/christian-books-for-anxiety-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b23815733370e5eb9cdd43a",
+        "B": "6b238158a4a1a0822c685abe"
+      },
+      "bluesky_buffer_B": "6b238164df101201b0dabdbe"
     },
     {
       "folder": "faith-fiction",
