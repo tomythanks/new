@@ -105,10 +105,15 @@
    "keywords": "christian books on prayer, books about prayer",
    "season": "New Year: grow your prayer life in 2027",
    "suggested_date": "2027-01-04",
-   "status": "review",
+   "status": "done",
    "slug": "christian-books-on-prayer",
    "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-on-prayer",
-   "built": "2026-12-17"
+   "built": "2026-12-17",
+   "scheduled": "2027-01-04 21:00 ICT",
+   "youtube_zernio": "6b237042cdd3c5ad8387a232",
+   "pinterest_buffer": "6b2370497f34d5a51fd96262",
+   "substack_note_draft": "6b23704b9e2b71323a187616",
+   "buffer_video_asset": "6b237010a1932889a03545ff"
   },
   {
    "folder": "men-new-list",
