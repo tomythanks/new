@@ -1,0 +1,9 @@
+#1 0143035037 At Home in Mitford: openlibrary (305, 500)  https://www.christianbook.com/apps/search?Ntt=9780143035039
+#2 0800792904 Christy: openlibrary (315, 475)  https://www.christianbook.com/apps/search?Ntt=9780800792909
+#3 0764234382 Love Comes Softly: christianbook (389, 600)  https://www.christianbook.com/apps/search?Ntt=9780764234385
+#4 1414370660 The Last Sin Eater: christianbook (400, 600)  https://www.christianbook.com/apps/search?Ntt=9781414370668
+#5 1414375492 A Voice in the Wind: christianbook (400, 600)  https://www.christianbook.com/apps/search?Ntt=9781414375496
+#6 0764221973 Hidden Places: christianbook (388, 600)  https://www.christianbook.com/apps/search?Ntt=9780764221972
+#7 0842356223 Redemption: openlibrary (316, 475)  https://www.christianbook.com/apps/search?Ntt=9780842356220
+#8 0764204637 The Shunning: christianbook (388, 600)  https://www.christianbook.com/apps/search?Ntt=9780764204630
+#9 0842359915 Safely Home: openlibrary (317, 500)  https://www.christianbook.com/apps/search?Ntt=9780842359917

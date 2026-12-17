@@ -1,0 +1,56 @@
+{
+  "slug": "christian-books-for-women-faith-fiction",
+  "folder": "faith-fiction",
+  "audience": "women",
+  "keyword": "christian fiction books for women, faith fiction",
+  "pin": "tomythanks/new pins/book-grid-prayer-fiction-2026-12/christian-books-for-women-faith-fiction-pin1.jpg (+ pin2, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "Db major (C +1)", "transpose": 1, "bpm_a": 106, "bpm_b": 90},
+  "hook": {"l1": "FAITH FICTION", "big": "NOVELS", "l3": "FOR WINTER EVENINGS", "banner": "9 STORIES TO PASS ON"},
+  "header": "A NOVEL FOR TONIGHT",
+  "end": {"l1": "FAITH FICTION", "l3": "FOR WOMEN"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-faith-fiction",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Need a good story for winter evenings? Nine Christian novels for women.",
+  "cta": {
+    "save": "Save this for your next novel",
+    "links": "Full list + links:",
+    "vo": "Ten pages a night is enough. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "0143035037", "title": "At Home in Mitford", "author": "Jan Karon",
+     "reason": "Small-town rector, first of the series", "vo": "Number one, At Home in Mitford, by Jan Karon."},
+    {"n": 2, "isbn": "0800792904", "title": "Christy", "author": "Catherine Marshall",
+     "reason": "A young teacher in the Appalachian mountains", "vo": "Two, Christy, by Catherine Marshall."},
+    {"n": 3, "isbn": "0764234382", "title": "Love Comes Softly", "author": "Janette Oke",
+     "reason": "A prairie widow, in 234 pages", "vo": "Three, Love Comes Softly, a short one to share."},
+    {"n": 4, "isbn": "1414370660", "title": "The Last Sin Eater", "author": "Francine Rivers",
+     "reason": "A mountain girl carrying old guilt", "vo": "Four, The Last Sin Eater, by Francine Rivers."},
+    {"n": 5, "isbn": "1414375492", "title": "A Voice in the Wind", "author": "Francine Rivers",
+     "reason": "A Jewish slave girl in ancient Rome", "vo": "Five, A Voice in the Wind, set in ancient Rome."},
+    {"n": 6, "isbn": "0764221973", "title": "Hidden Places", "author": "Lynn Austin",
+     "reason": "A widow, three children and an orchard", "vo": "Six, Hidden Places, by Lynn Austin."},
+    {"n": 7, "isbn": "0842356223", "title": "Redemption", "author": "Karen Kingsbury & Gary Smalley",
+     "reason": "Start here for the Baxter family", "vo": "Seven, Redemption, the first Baxter family book."},
+    {"n": 8, "isbn": "0764204637", "title": "The Shunning", "author": "Beverly Lewis",
+     "reason": "An Amish daughter in Lancaster County", "vo": "Eight, The Shunning, by Beverly Lewis."},
+    {"n": 9, "isbn": "0842359915", "title": "Safely Home", "author": "Randy Alcorn",
+     "reason": "Faith under persecution in China", "vo": "Nine, Safely Home, by Randy Alcorn. Save it for a quiet week."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Fiction Books for Women #shorts",
+      "description": "Need a good story for winter evenings? These 9 Christian fiction books for women put faith at the center without turning into a sermon, from Christy (1967) and Love Comes Softly to Mitford, the Baxter family and The Shunning.\n\nTen pages a night is enough. Pass it on when you finish.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianfiction #christianwomen #christianbooks #faithfiction #winterreading"
+    },
+    "pinterest": {
+      "title": "Christian Fiction Books for Women: 9 Faith Novels to Read This Winter",
+      "description": "Christian fiction books for women: 9 faith novels for winter evenings. Christy, Love Comes Softly, At Home in Mitford, A Voice in the Wind, The Shunning and more. Tap for the full list of Christian fiction for women, plus a free large print KJV word search. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian novels for women, in 20 seconds. Short on time? Start with #3, Love Comes Softly: 234 pages.\n\nFull list with links: {list_url}",
+    "bluesky": "Need a good story for winter evenings? Nine Christian novels for women, from Christy to Mitford. Short on time? Start with #3, Love Comes Softly: 234 pages.\n\nFull list with links: {list_url}\n\n#ChristianFiction"
+  }
+}
