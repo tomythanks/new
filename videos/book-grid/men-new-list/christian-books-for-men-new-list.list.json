@@ -1,0 +1,55 @@
+{
+  "slug": "christian-books-for-men-new-list",
+  "folder": "men-new-list",
+  "audience": "women buying for men",
+  "keyword": "christian books for men, books for christian husbands to read",
+  "pin": "tomythanks/new pins/men-books-2026-12/christian-books-men-vol2-1.jpg (+ christian-books-men-newlist-2.jpg, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "E major (C +4)", "transpose": 4, "bpm_a": 102, "bpm_b": 78},
+  "hook": {"l1": "9 NEW BOOKS", "big": "FOR MEN", "l3": "VOLUME TWO", "banner": "TRUE STORIES INSIDE"},
+  "header": "A NEW LIST FOR HIM",
+  "end": {"l1": "BOOKS FOR", "l3": "THE MEN YOU LOVE"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-men-new-list",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Buying for your husband or your grown son? Nine more Christian books for men, with no repeats.",
+  "cta": {
+    "save": "Save this for his birthday",
+    "links": "Full list + links:",
+    "vo": "Write one line inside the cover for him. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "0842339655", "title": "The Holiness of God", "author": "R.C. Sproul",
+     "reason": "What it means that God is holy", "vo": "Number one, The Holiness of God, by R C Sproul."},
+    {"n": 2, "isbn": "0310345863", "title": "The Case for Christ", "author": "Lee Strobel",
+     "reason": "An atheist journalist checks the evidence", "vo": "Two, The Case for Christ, for the man who likes facts."},
+    {"n": 3, "isbn": "0825446775", "title": "The Heavenly Man", "author": "Brother Yun",
+     "reason": "He walked out of a maximum-security prison", "vo": "Three, The Heavenly Man. Give this one first."},
+    {"n": 4, "isbn": "0800796853", "title": "God's Smuggler", "author": "Brother Andrew",
+     "reason": "Bibles carried behind the Iron Curtain", "vo": "Four, God's Smuggler, a true story of carrying Bibles."},
+    {"n": 5, "isbn": "1594484023", "title": "The Prodigal God", "author": "Timothy Keller",
+     "reason": "Short, on the two sons in Luke 15", "vo": "Five, The Prodigal God, by Timothy Keller."},
+    {"n": 6, "isbn": "1631468332", "title": "Respectable Sins", "author": "Jerry Bridges",
+     "reason": "The quiet sins good men get used to", "vo": "Six, Respectable Sins, on anger, worry and pride."},
+    {"n": 7, "isbn": "0802875513", "title": "Basic Christianity", "author": "John Stott",
+     "reason": "Who Jesus is, in 160 pages", "vo": "Seven, Basic Christianity, by John Stott."},
+    {"n": 8, "isbn": "0842371524", "title": "Through Gates of Splendor", "author": "Elisabeth Elliot",
+     "reason": "Five missionaries in Ecuador, 1956", "vo": "Eight, Through Gates of Splendor, a true story from Ecuador."},
+    {"n": 9, "isbn": "076422560X", "title": "Humility", "author": "Andrew Murray",
+     "reason": "112 pages, one chapter each morning", "vo": "Nine, Humility. For the man who says he doesn't read."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Men: A New List for 2027 #shorts",
+      "description": "Buying for your husband, a grown son or your dad? Here is a second list of Christian books for men, with no repeats from the first: four true stories and three short reads of 160 pages or less. If he says he does not read, start with Humility: 112 pages.\n\nKeep your King James Bible open as you read, and pray Psalm 1:2 over him.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianbooks #christianmen #booksformen #giftsforhim #newyear"
+    },
+    "pinterest": {
+      "title": "Christian Books for Men: 9 Books for Christian Husbands to Read in 2027",
+      "description": "Christian books for men, a new list for 2027: 9 books for Christian husbands, grown sons and dads to read, with true stories and short reads. The Case for Christ, The Heavenly Man, God's Smuggler, The Prodigal God and more. Tap for the full list of Christian books for men. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Men"
+    },
+    "substack_note": "Nine Christian books for the men you love, in 20 seconds. He says he doesn't read? Start with #9: only 112 pages.\n\nFull list with links: {list_url}"
+  }
+}

@@ -1,0 +1,819 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "9 NEW BOOKS",
+  "big": "FOR MEN",
+  "l3": "VOLUME TWO",
+  "banner": "TRUE STORIES INSIDE"
+ },
+ "header": "A NEW LIST FOR HIM",
+ "end": {
+  "l1": "BOOKS FOR",
+  "l3": "THE MEN YOU LOVE"
+ },
+ "cta": {
+  "save": "Save this for his birthday",
+  "links": "Full list + links:",
+  "vo": "Write one line inside the cover for him. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "0842339655",
+   "title": "The Holiness of God",
+   "author": "R.C. Sproul",
+   "reason": "What it means that God is holy",
+   "aspect": 0.6667
+  },
+  "2": {
+   "isbn": "0310345863",
+   "title": "The Case for Christ",
+   "author": "Lee Strobel",
+   "reason": "An atheist journalist checks the evidence",
+   "aspect": 0.6483
+  },
+  "3": {
+   "isbn": "0825446775",
+   "title": "The Heavenly Man",
+   "author": "Brother Yun",
+   "reason": "He walked out of a maximum-security prison",
+   "aspect": 0.6617
+  },
+  "4": {
+   "isbn": "0800796853",
+   "title": "God's Smuggler",
+   "author": "Brother Andrew",
+   "reason": "Bibles carried behind the Iron Curtain",
+   "aspect": 0.6467
+  },
+  "5": {
+   "isbn": "1594484023",
+   "title": "The Prodigal God",
+   "author": "Timothy Keller",
+   "reason": "Short, on the two sons in Luke 15",
+   "aspect": 0.7017
+  },
+  "6": {
+   "isbn": "1631468332",
+   "title": "Respectable Sins",
+   "author": "Jerry Bridges",
+   "reason": "The quiet sins good men get used to",
+   "aspect": 0.6667
+  },
+  "7": {
+   "isbn": "0802875513",
+   "title": "Basic Christianity",
+   "author": "John Stott",
+   "reason": "Who Jesus is, in 160 pages",
+   "aspect": 0.6467
+  },
+  "8": {
+   "isbn": "0842371524",
+   "title": "Through Gates of Splendor",
+   "author": "Elisabeth Elliot",
+   "reason": "Five missionaries in Ecuador, 1956",
+   "aspect": 0.6667
+  },
+  "9": {
+   "isbn": "076422560X",
+   "title": "Humility",
+   "author": "Andrew Murray",
+   "reason": "112 pages, one chapter each morning",
+   "aspect": 0.7133
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 185,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Buying",
+      9,
+      19
+     ],
+     [
+      "for",
+      19,
+      26
+     ],
+     [
+      "your",
+      26,
+      33
+     ],
+     [
+      "husband",
+      33,
+      45
+     ],
+     [
+      "or",
+      45,
+      50
+     ],
+     [
+      "your",
+      50,
+      57
+     ],
+     [
+      "grown",
+      57,
+      66
+     ],
+     [
+      "son?",
+      66,
+      73
+     ],
+     [
+      "Nine",
+      88,
+      96
+     ],
+     [
+      "more",
+      96,
+      103
+     ],
+     [
+      "Christian",
+      103,
+      118
+     ],
+     [
+      "books",
+      118,
+      127
+     ],
+     [
+      "for",
+      127,
+      133
+     ],
+     [
+      "men,",
+      133,
+      139
+     ],
+     [
+      "with",
+      145,
+      154
+     ],
+     [
+      "no",
+      154,
+      160
+     ],
+     [
+      "repeats.",
+      160,
+      172
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 185,
+    "frames": 105,
+    "vo": 193,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      194,
+      202
+     ],
+     [
+      "Humility.",
+      202,
+      216
+     ],
+     [
+      "For",
+      216,
+      223
+     ],
+     [
+      "the",
+      223,
+      230
+     ],
+     [
+      "man",
+      230,
+      237
+     ],
+     [
+      "who",
+      237,
+      244
+     ],
+     [
+      "says",
+      244,
+      253
+     ],
+     [
+      "he",
+      253,
+      258
+     ],
+     [
+      "doesn't",
+      258,
+      269
+     ],
+     [
+      "read.",
+      269,
+      278
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 290,
+    "frames": 116,
+    "vo": 298,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      299,
+      309
+     ],
+     [
+      "Through",
+      309,
+      321
+     ],
+     [
+      "Gates",
+      321,
+      331
+     ],
+     [
+      "of",
+      331,
+      337
+     ],
+     [
+      "Splendor,",
+      337,
+      351
+     ],
+     [
+      "a",
+      351,
+      355
+     ],
+     [
+      "true",
+      355,
+      364
+     ],
+     [
+      "story",
+      364,
+      373
+     ],
+     [
+      "from",
+      373,
+      382
+     ],
+     [
+      "Ecuador.",
+      382,
+      395
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 406,
+    "frames": 100,
+    "vo": 414,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      415,
+      427
+     ],
+     [
+      "Basic",
+      427,
+      440
+     ],
+     [
+      "Christianity,",
+      440,
+      465
+     ],
+     [
+      "by",
+      465,
+      472
+     ],
+     [
+      "John",
+      472,
+      482
+     ],
+     [
+      "Stott.",
+      482,
+      495
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 506,
+    "frames": 114,
+    "vo": 514,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      515,
+      524
+     ],
+     [
+      "Respectable",
+      524,
+      546
+     ],
+     [
+      "Sins,",
+      546,
+      557
+     ],
+     [
+      "on",
+      557,
+      563
+     ],
+     [
+      "anger,",
+      563,
+      576
+     ],
+     [
+      "worry",
+      576,
+      588
+     ],
+     [
+      "and",
+      588,
+      596
+     ],
+     [
+      "pride.",
+      596,
+      608
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 620,
+    "frames": 95,
+    "vo": 628,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      629,
+      638
+     ],
+     [
+      "The",
+      638,
+      646
+     ],
+     [
+      "Prodigal",
+      646,
+      662
+     ],
+     [
+      "God,",
+      662,
+      670
+     ],
+     [
+      "by",
+      670,
+      677
+     ],
+     [
+      "Timothy",
+      677,
+      691
+     ],
+     [
+      "Keller.",
+      691,
+      704
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 715,
+    "frames": 112,
+    "vo": 723,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      725,
+      734
+     ],
+     [
+      "God's",
+      734,
+      743
+     ],
+     [
+      "Smuggler,",
+      743,
+      759
+     ],
+     [
+      "a",
+      759,
+      763
+     ],
+     [
+      "true",
+      763,
+      772
+     ],
+     [
+      "story",
+      772,
+      783
+     ],
+     [
+      "of",
+      783,
+      789
+     ],
+     [
+      "carrying",
+      789,
+      804
+     ],
+     [
+      "Bibles.",
+      804,
+      816
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 827,
+    "frames": 92,
+    "vo": 835,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      836,
+      846
+     ],
+     [
+      "The",
+      846,
+      853
+     ],
+     [
+      "Heavenly",
+      853,
+      867
+     ],
+     [
+      "Man.",
+      867,
+      874
+     ],
+     [
+      "Give",
+      874,
+      882
+     ],
+     [
+      "this",
+      882,
+      890
+     ],
+     [
+      "one",
+      890,
+      897
+     ],
+     [
+      "first.",
+      897,
+      907
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 919,
+    "frames": 103,
+    "vo": 927,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      928,
+      934
+     ],
+     [
+      "The",
+      934,
+      941
+     ],
+     [
+      "Case",
+      941,
+      949
+     ],
+     [
+      "for",
+      949,
+      955
+     ],
+     [
+      "Christ,",
+      955,
+      966
+     ],
+     [
+      "for",
+      966,
+      972
+     ],
+     [
+      "the",
+      972,
+      979
+     ],
+     [
+      "man",
+      979,
+      986
+     ],
+     [
+      "who",
+      986,
+      992
+     ],
+     [
+      "likes",
+      992,
+      1001
+     ],
+     [
+      "facts.",
+      1001,
+      1010
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 1022,
+    "frames": 107,
+    "vo": 1030,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      1031,
+      1041
+     ],
+     [
+      "one,",
+      1041,
+      1047
+     ],
+     [
+      "The",
+      1053,
+      1060
+     ],
+     [
+      "Holiness",
+      1060,
+      1072
+     ],
+     [
+      "of",
+      1072,
+      1077
+     ],
+     [
+      "God,",
+      1077,
+      1083
+     ],
+     [
+      "by",
+      1088,
+      1094
+     ],
+     [
+      "R",
+      1094,
+      1099
+     ],
+     [
+      "C",
+      1099,
+      1104
+     ],
+     [
+      "Sproul.",
+      1104,
+      1118
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1129,
+    "frames": 166,
+    "vo": 1137,
+    "wav": "cta",
+    "words": [
+     [
+      "Write",
+      1138,
+      1147
+     ],
+     [
+      "one",
+      1147,
+      1153
+     ],
+     [
+      "line",
+      1153,
+      1161
+     ],
+     [
+      "inside",
+      1161,
+      1171
+     ],
+     [
+      "the",
+      1171,
+      1178
+     ],
+     [
+      "cover",
+      1178,
+      1187
+     ],
+     [
+      "for",
+      1187,
+      1193
+     ],
+     [
+      "him.",
+      1193,
+      1199
+     ],
+     [
+      "Links",
+      1212,
+      1220
+     ],
+     [
+      "are",
+      1220,
+      1227
+     ],
+     [
+      "in",
+      1227,
+      1231
+     ],
+     [
+      "the",
+      1231,
+      1237
+     ],
+     [
+      "description.",
+      1237,
+      1253
+     ]
+    ]
+   }
+  ],
+  "total": 1295
+ }
+}
