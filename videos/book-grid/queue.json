@@ -396,10 +396,46 @@
       "keywords": "christian romance books, clean christian romance",
       "season": "Valentine's Day",
       "suggested_date": "2027-02-01",
-      "status": "review",
+      "status": "done",
       "slug": "christian-romance-books",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-romance",
-      "built": "2026-12-22"
+      "built": "2026-12-22",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b2a44cfec351301f48713e1",
+          "status": "scheduled",
+          "date": "2027-02-01 21:00 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b2a44d3daea0103b5268c21",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2027-02-01 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b2a44d783d86b2a4af25be3",
+          "status": "scheduled",
+          "date": "2027-02-01 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b2a44d983d86b2a4af25c1c",
+          "status": "draft",
+          "date": "2027-02-01 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/b6eb334fd7d93ca81db93eb21c1d1feb0eadf200/videos/book-grid/romance/christian-romance-books-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/b6eb334fd7d93ca81db93eb21c1d1feb0eadf200/videos/book-grid/romance/christian-romance-books-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b2a44c0534ff2a6fe48629d",
+        "B": "6b2a44c23bb9aa74b550fd8b"
+      },
+      "bluesky_buffer_B": "6b2a44d783d86b2a4af25be3"
     },
     {
       "folder": "kids-4-8",
