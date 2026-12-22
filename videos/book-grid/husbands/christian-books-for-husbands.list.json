@@ -1,0 +1,56 @@
+{
+  "slug": "christian-books-for-husbands",
+  "folder": "husbands",
+  "audience": "women buying for their husbands",
+  "keyword": "christian books for husbands, gift for christian husband",
+  "pin": "tomythanks/new pins/men-books-2026-12/christian-books-husbands-1.jpg (+ husbands-2, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "F# major (C +6)", "transpose": 6, "bpm_a": 93, "bpm_b": 79},
+  "hook": {"l1": "GIVE YOUR", "big": "HUSBAND", "l3": "A GOOD BOOK", "banner": "9 VALENTINE IDEAS"},
+  "header": "A BOOK FOR YOUR HUSBAND",
+  "end": {"l1": "CHRISTIAN BOOKS", "l3": "FOR HUSBANDS"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-husbands",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Want a Valentine gift your husband will open again? Nine Christian books for husbands.",
+  "cta": {
+    "save": "Save this for Valentine's Day",
+    "links": "Full list + links:",
+    "vo": "Not much of a reader? Give him number one. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1433679590", "title": "The Love Dare", "author": "Stephen & Alex Kendrick",
+     "reason": "Forty days, one small dare a day", "vo": "Number one, The Love Dare, one small dare a day."},
+    {"n": 2, "isbn": "0736957588", "title": "The Power of a Praying Husband", "author": "Stormie Omartian",
+     "reason": "Every short chapter ends with a prayer", "vo": "Two, The Power of a Praying Husband, by Stormie Omartian."},
+    {"n": 3, "isbn": "1590526139", "title": "Tender Warrior", "author": "Stu Weber",
+     "reason": "By a Green Beret who became a pastor", "vo": "Three, Tender Warrior, by a Green Beret turned pastor."},
+    {"n": 4, "isbn": "1433531119", "title": "This Momentary Marriage", "author": "John Piper",
+     "reason": "Marriage as a picture of Christ", "vo": "Four, This Momentary Marriage, by John Piper."},
+    {"n": 5, "isbn": "1433550784", "title": "Married for God", "author": "Christopher Ash",
+     "reason": "A short book on what marriage is for", "vo": "Five, Married for God, a short one."},
+    {"n": 6, "isbn": "1581347820", "title": "Love That Lasts", "author": "Gary & Betsy Ricucci",
+     "reason": "Grace in the ordinary days of marriage", "vo": "Six, Love That Lasts, by a husband and wife."},
+    {"n": 7, "isbn": "1414317492", "title": "Night Light", "author": "James & Shirley Dobson",
+     "reason": "One page a night, read out loud together", "vo": "Seven, Night Light, one page a night together."},
+    {"n": 8, "isbn": "0801075300", "title": "Fierce Marriage", "author": "Ryan & Selena Frederick",
+     "reason": "Written by a husband and wife", "vo": "Eight, Fierce Marriage, by Ryan and Selena Frederick."},
+    {"n": 9, "isbn": "0310347262", "title": "Cherish", "author": "Gary Thomas",
+     "reason": "How to treasure your wife on purpose", "vo": "Nine, Cherish, by Gary Thomas."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Books for Husbands (Valentine Gift Ideas) #shorts",
+      "description": "Want a Valentine gift your husband will open again? These 9 Christian books for husbands are short, split into small daily parts, or written by a man who sounds like a man: The Love Dare, Tender Warrior, Night Light, Cherish and more.\n\nWrite two lines inside the front cover and date it, so he finds it again in ten years.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianhusband #christianbooks #christianmarriage #valentinegift #giftsforhim"
+    },
+    "pinterest": {
+      "title": "Christian Books for Husbands: 9 Valentine Gift Ideas He Can Really Read",
+      "description": "Christian books for husbands: 9 gift ideas for a Christian husband this Valentine's Day, his birthday or your anniversary. The Love Dare, The Power of a Praying Husband, Tender Warrior, Night Light, Cherish and more. Tap for the full list, plus 7 free printable KJV prayers for your husband. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Men"
+    },
+    "substack_note": "Nine Christian books for husbands, in 20 seconds. Not much of a reader? Start with #1, The Love Dare: forty days, one small dare a day.\n\nFull list with links: {list_url}",
+    "bluesky": "Want a Valentine gift your husband will open again? Nine Christian books for husbands. Not much of a reader? Start with #1, The Love Dare: one small dare a day.\n\nFull list with links: {list_url}\n\n#ChristianBooks"
+  }
+}
