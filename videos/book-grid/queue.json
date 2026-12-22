@@ -302,10 +302,46 @@
       "keywords": "christian books for husbands, gift for christian husband",
       "season": "Valentine's Day",
       "suggested_date": "2027-01-24",
-      "status": "review",
+      "status": "done",
       "slug": "christian-books-for-husbands",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-husbands",
-      "built": "2026-12-22"
+      "built": "2026-12-22",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b2a38673158f4c2479084ff",
+          "status": "scheduled",
+          "date": "2027-01-24 20:59 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b2a3894ab866dbb53eaed37",
+          "status": "scheduled",
+          "board": "Christian Books for Men",
+          "date": "2027-01-24 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b2a3896ab866dbb53eaee6e",
+          "status": "scheduled",
+          "date": "2027-01-24 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b2a389983d86b2a4aecbe68",
+          "status": "draft",
+          "date": "2027-01-24 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/ad7deff832010f42a570eaeedda430d05337de82/videos/book-grid/husbands/christian-books-for-husbands-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/ad7deff832010f42a570eaeedda430d05337de82/videos/book-grid/husbands/christian-books-for-husbands-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b2a38573bb9aa74b550ecc4",
+        "B": "6b2a3858534ff2a6fe4851e3"
+      },
+      "bluesky_buffer_B": "6b2a3896ab866dbb53eaee6e"
     },
     {
       "folder": "marriage-wives",
