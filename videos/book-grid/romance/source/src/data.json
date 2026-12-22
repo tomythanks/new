@@ -1,0 +1,749 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "WINTER",
+  "big": "ROMANCE",
+  "l3": "WITH FAITH IN IT",
+  "banner": "9 CHRISTIAN NOVELS"
+ },
+ "header": "A LOVE STORY TO SHARE",
+ "end": {
+  "l1": "CHRISTIAN ROMANCE",
+  "l3": "FOR WOMEN"
+ },
+ "cta": {
+  "save": "Save this for a cozy weekend",
+  "links": "Full list + links:",
+  "vo": "Been a while since your last novel? Start with number two. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "1590525132",
+   "title": "Redeeming Love",
+   "author": "Francine Rivers",
+   "reason": "A Gold Rush retelling of Hosea",
+   "aspect": 0.6667
+  },
+  "2": {
+   "isbn": "1595549633",
+   "title": "The Wedding Dress",
+   "author": "Rachel Hauck",
+   "reason": "One dress, women across the generations",
+   "aspect": 0.655
+  },
+  "3": {
+   "isbn": "0764232215",
+   "title": "My Stubborn Heart",
+   "author": "Becky Wade",
+   "reason": "A present-day romance, 352 pages",
+   "aspect": 0.6467
+  },
+  "4": {
+   "isbn": "0764207075",
+   "title": "The Silent Governess",
+   "author": "Julie Klassen",
+   "reason": "Secrets at a Regency manor",
+   "aspect": 0.6583
+  },
+  "5": {
+   "isbn": "1414310560",
+   "title": "The Negotiator",
+   "author": "Dee Henderson",
+   "reason": "First in the O'Malley series",
+   "aspect": 0.6283
+  },
+  "6": {
+   "isbn": "1414368194",
+   "title": "Bridge to Haven",
+   "author": "Francine Rivers",
+   "reason": "A long read set in 1950s Hollywood",
+   "aspect": 0.6667
+  },
+  "7": {
+   "isbn": "0764234005",
+   "title": "When Silence Sings",
+   "author": "Sarah Loudin Thomas",
+   "reason": "A story from the Appalachian mountains",
+   "aspect": 0.6467
+  },
+  "8": {
+   "isbn": "0718090543",
+   "title": "On Magnolia Lane",
+   "author": "Denise Hunter",
+   "reason": "A contemporary love story, 336 pages",
+   "aspect": 0.6567
+  },
+  "9": {
+   "isbn": "0310266289",
+   "title": "Leaving",
+   "author": "Karen Kingsbury",
+   "reason": "Book one of the Bailey Flanigan series",
+   "aspect": 0.6467
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 151,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "In",
+      9,
+      13
+     ],
+     [
+      "the",
+      13,
+      18
+     ],
+     [
+      "mood",
+      18,
+      24
+     ],
+     [
+      "for",
+      24,
+      29
+     ],
+     [
+      "a",
+      29,
+      32
+     ],
+     [
+      "love",
+      32,
+      38
+     ],
+     [
+      "story",
+      38,
+      45
+     ],
+     [
+      "with",
+      45,
+      51
+     ],
+     [
+      "faith",
+      51,
+      58
+     ],
+     [
+      "in",
+      58,
+      62
+     ],
+     [
+      "it?",
+      62,
+      66
+     ],
+     [
+      "Nine",
+      82,
+      92
+     ],
+     [
+      "Christian",
+      92,
+      110
+     ],
+     [
+      "romance",
+      110,
+      125
+     ],
+     [
+      "novels.",
+      125,
+      138
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 151,
+    "frames": 90,
+    "vo": 159,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      160,
+      170
+     ],
+     [
+      "Leaving,",
+      170,
+      185
+     ],
+     [
+      "by",
+      185,
+      192
+     ],
+     [
+      "Karen",
+      192,
+      204
+     ],
+     [
+      "Kingsbury.",
+      204,
+      222
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 241,
+    "frames": 95,
+    "vo": 249,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      250,
+      261
+     ],
+     [
+      "On",
+      261,
+      267
+     ],
+     [
+      "Magnolia",
+      267,
+      283
+     ],
+     [
+      "Lane,",
+      283,
+      293
+     ],
+     [
+      "by",
+      293,
+      299
+     ],
+     [
+      "Denise",
+      299,
+      312
+     ],
+     [
+      "Hunter.",
+      312,
+      324
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 336,
+    "frames": 106,
+    "vo": 344,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      345,
+      356
+     ],
+     [
+      "When",
+      356,
+      366
+     ],
+     [
+      "Silence",
+      366,
+      380
+     ],
+     [
+      "Sings,",
+      380,
+      392
+     ],
+     [
+      "an",
+      392,
+      398
+     ],
+     [
+      "Appalachian",
+      398,
+      419
+     ],
+     [
+      "story.",
+      419,
+      430
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 442,
+    "frames": 97,
+    "vo": 450,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      451,
+      459
+     ],
+     [
+      "Bridge",
+      459,
+      471
+     ],
+     [
+      "to",
+      471,
+      478
+     ],
+     [
+      "Haven,",
+      478,
+      489
+     ],
+     [
+      "set",
+      489,
+      496
+     ],
+     [
+      "in",
+      496,
+      503
+     ],
+     [
+      "old",
+      503,
+      510
+     ],
+     [
+      "Hollywood.",
+      510,
+      528
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 539,
+    "frames": 104,
+    "vo": 547,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      549,
+      558
+     ],
+     [
+      "The",
+      558,
+      565
+     ],
+     [
+      "Negotiator,",
+      565,
+      583
+     ],
+     [
+      "first",
+      583,
+      593
+     ],
+     [
+      "in",
+      593,
+      599
+     ],
+     [
+      "the",
+      599,
+      606
+     ],
+     [
+      "O'Malley",
+      606,
+      620
+     ],
+     [
+      "series.",
+      620,
+      632
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 643,
+    "frames": 102,
+    "vo": 651,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      653,
+      663
+     ],
+     [
+      "The",
+      663,
+      671
+     ],
+     [
+      "Silent",
+      671,
+      684
+     ],
+     [
+      "Governess,",
+      684,
+      702
+     ],
+     [
+      "a",
+      702,
+      707
+     ],
+     [
+      "Regency",
+      707,
+      722
+     ],
+     [
+      "story.",
+      722,
+      733
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 745,
+    "frames": 90,
+    "vo": 753,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      755,
+      765
+     ],
+     [
+      "My",
+      765,
+      770
+     ],
+     [
+      "Stubborn",
+      770,
+      784
+     ],
+     [
+      "Heart,",
+      784,
+      794
+     ],
+     [
+      "by",
+      794,
+      800
+     ],
+     [
+      "Becky",
+      800,
+      810
+     ],
+     [
+      "Wade.",
+      810,
+      818
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 835,
+    "frames": 90,
+    "vo": 843,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      844,
+      851
+     ],
+     [
+      "The",
+      851,
+      858
+     ],
+     [
+      "Wedding",
+      858,
+      871
+     ],
+     [
+      "Dress,",
+      871,
+      881
+     ],
+     [
+      "by",
+      881,
+      887
+     ],
+     [
+      "Rachel",
+      887,
+      898
+     ],
+     [
+      "Hauck.",
+      898,
+      908
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 925,
+    "frames": 102,
+    "vo": 933,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      934,
+      944
+     ],
+     [
+      "one,",
+      944,
+      950
+     ],
+     [
+      "Redeeming",
+      955,
+      971
+     ],
+     [
+      "Love,",
+      971,
+      979
+     ],
+     [
+      "a",
+      983,
+      987
+     ],
+     [
+      "retelling",
+      987,
+      1001
+     ],
+     [
+      "of",
+      1001,
+      1006
+     ],
+     [
+      "Hosea.",
+      1006,
+      1015
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1027,
+    "frames": 188,
+    "vo": 1035,
+    "wav": "cta",
+    "words": [
+     [
+      "Been",
+      1036,
+      1043
+     ],
+     [
+      "a",
+      1043,
+      1046
+     ],
+     [
+      "while",
+      1046,
+      1054
+     ],
+     [
+      "since",
+      1054,
+      1062
+     ],
+     [
+      "your",
+      1062,
+      1069
+     ],
+     [
+      "last",
+      1069,
+      1076
+     ],
+     [
+      "novel?",
+      1076,
+      1084
+     ],
+     [
+      "Start",
+      1093,
+      1101
+     ],
+     [
+      "with",
+      1101,
+      1107
+     ],
+     [
+      "number",
+      1107,
+      1116
+     ],
+     [
+      "two.",
+      1116,
+      1122
+     ],
+     [
+      "Links",
+      1133,
+      1141
+     ],
+     [
+      "are",
+      1141,
+      1147
+     ],
+     [
+      "in",
+      1147,
+      1152
+     ],
+     [
+      "the",
+      1152,
+      1158
+     ],
+     [
+      "description.",
+      1158,
+      1173
+     ]
+    ]
+   }
+  ],
+  "total": 1215
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "christian-romance-books",
+  "folder": "romance",
+  "audience": "women who love a good story",
+  "keyword": "christian romance books, christian romance novels for women",
+  "pin": "tomythanks/new pins/book-grid-romance-study-2026-12/christian-books-for-women-romance-pin1.jpg (+ pin2, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "C major (C +0), second round", "transpose": 0, "bpm_a": 112, "bpm_b": 94},
+  "hook": {"l1": "WINTER", "big": "ROMANCE", "l3": "WITH FAITH IN IT", "banner": "9 CHRISTIAN NOVELS"},
+  "header": "A LOVE STORY TO SHARE",
+  "end": {"l1": "CHRISTIAN ROMANCE", "l3": "FOR WOMEN"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-books-for-women-romance",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "In the mood for a love story with faith in it? Nine Christian romance novels.",
+  "cta": {
+    "save": "Save this for a cozy weekend",
+    "links": "Full list + links:",
+    "vo": "Been a while since your last novel? Start with number two. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "1590525132", "title": "Redeeming Love", "author": "Francine Rivers",
+     "reason": "A Gold Rush retelling of Hosea", "vo": "Number one, Redeeming Love, a retelling of Hosea."},
+    {"n": 2, "isbn": "1595549633", "title": "The Wedding Dress", "author": "Rachel Hauck",
+     "reason": "One dress, women across the generations", "vo": "Two, The Wedding Dress, by Rachel Hauck."},
+    {"n": 3, "isbn": "0764232215", "title": "My Stubborn Heart", "author": "Becky Wade",
+     "reason": "A present-day romance, 352 pages", "vo": "Three, My Stubborn Heart, by Becky Wade."},
+    {"n": 4, "isbn": "0764207075", "title": "The Silent Governess", "author": "Julie Klassen",
+     "reason": "Secrets at a Regency manor", "vo": "Four, The Silent Governess, a Regency story."},
+    {"n": 5, "isbn": "1414310560", "title": "The Negotiator", "author": "Dee Henderson",
+     "reason": "First in the O'Malley series", "vo": "Five, The Negotiator, first in the O'Malley series."},
+    {"n": 6, "isbn": "1414368194", "title": "Bridge to Haven", "author": "Francine Rivers",
+     "reason": "A long read set in 1950s Hollywood", "vo": "Six, Bridge to Haven, set in old Hollywood."},
+    {"n": 7, "isbn": "0764234005", "title": "When Silence Sings", "author": "Sarah Loudin Thomas",
+     "reason": "A story from the Appalachian mountains", "vo": "Seven, When Silence Sings, an Appalachian story."},
+    {"n": 8, "isbn": "0718090543", "title": "On Magnolia Lane", "author": "Denise Hunter",
+     "reason": "A contemporary love story, 336 pages", "vo": "Eight, On Magnolia Lane, by Denise Hunter."},
+    {"n": 9, "isbn": "0310266289", "title": "Leaving", "author": "Karen Kingsbury",
+     "reason": "Book one of the Bailey Flanigan series", "vo": "Nine, Leaving, by Karen Kingsbury."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Romance Books for Women #shorts",
+      "description": "In the mood for a love story with faith in it? These 9 Christian romance books run from a Gold Rush classic to a Regency governess, a hostage negotiator and a wedding dress shared across the generations: Redeeming Love, The Wedding Dress, The Silent Governess and more.\n\nBeen a while since your last novel? Start with #2 or #5, 320 pages each. Themes vary, so read the back cover before you start.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianromance #christianfiction #christianbooks #christianwomen #valentinesday"
+    },
+    "pinterest": {
+      "title": "Christian Romance Books for Women: 9 Love Stories With Faith at the Center",
+      "description": "Christian romance books for women: 9 novels with faith at the center for Valentine's week or a cozy weekend. Redeeming Love, The Wedding Dress, The Silent Governess, The Negotiator, On Magnolia Lane and more. Tap for the full list of Christian romance novels, plus a free large print KJV word search. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian romance novels, in 20 seconds. Been a while since your last novel? Start with #2, The Wedding Dress: 320 pages.\n\nFull list with links: {list_url}",
+    "bluesky": "In the mood for a love story with faith in it? Nine Christian romance novels. Been a while since your last novel? Start with #2, The Wedding Dress: 320 pages.\n\nFull list with links: {list_url}\n\n#ChristianRomance"
+  }
+}
