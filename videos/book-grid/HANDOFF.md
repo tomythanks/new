@@ -3,9 +3,9 @@
 Đọc file này TRƯỚC khi làm list tiếp theo. Mỗi phiên làm 1 list, đúng thứ tự trong `queue.json`.
 
 ## 1. Trạng thái hiện tại
-- Done (11/17): dads, women-must-reads-2027, women-devotionals, bible-study-guides, prayer, men-new-list, teens, women-over-50, anxiety-worry, faith-fiction, husbands.
-- Tiếp theo: **marriage-wives** (pin `books-for-women` E, ngày đăng 2027-01-28, board **Women**).
-- Còn lại theo thứ tự: romance (book-grid-romance-study-2026-12, 02-01), kids-4-8 (kids-books-2026-12 m, 02-05), kids-8-12 (o, 02-09), toddlers (t, 02-13), grief (books-for-women C, 02-17, giọng nhẹ nhàng; bài grief không chạy quảng cáo).
+- Done (12/17): dads, women-must-reads-2027, women-devotionals, bible-study-guides, prayer, men-new-list, teens, women-over-50, anxiety-worry, faith-fiction, husbands, marriage-wives.
+- Tiếp theo: **romance** (pin `book-grid-romance-study-2026-12` romance, ngày đăng 2027-02-01, board **Women**).
+- Còn lại theo thứ tự: kids-4-8 (kids-books-2026-12 m, 02-05), kids-8-12 (o, 02-09), toddlers (t, 02-13), grief (books-for-women C, 02-17, giọng nhẹ nhàng; bài grief không chạy quảng cáo).
 - Mọi id đã đăng nằm trong `queue.json` (posts / video_urls / buffer_video_asset / bluesky_buffer_B).
 
 ## 2. Skill ở đâu (QUAN TRỌNG)
@@ -15,7 +15,7 @@
 - Cài: `pip install --break-system-packages kokoro-onnx soundfile scipy pillow numpy`; node 22, ffmpeg, Chrome `/usr/bin/google-chrome`. `prep` tự tải Kokoro và chạy npm install.
 - Cần repo `tomythanks/new` với quyền push (`add_repo` access push), clone vào `/home/user/new`.
 
-## 3. Quy trình 1 list (đã chạy ổn 11 lần)
+## 3. Quy trình 1 list (đã chạy ổn 12 lần)
 1. Queue item → `pin_folder` → xem pin JPG trong `pins/<folder>/`.
 2. Tìm Substack URL (thử slug rồi `curl -s -o /dev/null -w '%{http_code}'`, 200 = đúng). Lấy text + ISBN từ link `amazon.com/dp/<ISBN-10>`. Thứ tự sách = thứ tự trong bài và pin.
 3. Kiểm tra trùng: grep 9 ISBN trong `videos/book-grid/*/*.list.json`. Sách đã xuất hiện → reason + vo mới.
@@ -41,7 +41,7 @@
   - Pinterest `68677fb4acfb098c69050abd`, thumbnailOffset 1600. Board: Women `511580907611723833`, Men `511580907611723646`, Kids `511580907611723737`.
   - Bluesky `6b223a3db77058c040e1a293` (video B, không thumbnailOffset).
   - Substack `6b0d22c38541f09ecbf24ab5`: ĐẦY → luôn `saveToDraft: true`, 20:00 ICT, video A, thumbnailOffset 1600.
-- Slot Buffer (free = 10 scheduled/kênh), đếm ngày 2026-12-22 sau list husbands: Bluesky 4/10, Pinterest 8/10, Substack 7/10 (một số bài cũ đã đăng sớm nên trống chỗ). Luôn `list_posts` status scheduled trước khi tạo; kênh đầy → `saveToDraft: true`, báo id nháp, không đặt nhắc nhở.
+- Slot Buffer (free = 10 scheduled/kênh), đếm ngày 2026-12-22 sau list marriage-wives: Bluesky 5/10, Pinterest 9/10, Substack 7/10 (một số bài cũ đã đăng sớm nên trống chỗ). Luôn `list_posts` status scheduled trước khi tạo; kênh đầy → `saveToDraft: true`, báo id nháp, không đặt nhắc nhở.
 
 ## 6. Nhạc đã dùng (đổi key + tempo mỗi list)
 | list | key (transpose) | bpm A / B |
@@ -57,7 +57,8 @@
 | anxiety-worry | Ab (+8) | 90 / 72 |
 | faith-fiction | Db (+1) | 106 / 90 |
 | husbands | F# (+6) | 93 / 79 |
-Còn chưa dùng: B (+11). Sau đó quay vòng key nhưng đổi tempo (ví dụ C 112/94, D 92/74).
+| marriage-wives | B (+11) | 101 / 85 |
+Đã dùng hết 12 key: quay vòng key nhưng đổi tempo (ví dụ C 112/94, D 92/74).
 
 ## 7. Bài học và cách xử lý
 - Bìa khác pin: cover theo ISBN là chuẩn. Nếu christianbook + Amazon cùng bìa khác pin → dùng bìa của ISBN, ghi README, báo Tomy (faith-fiction #4 The Last Sin Eater). Nếu Amazon cùng ISBN khớp pin còn christianbook không → dùng ảnh Amazon (women-over-50 #7), ghi README.

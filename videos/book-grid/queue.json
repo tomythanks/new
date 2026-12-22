@@ -349,10 +349,46 @@
       "keywords": "christian marriage books for wives",
       "season": "Valentine's Day",
       "suggested_date": "2027-01-28",
-      "status": "review",
+      "status": "done",
       "slug": "christian-marriage-books-for-wives",
       "list_url": "https://pathoftheheartusa.substack.com/p/christian-marriage-books-for-wives",
-      "built": "2026-12-22"
+      "built": "2026-12-22",
+      "posts": {
+        "youtube_short_B": {
+          "tool": "Zernio",
+          "id": "6b2a3c5d2bb3aead475a7166",
+          "status": "scheduled",
+          "date": "2027-01-28 21:00 ICT"
+        },
+        "pinterest_video_A": {
+          "tool": "Buffer",
+          "id": "6b2a3c662d3c6270e2bc15dc",
+          "status": "scheduled",
+          "board": "Christian Books for Women",
+          "date": "2027-01-28 21:00 ICT"
+        },
+        "bluesky_video_B": {
+          "tool": "Buffer",
+          "id": "6b2a3c6b83d86b2a4aee8ffa",
+          "status": "scheduled",
+          "date": "2027-01-28 21:00 ICT"
+        },
+        "substack_note_A": {
+          "tool": "Buffer",
+          "id": "6b2a3c6e080fe2ef03b0757b",
+          "status": "draft",
+          "date": "2027-01-28 20:00 ICT"
+        }
+      },
+      "video_urls": {
+        "A": "https://raw.githubusercontent.com/tomythanks/new/ea2862cda1ae41e86594e9178b9abab3abfdd0d9/videos/book-grid/marriage-wives/christian-marriage-books-for-wives-music-20s.mp4",
+        "B": "https://raw.githubusercontent.com/tomythanks/new/ea2862cda1ae41e86594e9178b9abab3abfdd0d9/videos/book-grid/marriage-wives/christian-marriage-books-for-wives-voiceover.mp4"
+      },
+      "buffer_video_asset": {
+        "A": "6b2a3c4ec2ef45a7d203932a",
+        "B": "6b2a3c4fd1e5d300ba7e17bc"
+      },
+      "bluesky_buffer_B": "6b2a3c6b83d86b2a4aee8ffa"
     },
     {
       "folder": "romance",
