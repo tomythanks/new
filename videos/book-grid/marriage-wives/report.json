@@ -1,0 +1,48 @@
+{
+ "christian-marriage-books-for-wives-music-20s.mp4": {
+  "duration": 19.9,
+  "size_mb": 7.73,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1"
+   },
+   {
+    "codec_type": "audio",
+    "codec_name": "aac",
+    "width": null,
+    "height": null,
+    "r_frame_rate": "0/0"
+   }
+  ],
+  "mean_db": "-16.4",
+  "max_db": "-1.6",
+  "decode_errors": "none"
+ },
+ "christian-marriage-books-for-wives-voiceover.mp4": {
+  "duration": 40.966667,
+  "size_mb": 12.42,
+  "streams": [
+   {
+    "codec_type": "video",
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1"
+   },
+   {
+    "codec_type": "audio",
+    "codec_name": "aac",
+    "width": null,
+    "height": null,
+    "r_frame_rate": "0/0"
+   }
+  ],
+  "mean_db": "-17.2",
+  "max_db": "-1.5",
+  "decode_errors": "none"
+ }
+}

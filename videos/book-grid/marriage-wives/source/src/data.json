@@ -1,0 +1,774 @@
+{
+ "theme": {
+  "bg": "#E8E1D6",
+  "main": "#1F2D44",
+  "accent": "#B4562A",
+  "edge": "#D6CAB6",
+  "ink": "#282828",
+  "grey": "#5A5A5A"
+ },
+ "hook": {
+  "l1": "CHRISTIAN",
+  "big": "MARRIAGE",
+  "l3": "BOOKS FOR WIVES",
+  "banner": "FOR EVERY SEASON"
+ },
+ "header": "FOR THE PRAYING WIFE",
+ "end": {
+  "l1": "MARRIAGE BOOKS",
+  "l3": "FOR WIVES"
+ },
+ "cta": {
+  "save": "Save this for your marriage",
+  "links": "Full list + links:",
+  "vo": "Is the nest empty now? Read number eight together. Links are in the description."
+ },
+ "url": "pathoftheheartusa.substack.com",
+ "books": {
+  "1": {
+   "isbn": "0736930280",
+   "title": "A Wife After God's Own Heart",
+   "author": "Elizabeth George",
+   "reason": "Twelve things that matter, study guide included",
+   "aspect": 0.6467
+  },
+  "2": {
+   "isbn": "1885904088",
+   "title": "The Excellent Wife",
+   "author": "Martha Peace",
+   "reason": "Practical help from a biblical counselor",
+   "aspect": 0.6617
+  },
+  "3": {
+   "isbn": "0310337372",
+   "title": "Sacred Marriage",
+   "author": "Gary Thomas",
+   "reason": "Changes how you see the hard days",
+   "aspect": 0.6467
+  },
+  "4": {
+   "isbn": "080241270X",
+   "title": "The 5 Love Languages",
+   "author": "Gary Chapman",
+   "reason": "Explains a lot of old misunderstandings",
+   "aspect": 0.6467
+  },
+  "5": {
+   "isbn": "0802406203",
+   "title": "Fierce Women",
+   "author": "Kimberly Wagner",
+   "reason": "For the wife with a strong personality",
+   "aspect": 0.6483
+  },
+  "6": {
+   "isbn": "0976758261",
+   "title": "When Sinners Say \"I Do\"",
+   "author": "Dave Harvey",
+   "reason": "Honest, often funny, full of the gospel",
+   "aspect": 0.6483
+  },
+  "7": {
+   "isbn": "1433530783",
+   "title": "What Did You Expect?",
+   "author": "Paul David Tripp",
+   "reason": "Six commitments for the marriage you have",
+   "aspect": 0.666
+  },
+  "8": {
+   "isbn": "0764215388",
+   "title": "Moments Together for Couples",
+   "author": "Dennis & Barbara Rainey",
+   "reason": "Five minutes a day, after dinner",
+   "aspect": 0.6667
+  },
+  "9": {
+   "isbn": "0875523854",
+   "title": "Strengthening Your Marriage",
+   "author": "Wayne A. Mack",
+   "reason": "A workbook to do side by side",
+   "aspect": 0.632
+  }
+ },
+ "A": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 60
+   },
+   {
+    "kind": "book",
+    "n": 9,
+    "start": 60,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 8,
+    "start": 108,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 7,
+    "start": 156,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 6,
+    "start": 204,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 5,
+    "start": 252,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 4,
+    "start": 300,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 3,
+    "start": 348,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 2,
+    "start": 396,
+    "frames": 48
+   },
+   {
+    "kind": "book",
+    "n": 1,
+    "start": 444,
+    "frames": 48
+   },
+   {
+    "kind": "end",
+    "start": 492,
+    "frames": 105
+   }
+  ],
+  "total": 597
+ },
+ "B": {
+  "scenes": [
+   {
+    "kind": "hook",
+    "start": 0,
+    "frames": 133,
+    "vo": 8,
+    "wav": "hook",
+    "words": [
+     [
+      "Married",
+      9,
+      19
+     ],
+     [
+      "two",
+      19,
+      24
+     ],
+     [
+      "years",
+      24,
+      32
+     ],
+     [
+      "or",
+      32,
+      37
+     ],
+     [
+      "forty?",
+      37,
+      44
+     ],
+     [
+      "Nine",
+      56,
+      64
+     ],
+     [
+      "Christian",
+      64,
+      80
+     ],
+     [
+      "marriage",
+      80,
+      94
+     ],
+     [
+      "books",
+      94,
+      103
+     ],
+     [
+      "for",
+      103,
+      110
+     ],
+     [
+      "wives.",
+      110,
+      120
+     ]
+    ]
+   },
+   {
+    "kind": "book",
+    "start": 133,
+    "frames": 99,
+    "vo": 141,
+    "wav": "b9",
+    "words": [
+     [
+      "Nine,",
+      142,
+      150
+     ],
+     [
+      "Strengthening",
+      150,
+      169
+     ],
+     [
+      "Your",
+      169,
+      177
+     ],
+     [
+      "Marriage,",
+      177,
+      190
+     ],
+     [
+      "a",
+      190,
+      194
+     ],
+     [
+      "workbook",
+      194,
+      207
+     ],
+     [
+      "for",
+      207,
+      213
+     ],
+     [
+      "two.",
+      213,
+      220
+     ]
+    ],
+    "n": 9
+   },
+   {
+    "kind": "book",
+    "start": 232,
+    "frames": 106,
+    "vo": 240,
+    "wav": "b8",
+    "words": [
+     [
+      "Eight,",
+      241,
+      250
+     ],
+     [
+      "Moments",
+      250,
+      263
+     ],
+     [
+      "Together",
+      263,
+      276
+     ],
+     [
+      "for",
+      276,
+      283
+     ],
+     [
+      "Couples,",
+      283,
+      295
+     ],
+     [
+      "five",
+      295,
+      303
+     ],
+     [
+      "minutes",
+      303,
+      316
+     ],
+     [
+      "a",
+      316,
+      320
+     ],
+     [
+      "day.",
+      320,
+      326
+     ]
+    ],
+    "n": 8
+   },
+   {
+    "kind": "book",
+    "start": 338,
+    "frames": 101,
+    "vo": 346,
+    "wav": "b7",
+    "words": [
+     [
+      "Seven,",
+      347,
+      357
+     ],
+     [
+      "What",
+      357,
+      366
+     ],
+     [
+      "Did",
+      366,
+      373
+     ],
+     [
+      "You",
+      373,
+      380
+     ],
+     [
+      "Expect?",
+      380,
+      392
+     ],
+     [
+      "By",
+      392,
+      398
+     ],
+     [
+      "Paul",
+      398,
+      406
+     ],
+     [
+      "David",
+      406,
+      417
+     ],
+     [
+      "Tripp.",
+      417,
+      427
+     ]
+    ],
+    "n": 7
+   },
+   {
+    "kind": "book",
+    "start": 439,
+    "frames": 95,
+    "vo": 447,
+    "wav": "b6",
+    "words": [
+     [
+      "Six,",
+      448,
+      455
+     ],
+     [
+      "When",
+      455,
+      464
+     ],
+     [
+      "Sinners",
+      464,
+      477
+     ],
+     [
+      "Say",
+      477,
+      485
+     ],
+     [
+      "I",
+      485,
+      489
+     ],
+     [
+      "Do,",
+      489,
+      495
+     ],
+     [
+      "by",
+      495,
+      501
+     ],
+     [
+      "Dave",
+      501,
+      510
+     ],
+     [
+      "Harvey.",
+      510,
+      522
+     ]
+    ],
+    "n": 6
+   },
+   {
+    "kind": "book",
+    "start": 534,
+    "frames": 100,
+    "vo": 542,
+    "wav": "b5",
+    "words": [
+     [
+      "Five,",
+      544,
+      554
+     ],
+     [
+      "Fierce",
+      559,
+      569
+     ],
+     [
+      "Women,",
+      569,
+      577
+     ],
+     [
+      "for",
+      585,
+      591
+     ],
+     [
+      "a",
+      591,
+      595
+     ],
+     [
+      "strong",
+      595,
+      606
+     ],
+     [
+      "personality.",
+      606,
+      623
+     ]
+    ],
+    "n": 5
+   },
+   {
+    "kind": "book",
+    "start": 634,
+    "frames": 107,
+    "vo": 642,
+    "wav": "b4",
+    "words": [
+     [
+      "Four,",
+      643,
+      653
+     ],
+     [
+      "The",
+      658,
+      664
+     ],
+     [
+      "Five",
+      664,
+      673
+     ],
+     [
+      "Love",
+      673,
+      681
+     ],
+     [
+      "Languages,",
+      681,
+      696
+     ],
+     [
+      "by",
+      702,
+      708
+     ],
+     [
+      "Gary",
+      708,
+      716
+     ],
+     [
+      "Chapman.",
+      716,
+      730
+     ]
+    ],
+    "n": 4
+   },
+   {
+    "kind": "book",
+    "start": 741,
+    "frames": 90,
+    "vo": 749,
+    "wav": "b3",
+    "words": [
+     [
+      "Three,",
+      750,
+      759
+     ],
+     [
+      "Sacred",
+      759,
+      770
+     ],
+     [
+      "Marriage,",
+      770,
+      784
+     ],
+     [
+      "for",
+      784,
+      790
+     ],
+     [
+      "the",
+      790,
+      797
+     ],
+     [
+      "hard",
+      797,
+      805
+     ],
+     [
+      "days.",
+      805,
+      813
+     ]
+    ],
+    "n": 3
+   },
+   {
+    "kind": "book",
+    "start": 831,
+    "frames": 90,
+    "vo": 839,
+    "wav": "b2",
+    "words": [
+     [
+      "Two,",
+      840,
+      847
+     ],
+     [
+      "The",
+      847,
+      855
+     ],
+     [
+      "Excellent",
+      855,
+      872
+     ],
+     [
+      "Wife,",
+      872,
+      881
+     ],
+     [
+      "by",
+      881,
+      887
+     ],
+     [
+      "Martha",
+      887,
+      899
+     ],
+     [
+      "Peace.",
+      899,
+      909
+     ]
+    ],
+    "n": 2
+   },
+   {
+    "kind": "book",
+    "start": 921,
+    "frames": 131,
+    "vo": 929,
+    "wav": "b1",
+    "words": [
+     [
+      "Number",
+      930,
+      940
+     ],
+     [
+      "one,",
+      940,
+      946
+     ],
+     [
+      "A",
+      954,
+      958
+     ],
+     [
+      "Wife",
+      958,
+      966
+     ],
+     [
+      "After",
+      966,
+      976
+     ],
+     [
+      "God's",
+      976,
+      984
+     ],
+     [
+      "Own",
+      984,
+      991
+     ],
+     [
+      "Heart,",
+      991,
+      1001
+     ],
+     [
+      "by",
+      1007,
+      1013
+     ],
+     [
+      "Elizabeth",
+      1013,
+      1029
+     ],
+     [
+      "George.",
+      1029,
+      1041
+     ]
+    ],
+    "n": 1
+   },
+   {
+    "kind": "end",
+    "start": 1052,
+    "frames": 177,
+    "vo": 1060,
+    "wav": "cta",
+    "words": [
+     [
+      "Is",
+      1061,
+      1066
+     ],
+     [
+      "the",
+      1066,
+      1072
+     ],
+     [
+      "nest",
+      1072,
+      1080
+     ],
+     [
+      "empty",
+      1080,
+      1088
+     ],
+     [
+      "now?",
+      1088,
+      1094
+     ],
+     [
+      "Read",
+      1103,
+      1109
+     ],
+     [
+      "number",
+      1109,
+      1118
+     ],
+     [
+      "eight",
+      1118,
+      1126
+     ],
+     [
+      "together.",
+      1126,
+      1137
+     ],
+     [
+      "Links",
+      1149,
+      1157
+     ],
+     [
+      "are",
+      1157,
+      1163
+     ],
+     [
+      "in",
+      1163,
+      1167
+     ],
+     [
+      "the",
+      1167,
+      1173
+     ],
+     [
+      "description.",
+      1173,
+      1188
+     ]
+    ]
+   }
+  ],
+  "total": 1229
+ }
+}

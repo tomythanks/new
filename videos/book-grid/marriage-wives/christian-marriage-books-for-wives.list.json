@@ -1,0 +1,56 @@
+{
+  "slug": "christian-marriage-books-for-wives",
+  "folder": "marriage-wives",
+  "audience": "wives in every season",
+  "keyword": "christian marriage books for wives",
+  "pin": "tomythanks/new pins/books-for-women/E1.jpg (+ E2, same 9 books)",
+  "theme": {"bg": "#E8E1D6", "main": "#1F2D44", "accent": "#B4562A", "edge": "#D6CAB6", "ink": "#282828", "grey": "#5A5A5A"},
+  "music": {"key": "B major (C +11)", "transpose": 11, "bpm_a": 101, "bpm_b": 85},
+  "hook": {"l1": "CHRISTIAN", "big": "MARRIAGE", "l3": "BOOKS FOR WIVES", "banner": "FOR EVERY SEASON"},
+  "header": "FOR THE PRAYING WIFE",
+  "end": {"l1": "MARRIAGE BOOKS", "l3": "FOR WIVES"},
+  "list_url": "https://pathoftheheartusa.substack.com/p/christian-marriage-books-for-wives",
+  "url_display": "pathoftheheartusa.substack.com",
+  "amazon_tag": "thanksgodytpoth-20",
+  "voice": "af_heart",
+  "voice_speed": 1.05,
+  "vo_hook": "Married two years or forty? Nine Christian marriage books for wives.",
+  "cta": {
+    "save": "Save this for your marriage",
+    "links": "Full list + links:",
+    "vo": "Is the nest empty now? Read number eight together. Links are in the description."
+  },
+  "books": [
+    {"n": 1, "isbn": "0736930280", "title": "A Wife After God's Own Heart", "author": "Elizabeth George",
+     "reason": "Twelve things that matter, study guide included", "vo": "Number one, A Wife After God's Own Heart, by Elizabeth George."},
+    {"n": 2, "isbn": "1885904088", "title": "The Excellent Wife", "author": "Martha Peace",
+     "reason": "Practical help from a biblical counselor", "vo": "Two, The Excellent Wife, by Martha Peace."},
+    {"n": 3, "isbn": "0310337372", "title": "Sacred Marriage", "author": "Gary Thomas",
+     "reason": "Changes how you see the hard days", "vo": "Three, Sacred Marriage, for the hard days."},
+    {"n": 4, "isbn": "080241270X", "title": "The 5 Love Languages", "author": "Gary Chapman",
+     "reason": "Explains a lot of old misunderstandings", "vo": "Four, The Five Love Languages, by Gary Chapman."},
+    {"n": 5, "isbn": "0802406203", "title": "Fierce Women", "author": "Kimberly Wagner",
+     "reason": "For the wife with a strong personality", "vo": "Five, Fierce Women, for a strong personality."},
+    {"n": 6, "isbn": "0976758261", "title": "When Sinners Say \"I Do\"", "author": "Dave Harvey",
+     "reason": "Honest, often funny, full of the gospel", "vo": "Six, When Sinners Say I Do, by Dave Harvey."},
+    {"n": 7, "isbn": "1433530783", "title": "What Did You Expect?", "author": "Paul David Tripp",
+     "reason": "Six commitments for the marriage you have", "vo": "Seven, What Did You Expect? By Paul David Tripp."},
+    {"n": 8, "isbn": "0764215388", "title": "Moments Together for Couples", "author": "Dennis & Barbara Rainey",
+     "reason": "Five minutes a day, after dinner", "vo": "Eight, Moments Together for Couples, five minutes a day."},
+    {"n": 9, "isbn": "0875523854", "title": "Strengthening Your Marriage", "author": "Wayne A. Mack",
+     "reason": "A workbook to do side by side", "vo": "Nine, Strengthening Your Marriage, a workbook for two."}
+  ],
+  "posts": {
+    "youtube": {
+      "title": "9 Christian Marriage Books for Wives in Every Season #shorts",
+      "description": "Married two years or forty? These 9 Christian marriage books for wives cover every season, from the newly married to the empty nest: Sacred Marriage, The Excellent Wife, A Wife After God's Own Heart, Moments Together for Couples and more.\n\nNewly married: start with #4 or #7. Same old argument: #6 or #3. Empty nest: #8, read together.\n\nFull list with links: {list_url}\n\nAs an Amazon Associate I earn from qualifying purchases. Links in the full list are affiliate links.\n\n#christianmarriage #christianwife #christianbooks #marriagebooks #christianwomen"
+    },
+    "pinterest": {
+      "title": "Christian Marriage Books for Wives: 9 Reads for Every Season of Marriage",
+      "description": "Christian marriage books for wives: 9 reads for newlyweds, busy years and the empty nest. A Wife After God's Own Heart, Sacred Marriage, The Excellent Wife, The 5 Love Languages, Moments Together for Couples and more. Tap for the full list, plus 7 free printable KJV prayers for your husband. As an Amazon Associate I earn from qualifying purchases.",
+      "board": "Christian Books for Women"
+    },
+    "substack_note": "Nine Christian marriage books for wives, in 20 seconds. If your husband is not a reader, start with #8: five minutes a day, after dinner.\n\nFull list with links: {list_url}",
+    "bluesky": "Married two years or forty? Nine Christian marriage books for wives. If your husband is not a reader, start with #8: five minutes a day, after dinner.\n\nFull list with links: {list_url}\n\n#ChristianMarriage"
+  }
+}
