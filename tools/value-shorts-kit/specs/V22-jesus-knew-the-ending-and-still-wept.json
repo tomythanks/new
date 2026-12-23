@@ -1,0 +1,217 @@
+{
+ "format": "highlight",
+ "slug": "jesus-knew-the-ending-and-still-wept",
+ "title": "Jesus Knew the Ending and Still Wept",
+ "passage": {
+  "book": "John",
+  "file": "John",
+  "parts": [
+   {
+    "chapter": 11,
+    "verses": "23",
+    "title": "JOHN 11"
+   },
+   {
+    "chapter": 11,
+    "verses": "33-36",
+    "title": ""
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "rise",
+   "chapter": 11,
+   "verse": 23,
+   "find": "shall rise again",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "groan",
+   "chapter": 11,
+   "verse": 33,
+   "find": "groaned in the spirit",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "troub",
+   "chapter": 11,
+   "verse": 33,
+   "find": "was troubled",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "wept",
+   "chapter": 11,
+   "verse": 35,
+   "find": "Jesus wept",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "love",
+   "chapter": 11,
+   "verse": 36,
+   "find": "loved him",
+   "occ": 1,
+   "color": "orange"
+  }
+ ],
+ "notes": [
+  {
+   "from": "rise",
+   "to": "rise",
+   "color": "green",
+   "text": "He|knew",
+   "cue": "knew"
+  },
+  {
+   "from": "groan",
+   "to": "wept",
+   "color": "blue",
+   "text": "He|still|wept",
+   "cue": "tears"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Jesus knew how this story would end. | He cried anyway.",
+   "show": [
+    "Jesus *knew* how/this story would end.",
+    "He *cried* anyway."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "He had already told Martha, | thy brother shall rise again.",
+   "show": [
+    "He had already/told Martha,",
+    "“Thy brother/{green:shall rise again}”"
+   ],
+   "mark": [
+    [
+     "rise",
+     "shall"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Then he saw Mary weeping. | He groaned in the spirit, | and was troubled.",
+   "show": [
+    "Then he saw/Mary weeping.",
+    "“he {blue:groaned/in the spirit},",
+    "and {blue:was troubled}”"
+   ],
+   "mark": [
+    [
+     "groan",
+     "groaned"
+    ],
+    [
+     "troub",
+     "was"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "He did not tell her to stop. | He did not tell her to be strong.",
+   "show": [
+    "He did not tell her/to stop.",
+    "He did not tell her/to be strong."
+   ],
+   "focus": [
+    "troub",
+    "wept"
+   ],
+   "dark": true
+  },
+  {
+   "act": "mark",
+   "say": "Jesus wept.",
+   "show": [
+    "“{blue:Jesus wept.}”"
+   ],
+   "mark": [
+    [
+     "wept",
+     "Jesus"
+    ]
+   ],
+   "light": true
+  },
+  {
+   "act": "mark",
+   "say": "And the people said, | behold how he loved him.",
+   "show": [
+    "And the people said,",
+    "“Behold how he/{orange:loved him}!”"
+   ],
+   "mark": [
+    [
+     "love",
+     "loved"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "He knew the ending, | and there were still tears. | Yours are not a lack of faith.",
+   "show": [
+    "He {green:knew} the ending,",
+    "and there were/still {blue:tears.}",
+    "Yours are *not*/a lack of faith."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "Seven free bedtime prayers | for a grieving heart.",
+   "show": [
+    "*7 free* bedtime prayers",
+    "for a grieving heart"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Send this to someone who is grieving. | The link is in my bio.",
+   "show": [
+    "Send this to someone/who is grieving.",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "7 Bedtime Prayers",
+  "sub": "for a grieving heart"
+ },
+ "product": {
+  "name": "Bedtime Prayers for a Grieving Heart: 7 Free KJV Prayers for Sleepless Nights",
+  "url": "https://pathoftheheart.gumroad.com/l/7-Free-KJV-Prayers-for-Sleepless-Nights",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "7 Free Bedtime Prayers grieving heart",
+  "pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "post": {
+  "yt_title": "Jesus Knew the Ending and He Still Wept (John 11) #shorts",
+  "first_comment": "If you are grieving, you can leave a name here.",
+  "pin_title": "Jesus Wept: A Gentle Bible Study for a Grieving Heart (John 11 KJV)",
+  "pin_desc": "Jesus knew Lazarus would rise, and He still wept. Your tears are not a lack of faith. A gentle John 11 Bible study for anyone grieving, with 7 free KJV bedtime prayers for sleepless nights. #jesuswept #griefandfaith #john11 #kjv #prayersforgrief",
+  "board_id": "511580907611722757",
+  "yt_description": "He had already told Martha that her brother would rise again (John 11:23). He still groaned, was troubled, and wept. Your tears are not a lack of faith.\n\nFree printable: Bedtime Prayers for a Grieving Heart: 7 Free KJV Prayers for Sleepless Nights. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/7-Free-KJV-Prayers-for-Sleepless-Nights\n\n#shorts #jesuswept #griefandfaith #john11 #kjv #prayersforgrief",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/7-Free-KJV-Prayers-for-Sleepless-Nights"
+ },
+ "id": "V22",
+ "voice": "af_bella"
+}

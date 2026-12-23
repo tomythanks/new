@@ -1,0 +1,216 @@
+{
+ "format": "popup",
+ "slug": "the-whole-bible-in-seven-pictures",
+ "title": "The Whole Bible in 7 Pictures",
+ "hook_title": [
+  "The whole Bible",
+  "in 7 pictures"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. Seven small paper cards on sticks with simple icons only: tree, star, wave, crown, manger, open tomb, city gate. A gold thread links them from left to right."
+  },
+  {
+   "head": "A garden",
+   "kicker": "1 OF 7",
+   "tent": [
+    "Genesis 1 to 3",
+    "IN THE BEGINNING"
+   ],
+   "scene": "Lush garden with a river and one large fruit tree. On the cue \"leave\" the gate at the back closes and the light cools. No people."
+  },
+  {
+   "head": "A promise",
+   "kicker": "2 OF 7",
+   "tent": [
+    "Genesis 15",
+    "SO SHALL THY SEED BE"
+   ],
+   "scene": "A single tent at night under a huge field of stars that switch on one after another.",
+   "kjv": [
+    [
+     "Genesis",
+     15,
+     5,
+     "So shall thy seed be"
+    ]
+   ]
+  },
+  {
+   "head": "A sea",
+   "kicker": "3 OF 7",
+   "tent": [
+    "Exodus 14",
+    "UPON THE DRY GROUND"
+   ],
+   "scene": "Two tall walls of water slide apart left and right on the cue \"opens\", with a dry path to a bright horizon.",
+   "kjv": [
+    [
+     "Exodus",
+     14,
+     22,
+     "upon the dry ground"
+    ]
+   ]
+  },
+  {
+   "head": "A throne",
+   "kicker": "4 OF 7",
+   "tent": [
+    "1 and 2 Kings",
+    "DAVID TO BABYLON"
+   ],
+   "scene": "Jerusalem hill with walls, towers and a gold crown above. On the cue \"lost\" the crown tilts and falls, and the sky turns dusk."
+  },
+  {
+   "head": "A manger",
+   "kicker": "5 OF 7",
+   "tent": [
+    "Luke 2",
+    "NO ROOM IN THE INN"
+   ],
+   "scene": "Wooden stable with a stone manger full of straw, a lamp and a bright star. The manger holds straw and folded cloth only, no baby figure.",
+   "kjv": [
+    [
+     "Luke",
+     2,
+     7,
+     "laid him in a manger"
+    ]
+   ]
+  },
+  {
+   "head": "An empty tomb",
+   "kicker": "6 OF 7",
+   "tent": [
+    "Matthew 28",
+    "HE IS RISEN"
+   ],
+   "scene": "Reuse the cave and rolling stone from the example. The stone rolls away on the cue \"risen\" and light pours out. Spring flowers.",
+   "kjv": [
+    [
+     "Matthew",
+     28,
+     6,
+     "he is risen"
+    ]
+   ]
+  },
+  {
+   "head": "A city",
+   "kicker": "7 OF 7",
+   "tent": [
+    "Revelation 21",
+    "NO MORE DEATH"
+   ],
+   "scene": "Golden city with open gates, a river through the middle and the tree from picture 1 beside it. Rays turn slowly.",
+   "kjv": [
+    [
+     "Revelation",
+     21,
+     4,
+     "there shall be no more death"
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "say": "The whole Bible is one story. | Here it is in seven pictures.",
+   "show": [
+    "*The whole Bible is one story.*",
+    ""
+   ]
+  },
+  {
+   "say": "A garden. | God makes it good, | and we have to leave.",
+   "show": [
+    "",
+    "God makes it good,",
+    "*and we have to leave.*"
+   ]
+  },
+  {
+   "say": "A promise. | Abraham looks up | and tries to count the stars.",
+   "show": [
+    "",
+    "Abraham looks up",
+    "*and tries to count the stars.*"
+   ]
+  },
+  {
+   "say": "A sea. | It opens, | and God brings His people out.",
+   "show": [
+    "",
+    "",
+    "*God brings His people out.*"
+   ]
+  },
+  {
+   "say": "A throne. | David is king. | Then the kings turn away, | and it is all lost.",
+   "show": [
+    "",
+    "David is king.",
+    "Then the kings turn away,",
+    "*and it is all lost.*"
+   ]
+  },
+  {
+   "say": "A manger. | There was no room in the inn. | But the promise has a name.",
+   "show": [
+    "",
+    "“no room for them in the inn”",
+    "*But the promise has a name.*"
+   ]
+  },
+  {
+   "say": "An empty tomb. | The stone is rolled away. | He is risen.",
+   "show": [
+    "",
+    "The stone is rolled away.",
+    "*“he is risen”*"
+   ]
+  },
+  {
+   "say": "And a city, | where God wipes away all tears, | and there is no more death.",
+   "show": [
+    "",
+    "where God wipes away all tears,",
+    "*“no more death”*"
+   ]
+  },
+  {
+   "say": "Read it in the order it happened. | The free plan starts January first. | The link is in my bio.",
+   "show": [
+    "Read it in the order it happened",
+    "*Free plan, starts January 1*",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "head": "Read it in order",
+  "title": "2027 Bible Reading Plan",
+  "sub": "FREE, CHRONOLOGICAL  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Free 2027 Chronological Bible Reading Plan | KJV Printable",
+  "url": "https://pathoftheheart.gumroad.com/l/2027-KJV-Chronological-Bible-Reading-Plan-FREE",
+  "price": "free",
+  "pdf_repo": "files/gumroad/2027-KJV-Chronological-Bible-Reading-Plan-FREE.pdf",
+  "pdf_search": "2027 KJV Chronological Bible Reading Plan",
+  "pages": [1, 3, 14, 15]
+ },
+ "post": {
+  "yt_title": "The Whole Bible in 7 Pictures #shorts",
+  "first_comment": "Which of the 7 pictures is your favorite?",
+  "pin_title": "The Whole Bible Story in 7 Pictures + Free 2027 Chronological Plan (KJV)",
+  "pin_desc": "A garden, a promise, a sea, a throne, a manger, an empty tomb and a city. See the whole Bible story in order, then read it that way with a free 2027 chronological Bible reading plan, King James Version. #chronologicalbible #2027biblereadingplan #biblestory #kjv #readthebible",
+  "board_id": "511580907611722752",
+  "yt_description": "A garden, a promise, a sea, a throne, a manger, an empty tomb and a city. The whole Bible in under a minute, in the order it happened.\n\nFree printable: Free 2027 Chronological Bible Reading Plan | KJV Printable. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/2027-KJV-Chronological-Bible-Reading-Plan-FREE\n\n#shorts #chronologicalbible #2027biblereadingplan #biblestory #kjv #readthebible",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/2027-KJV-Chronological-Bible-Reading-Plan-FREE"
+ },
+ "id": "V12",
+ "voice": "af_heart"
+}

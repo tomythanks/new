@@ -1,0 +1,210 @@
+{
+ "format": "highlight",
+ "slug": "the-verse-before-jeremiah-29-11",
+ "title": "The Verse Before Jeremiah 29:11",
+ "passage": {
+  "book": "Jeremiah",
+  "file": "Jeremiah",
+  "parts": [
+   {
+    "chapter": 29,
+    "verses": "4",
+    "title": "JEREMIAH 29"
+   },
+   {
+    "chapter": 29,
+    "verses": "10-11",
+    "title": ""
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "cap",
+   "chapter": 29,
+   "verse": 4,
+   "find": "captives",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "sev",
+   "chapter": 29,
+   "verse": 10,
+   "find": "seventy years",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "tho",
+   "chapter": 29,
+   "verse": 11,
+   "find": "thoughts of peace",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "end",
+   "chapter": 29,
+   "verse": 11,
+   "find": "an expected end",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "know",
+   "chapter": 29,
+   "verse": 11,
+   "find": "I know the thoughts",
+   "occ": 1,
+   "color": "blue"
+  }
+ ],
+ "notes": [
+  {
+   "from": "cap",
+   "to": "sev",
+   "color": "pink",
+   "text": "the|wait",
+   "cue": "soon"
+  },
+  {
+   "from": "know",
+   "to": "end",
+   "color": "green",
+   "text": "the|promise",
+   "cue": "knew"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Jeremiah twenty nine eleven | is on a thousand mugs. | Read the verse before it.",
+   "show": [
+    "*Jeremiah 29:11*",
+    "is on a thousand mugs.",
+    "Read the verse/*before* it."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Who was it written to? | Captives, | carried away to Babylon.",
+   "show": [
+    "Who was it written to?",
+    "{pink:Captives,}",
+    "carried away to Babylon."
+   ],
+   "mark": [
+    [
+     "cap",
+     "Captives"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "And how long would they wait? | Seventy years.",
+   "show": [
+    "How long would/they wait?",
+    "{pink:Seventy years.}"
+   ],
+   "mark": [
+    [
+     "sev",
+     "Seventy"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Some of the people who heard this | would never see home again.",
+   "show": [
+    "Some who heard this",
+    "would never/see home again."
+   ],
+   "focus": [
+    "cap",
+    "sev"
+   ],
+   "dark": true
+  },
+  {
+   "act": "mark",
+   "say": "And right there, God says, | I know the thoughts that I think toward you. | Thoughts of peace. | An expected end.",
+   "show": [
+    "And right there,/God says,",
+    "“{blue:I know the thoughts}/that I think toward you”",
+    "“{green:thoughts of peace}”",
+    "“{green:an expected end}”"
+   ],
+   "mark": [
+    [
+     "know",
+     "I"
+    ],
+    [
+     "tho",
+     "Thoughts"
+    ],
+    [
+     "end",
+     "An"
+    ]
+   ],
+   "light": true
+  },
+  {
+   "act": "reveal",
+   "say": "He did not promise them soon. | He promised that He knew.",
+   "show": [
+    "He did not promise/them {pink:soon.}",
+    "He promised/that He {green:knew.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free reading plan | walks you through purpose in Scripture.",
+   "show": [
+    "*Free* reading plan",
+    "Finding My Purpose"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "What are you still waiting on? | The link is in my bio.",
+   "show": [
+    "What are *you*/still waiting on?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "Finding My Purpose",
+  "sub": "reading plan and study pages"
+ },
+ "product": {
+  "name": "Free Finding My Purpose Bible Reading Plan and Study Printables (KJV)",
+  "url": "https://pathoftheheart.gumroad.com/l/Free-finding-my-purpose-bible-study",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "Finding My Purpose Bible Reading Plan",
+  "pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "post": {
+  "yt_title": "Read the Verse Before Jeremiah 29:11 #shorts",
+  "first_comment": "What are you still waiting on?",
+  "pin_title": "Jeremiah 29:11 Meaning: Read the Verse Before It (KJV)",
+  "pin_desc": "Jeremiah 29:11 was written to captives with seventy years to wait. Mark verses 4, 10 and 11 and see the promise in its place. Free KJV Bible reading plan on finding my purpose included. #jeremiah2911 #findingpurpose #kjv #biblestudy #biblereadingplan",
+  "board_id": "511580907611722752",
+  "yt_description": "Jeremiah 29:11 was written to captives in Babylon who had seventy years to wait. Read verse 10 first and the promise gets bigger, not smaller.\n\nFree printable: Free Finding My Purpose Bible Reading Plan and Study Printables (KJV). The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Free-finding-my-purpose-bible-study\n\n#shorts #jeremiah2911 #findingpurpose #kjv #biblestudy #biblereadingplan",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Free-finding-my-purpose-bible-study"
+ },
+ "id": "V08",
+ "voice": "af_bella"
+}

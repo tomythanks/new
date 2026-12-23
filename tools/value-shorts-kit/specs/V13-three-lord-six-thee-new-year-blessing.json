@@ -1,0 +1,257 @@
+{
+ "format": "highlight",
+ "slug": "three-lord-six-thee-new-year-blessing",
+ "title": "Count the Words in This Blessing",
+ "passage": {
+  "book": "Numbers",
+  "file": "Numbers",
+  "parts": [
+   {
+    "chapter": 6,
+    "verses": "24-26",
+    "title": "NUMBERS 6"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "l1",
+   "chapter": 6,
+   "verse": 24,
+   "find": "LORD",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "l2",
+   "chapter": 6,
+   "verse": 25,
+   "find": "LORD",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "l3",
+   "chapter": 6,
+   "verse": 26,
+   "find": "LORD",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "t1",
+   "chapter": 6,
+   "verse": 24,
+   "find": "thee",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "t2",
+   "chapter": 6,
+   "verse": 24,
+   "find": "thee",
+   "occ": 2,
+   "color": "green"
+  },
+  {
+   "id": "t3",
+   "chapter": 6,
+   "verse": 25,
+   "find": "thee",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "t4",
+   "chapter": 6,
+   "verse": 25,
+   "find": "thee",
+   "occ": 2,
+   "color": "green"
+  },
+  {
+   "id": "t5",
+   "chapter": 6,
+   "verse": 26,
+   "find": "thee",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "t6",
+   "chapter": 6,
+   "verse": 26,
+   "find": "thee",
+   "occ": 2,
+   "color": "green"
+  },
+  {
+   "id": "peace",
+   "chapter": 6,
+   "verse": 26,
+   "find": "peace",
+   "occ": 1,
+   "color": "orange"
+  }
+ ],
+ "notes": [
+  {
+   "from": "l1",
+   "to": "t6",
+   "color": "green",
+   "text": "all|for|thee",
+   "cue": "you"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Before you write one goal | for the new year, | let God bless you first.",
+   "show": [
+    "Before you write/one *goal*",
+    "for the new year,",
+    "let God/*bless* you first."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Count the Lord. | One. | Two. | Three.",
+   "show": [
+    "Count “{blue:the LORD}”",
+    "{blue:1}",
+    "{blue:2}",
+    "{blue:3}"
+   ],
+   "mark": [
+    [
+     "l1",
+     "One"
+    ],
+    [
+     "l2",
+     "Two"
+    ],
+    [
+     "l3",
+     "Three"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Now count thee. | One. | Two. | Three. | Four. | Five. | Six.",
+   "show": [
+    "Now count “{green:thee}”",
+    "{green:1}",
+    "{green:2}",
+    "{green:3}",
+    "{green:4}",
+    "{green:5}",
+    "{green:6}"
+   ],
+   "mark": [
+    [
+     "t1",
+     "One"
+    ],
+    [
+     "t2",
+     "Two"
+    ],
+    [
+     "t3",
+     "Three"
+    ],
+    [
+     "t4",
+     "Four"
+    ],
+    [
+     "t5",
+     "Five"
+    ],
+    [
+     "t6",
+     "Six"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "God told Aaron to say this | over His people.",
+   "show": [
+    "God told Aaron/to say this",
+    "over *His people.*"
+   ],
+   "focus": [
+    "l1",
+    "t6"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "And the very last word | is peace.",
+   "show": [
+    "And the very/last word",
+    "is {orange:peace.}"
+   ],
+   "mark": [
+    [
+     "peace",
+     "peace"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Three times, the Lord. | Six times, you. | Read it over your family | this New Year.",
+   "show": [
+    "3 times, {blue:the LORD.}",
+    "6 times, {green:you.}",
+    "Read it over your *family*",
+    "this New Year."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free printable has one short prayer | for every month of the year.",
+   "show": [
+    "*Free:* 12 prayers",
+    "one for every month/of 2027"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Whose name will you say first? | The link is in my bio.",
+   "show": [
+    "Whose name will/*you* say first?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "12 Prayers for 2027",
+  "sub": "one for every month"
+ },
+ "product": {
+  "name": "Free 12 Prayers for Every Month of 2027 | KJV Prayer Printable",
+  "url": "https://pathoftheheart.gumroad.com/l/12-Prayers-for-Every-Month-2027-KJV-FREE",
+  "price": "free",
+  "pdf_repo": "files/gumroad/12-Prayers-for-Every-Month-2027-KJV-FREE.pdf",
+  "pdf_search": "12 Prayers for Every Month 2027 KJV FREE",
+  "pages": [1, 3, 4, 5, 6, 7]
+ },
+ "post": {
+  "yt_title": "Count One Word in This Blessing Before the New Year #shorts",
+  "first_comment": "Whose name will you say first?",
+  "pin_title": "New Year Blessing for Your Family: Numbers 6:24-26 (KJV)",
+  "pin_desc": "Three times \"the LORD,\" six times \"thee,\" and the last word is peace. Read this New Year blessing over your family, then pray all year with 12 free KJV prayers, one for every month of 2027. #newyearprayer #numbers624 #familyblessing #kjv #2027",
+  "board_id": "511580907611700256",
+  "yt_description": "Numbers 6:24-26 says \"the LORD\" three times and \"thee\" six times, and ends on peace. A blessing to read over your family this New Year.\n\nFree printable: Free 12 Prayers for Every Month of 2027 | KJV Prayer Printable. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/12-Prayers-for-Every-Month-2027-KJV-FREE\n\n#shorts #newyearprayer #numbers624 #familyblessing #kjv #2027",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/12-Prayers-for-Every-Month-2027-KJV-FREE"
+ },
+ "id": "V13",
+ "voice": "af_bella"
+}

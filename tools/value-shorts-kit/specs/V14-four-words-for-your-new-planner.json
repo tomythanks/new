@@ -1,0 +1,171 @@
+{
+ "format": "highlight",
+ "slug": "four-words-for-your-new-planner",
+ "title": "Four Words for Your New Planner",
+ "passage": {
+  "book": "James",
+  "file": "James",
+  "parts": [
+   {
+    "chapter": 4,
+    "verses": "13-15",
+    "title": "JAMES 4"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "we",
+   "chapter": 4,
+   "verse": 13,
+   "find": "we will go",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "know",
+   "chapter": 4,
+   "verse": 14,
+   "find": "ye know not",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "if",
+   "chapter": 4,
+   "verse": 15,
+   "find": "If the Lord will",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "we",
+   "to": "we",
+   "color": "orange",
+   "text": "our|plan",
+   "cue": "plan"
+  },
+  {
+   "from": "if",
+   "to": "if",
+   "color": "green",
+   "text": "four|words",
+   "cue": "Four"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Before you fill in your new planner, | add four words.",
+   "show": [
+    "Before you fill in/your *new planner,*",
+    "add *four words.*"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Here is the plan in James four. | Today or tomorrow, | we will go.",
+   "show": [
+    "The plan in *James 4*",
+    "“To day or to morrow",
+    "{orange:we will go}”"
+   ],
+   "mark": [
+    [
+     "we",
+     "we"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "James never says | do not make a plan.",
+   "show": [
+    "James never says",
+    "*“do not make a plan.”*"
+   ],
+   "focus": [
+    "we"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "He says, ye know not | what shall be on the morrow.",
+   "show": [
+    "He says, “{pink:ye know not}",
+    "what shall be/on the morrow”"
+   ],
+   "mark": [
+    [
+     "know",
+     "ye"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "So put this in front. | If the Lord will.",
+   "show": [
+    "So put this in front.",
+    "“{green:If the Lord will}”"
+   ],
+   "mark": [
+    [
+     "if",
+     "If"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Same plan. | Same year. | Four more words.",
+   "show": [
+    "Same {orange:plan.}",
+    "Same year.",
+    "{green:Four} more words."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This large print planner has a King James verse | and room for your prayers.",
+   "show": [
+    "*Large print* planner",
+    "KJV verses and room/for your prayers"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "What goes on your first page? | The link is in my bio.",
+   "show": [
+    "What goes on/*your* first page?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "LARGE PRINT, KJV",
+  "title": "2027 Christian Planner",
+  "sub": "for women"
+ },
+ "product": {
+  "name": "2027 Christian Planner for Women | Large Print KJV Weekly Planner",
+  "url": "https://pathoftheheart.gumroad.com/l/Christian-Womens-Planner-KJV",
+  "price": "$9.90",
+  "pdf_repo": null,
+  "pdf_search": "2027 Christian Women Planner KJV",
+  "pages": [1, 12, 10, 8, 6, 4]
+ },
+ "post": {
+  "yt_title": "4 Words to Add Before You Fill In Your 2027 Planner #shorts",
+  "first_comment": "What goes on your first page?",
+  "pin_title": "2027 Christian Planner Idea: 4 Words to Write on Page One (James 4 KJV)",
+  "pin_desc": "James never says do not plan. He gives you four words to write first: \"If the Lord will.\" A short Bible study for anyone setting up a 2027 Christian planner, with a large print KJV planner for women. #christianplanner #2027planner #james4 #kjv #newyeargoals",
+  "board_id": "511580907611722753",
+  "yt_description": "James 4:13-15 does not tell you to stop planning. It gives you four words to put in front of the plan: If the Lord will.\n\nThe printable: 2027 Christian Planner for Women | Large Print KJV Weekly Planner. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Christian-Womens-Planner-KJV\n\n#shorts #christianplanner #2027planner #james4 #kjv #newyeargoals",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Christian-Womens-Planner-KJV"
+ },
+ "id": "V14",
+ "voice": "af_bella"
+}

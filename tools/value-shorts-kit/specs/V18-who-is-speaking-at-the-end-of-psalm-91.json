@@ -1,0 +1,217 @@
+{
+ "format": "highlight",
+ "slug": "who-is-speaking-at-the-end-of-psalm-91",
+ "title": "Who Is Speaking at the End of Psalm 91?",
+ "passage": {
+  "book": "The Psalms",
+  "file": "Psalms",
+  "parts": [
+   {
+    "chapter": 91,
+    "verses": "11-16",
+    "title": "PSALM 91"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "he",
+   "chapter": 91,
+   "verse": 11,
+   "find": "he shall give",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "w1",
+   "chapter": 91,
+   "verse": 14,
+   "find": "will I deliver",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "w2",
+   "chapter": 91,
+   "verse": 14,
+   "find": "I will set",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "w3",
+   "chapter": 91,
+   "verse": 15,
+   "find": "I will answer",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "w4",
+   "chapter": 91,
+   "verse": 15,
+   "find": "I will be with him",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "w5",
+   "chapter": 91,
+   "verse": 15,
+   "find": "I will deliver",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "w6",
+   "chapter": 91,
+   "verse": 16,
+   "find": "will I satisfy",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "he",
+   "to": "he",
+   "color": "blue",
+   "text": "about|God",
+   "cue": "about"
+  },
+  {
+   "from": "w1",
+   "to": "w6",
+   "color": "green",
+   "text": "God|speaks",
+   "cue": "from"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Read the end of Psalm ninety one slowly. | Someone new starts talking.",
+   "show": [
+    "Read the end of/*Psalm 91* slowly.",
+    "Someone *new*/starts talking."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Verse eleven. | He shall give his angels charge over thee.",
+   "show": [
+    "Verse 11",
+    "“{blue:he shall give}/his angels charge”"
+   ],
+   "mark": [
+    [
+     "he",
+     "He"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Now verse fourteen. | The voice changes. | God Himself is speaking.",
+   "show": [
+    "Now verse 14.",
+    "The *voice* changes.",
+    "{green:God Himself}/is speaking."
+   ],
+   "focus": [
+    "w1",
+    "w2"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Therefore will I deliver him. | I will set him on high. | I will answer him. | I will be with him in trouble. | I will deliver him. | With long life will I satisfy him.",
+   "show": [
+    "{green:1}",
+    "{green:2}",
+    "{green:3}",
+    "{green:4}",
+    "{green:5}",
+    "{green:6}"
+   ],
+   "mark": [
+    [
+     "w1",
+     "will"
+    ],
+    [
+     "w2",
+     "will"
+    ],
+    [
+     "w3",
+     "will"
+    ],
+    [
+     "w4",
+     "will"
+    ],
+    [
+     "w5",
+     "will"
+    ],
+    [
+     "w6",
+     "will"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Up to here, it was about God. | Now, six promises | straight from Him.",
+   "show": [
+    "Up to here,/it was {blue:about} God.",
+    "Now, *six* promises",
+    "straight {green:from Him.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "These free Psalm ninety one study notes | walk you through the whole psalm.",
+   "show": [
+    "*Free* study notes",
+    "Psalm 91, KJV"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Which of the six do you need tonight? | The link is in my bio.",
+   "show": [
+    "Which of the six/do *you* need tonight?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "Psalm 91 Study Notes",
+  "sub": "print and mark your own"
+ },
+ "product": {
+  "name": "Psalm 91 Study Notes (KJV) | Free Printable",
+  "url": "https://pathoftheheart.gumroad.com/l/free-psalm-91-study-notes-printable",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "Psalm 91 Study Notes",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "Who Starts Talking at the End of Psalm 91? #shorts",
+  "first_comment": "Which of the six do you need tonight?",
+  "pin_title": "Psalm 91 Study Notes: The 6 Promises God Speaks Himself (KJV)",
+  "pin_desc": "At verse 14 the voice changes and God starts speaking. Mark the six promises at the end of Psalm 91, then print these free KJV study notes for your Bible. #psalm91 #studynotes #kjv #biblestudy #godspromises",
+  "board_id": "511580907611495024",
+  "yt_description": "In Psalm 91:14 the voice changes and God speaks for Himself. Count the promises: six times He says what He will do.\n\nFree printable: Psalm 91 Study Notes (KJV) | Free Printable. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/free-psalm-91-study-notes-printable\n\n#shorts #psalm91 #studynotes #kjv #biblestudy #godspromises",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/free-psalm-91-study-notes-printable"
+ },
+ "id": "V18",
+ "voice": "af_bella"
+}

@@ -1,0 +1,219 @@
+{
+ "format": "popup",
+ "slug": "pray-this-in-every-room",
+ "title": "Pray This in Every Room",
+ "hook_title": [
+  "Pray these 5 verses",
+  "room by room"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. A cut-away paper dollhouse with five lit rooms and a gabled roof, a small tree each side. Lights turn on one room at a time."
+  },
+  {
+   "head": "Front door",
+   "kicker": "PRAY HERE",
+   "tent": [
+    "Psalm 121:8",
+    "THY GOING OUT AND THY COMING IN"
+   ],
+   "scene": "Porch with a panelled door, wreath, lantern and mat. The door opens on the cue \"going\".",
+   "kjv": [
+    [
+     "Psalms",
+     121,
+     8,
+     "thy going out and thy coming in"
+    ]
+   ]
+  },
+  {
+   "head": "Kitchen",
+   "kicker": "PRAY HERE",
+   "tent": [
+    "Matthew 6:11",
+    "OUR DAILY BREAD"
+   ],
+   "scene": "Table with a loaf, a jug and cups, shelf with plates, window with curtains. Steam rises from the bread.",
+   "kjv": [
+    [
+     "Matthew",
+     6,
+     11,
+     "Give us this day our daily bread"
+    ]
+   ]
+  },
+  {
+   "head": "Living room",
+   "kicker": "PRAY HERE",
+   "tent": [
+    "Joshua 24:15",
+    "WE WILL SERVE THE LORD"
+   ],
+   "scene": "Sofa, lamp, bookshelf and blank picture frames on the wall. The lamp switches on at the cue \"house\".",
+   "kjv": [
+    [
+     "Joshua",
+     24,
+     15,
+     "as for me and my house, we will serve the LORD"
+    ]
+   ]
+  },
+  {
+   "head": "Their room",
+   "kicker": "PRAY HERE",
+   "tent": [
+    "Isaiah 54:13",
+    "THE PEACE OF THY CHILDREN"
+   ],
+   "scene": "Small bed with a quilt, toy lamb on it, paper stars hanging from the ceiling. Works for grown children too: a suitcase stands by the door.",
+   "kjv": [
+    [
+     "Isaiah",
+     54,
+     13,
+     "great shall be the peace of thy children"
+    ]
+   ]
+  },
+  {
+   "head": "Bedroom",
+   "kicker": "PRAY HERE",
+   "tent": [
+    "Psalm 4:8",
+    "DWELL IN SAFETY"
+   ],
+   "scene": "Bed with pillows, bedside lamp that dims on the cue \"sleep\", moon in the window.",
+   "kjv": [
+    [
+     "Psalms",
+     4,
+     8,
+     "I will both lay me down in peace, and sleep"
+    ]
+   ]
+  }
+ ],
+ "recap": {
+  "head": "Save this.",
+  "rows": [
+   [
+    "Front door",
+    "Psalm 121:8",
+    "#c4513f"
+   ],
+   [
+    "Kitchen",
+    "Matthew 6:11",
+    "#b98a33"
+   ],
+   [
+    "Living room",
+    "Joshua 24:15",
+    "#2f7a78"
+   ],
+   [
+    "Their room",
+    "Isaiah 54:13",
+    "#7a4a67"
+   ],
+   [
+    "Bedroom",
+    "Psalm 4:8",
+    "#37477f"
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "say": "Walk through your house tonight, | and pray one verse in every room.",
+   "show": [
+    "*Walk through your house tonight*",
+    ""
+   ]
+  },
+  {
+   "say": "The front door. | The Lord shall preserve | thy going out and thy coming in.",
+   "show": [
+    "",
+    "“The LORD shall preserve",
+    "*thy going out and thy coming in”*"
+   ]
+  },
+  {
+   "say": "The kitchen. | Give us this day our daily bread.",
+   "show": [
+    "",
+    "*“Give us this day our daily bread”*"
+   ]
+  },
+  {
+   "say": "The living room. | As for me and my house, | we will serve the Lord.",
+   "show": [
+    "",
+    "“as for me and my house,",
+    "*we will serve the LORD”*"
+   ]
+  },
+  {
+   "say": "Their room. | Great shall be the peace of thy children.",
+   "show": [
+    "",
+    "*“great shall be the peace of thy children”*"
+   ]
+  },
+  {
+   "say": "And your bedroom. | I will both lay me down in peace, | and sleep.",
+   "show": [
+    "",
+    "“I will both lay me down",
+    "*in peace, and sleep”*"
+   ]
+  },
+  {
+   "say": "Save this. | Which room will you start in?",
+   "show": [
+    "",
+    "*Which room will you start in?*"
+   ]
+  },
+  {
+   "say": "Ten free prayer cards, | one for each room. | The link is in my bio.",
+   "show": [
+    "10 free prayer cards",
+    "*one for each room*",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "head": "Room by room",
+  "title": "Pray Over Your Home",
+  "sub": "10 FREE KJV CARDS  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Pray Over Your Home: 10 Free Room-by-Room Prayer Cards (KJV)",
+  "url": "https://pathoftheheart.gumroad.com/l/pray-over-your-home-free",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "Pray Over Your Home prayer cards",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "Pray One KJV Verse in Every Room Tonight #shorts",
+  "first_comment": "Which room will you start in?",
+  "pin_title": "How to Pray Over Your Home Room by Room: 5 KJV Verses",
+  "pin_desc": "Front door, kitchen, living room, their room, bedroom. Pray one King James verse in every room tonight, then print 10 free prayer cards for your home. #prayoveryourhome #houseblessing #kjv #christianhome #freeprintable",
+  "board_id": "511580907611711456",
+  "yt_description": "Front door: Psalm 121:8. Kitchen: Matthew 6:11. Living room: Joshua 24:15. Their room: Isaiah 54:13. Bedroom: Psalm 4:8.\n\nFree printable: Pray Over Your Home: 10 Free Room-by-Room Prayer Cards (KJV). The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/pray-over-your-home-free\n\n#shorts #prayoveryourhome #houseblessing #kjv #christianhome #freeprintable",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/pray-over-your-home-free"
+ },
+ "id": "V21",
+ "voice": "af_heart"
+}

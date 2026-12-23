@@ -1,0 +1,248 @@
+{
+ "format": "popup",
+ "slug": "the-bible-calls-itself-six-things",
+ "title": "The Bible Calls Itself These 6 Things",
+ "hook_title": [
+  "The Bible calls itself",
+  "6 surprising things"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. Six paper cards on sticks, like the example hook: LAMP, HAMMER, MIRROR, SEED, SWORD, HONEY."
+  },
+  {
+   "head": "A lamp",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "Psalm 119:105",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Night path between dark hills and cypress trees. A clay oil lamp stands in front; its warm glow lights only the first stepping stones. The flame flickers.",
+   "kjv": [
+    [
+     "Psalms",
+     119,
+     105,
+     "Thy word is a lamp unto my feet"
+    ]
+   ]
+  },
+  {
+   "head": "A hammer",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "Jeremiah 23:29",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Large grey rock on a rust sky. A wooden hammer swings down on the cue \"breaketh\" and the rock splits into 3 pieces that slide apart.",
+   "kjv": [
+    [
+     "Jeremiah",
+     23,
+     29,
+     "like a hammer that breaketh the rock in pieces"
+    ]
+   ]
+  },
+  {
+   "head": "A mirror",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "James 1:23",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Dressing table with a round gold-framed glass, a light sweep moving across it, a folded towel and flowers. No person and no face in the glass.",
+   "kjv": [
+    [
+     "James",
+     1,
+     23,
+     "beholding his natural face in a glass"
+    ]
+   ]
+  },
+  {
+   "head": "A seed",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "Luke 8:11",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Cut-away of brown soil layers with a seed under ground. A green sprout grows up through the layers on the cue \"grows\", sun behind.",
+   "kjv": [
+    [
+     "Luke",
+     8,
+     11,
+     "The seed is the word of God"
+    ]
+   ]
+  },
+  {
+   "head": "A sword",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "Ephesians 6:17",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Upright sword in front of a round shield and light rays on a plum sky. A bright glint runs up the blade. No battle, no blood.",
+   "kjv": [
+    [
+     "Ephesians",
+     6,
+     17,
+     "the sword of the Spirit, which is the word of God"
+    ]
+   ]
+  },
+  {
+   "head": "And honey",
+   "kicker": "THE WORD IS",
+   "tent": [
+    "Psalm 119:103",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Honey jar with a wooden dipper, golden honeycomb hexagons behind, two small bees circling. Honey drips slowly from the dipper.",
+   "kjv": [
+    [
+     "Psalms",
+     119,
+     103,
+     "sweeter than honey to my mouth"
+    ]
+   ]
+  }
+ ],
+ "recap": {
+  "head": "Save this.",
+  "rows": [
+   [
+    "A lamp",
+    "Psalm 119:105",
+    "#7a4a67"
+   ],
+   [
+    "A hammer",
+    "Jeremiah 23:29",
+    "#c4513f"
+   ],
+   [
+    "A mirror",
+    "James 1:23",
+    "#4f7ea3"
+   ],
+   [
+    "A seed",
+    "Luke 8:11",
+    "#75876a"
+   ],
+   [
+    "A sword",
+    "Ephesians 6:17",
+    "#37477f"
+   ],
+   [
+    "Honey",
+    "Psalm 119:103",
+    "#b98a33"
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "say": "The Bible calls itself | a lot of things. | Here are six.",
+   "show": [
+    "",
+    "",
+    "*Here are six.*"
+   ]
+  },
+  {
+   "say": "A lamp. | Thy word is a lamp unto my feet. | Enough light for the next step.",
+   "show": [
+    "",
+    "“Thy word is a lamp unto my feet”",
+    "*Enough light for the next step.*"
+   ]
+  },
+  {
+   "say": "A hammer | that breaketh the rock in pieces.",
+   "show": [
+    "",
+    "“that breaketh the rock in pieces”"
+   ]
+  },
+  {
+   "say": "A mirror. | James calls it a glass. | It shows you yourself.",
+   "show": [
+    "",
+    "James calls it “a glass.”",
+    "*It shows you yourself.*"
+   ]
+  },
+  {
+   "say": "A seed. | The seed is the word of God. | It grows where you cannot see.",
+   "show": [
+    "",
+    "“The seed is the word of God”",
+    "*It grows where you cannot see.*"
+   ]
+  },
+  {
+   "say": "A sword. | The sword of the Spirit.",
+   "show": [
+    "",
+    "“the sword of the Spirit”"
+   ]
+  },
+  {
+   "say": "And honey. | Sweeter than honey to my mouth.",
+   "show": [
+    "",
+    "“sweeter than honey to my mouth”"
+   ]
+  },
+  {
+   "say": "Save this. | Which one do you need today?",
+   "show": [
+    "",
+    "*Which one do you need today?*"
+   ]
+  },
+  {
+   "say": "This free thirty day plan gives you one verse a day. | The link is in my bio.",
+   "show": [
+    "One verse a day, 30 days",
+    "*The link is in my bio.*"
+   ]
+  }
+ ],
+ "cta": {
+  "head": "Start today",
+  "title": "30-Day Bible Study",
+  "sub": "FREE PLAN  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Free 30-Day Bible Study Plan for Beginners",
+  "url": "https://pathoftheheart.gumroad.com/l/Free-30-Day-Bible-Study-Plan-for-Beginners",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "30-Day Bible Study Plan for Beginners",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "The Bible Calls Itself These 6 Things #shorts",
+  "first_comment": "Which one do you need today: lamp, hammer, mirror, seed, sword or honey?",
+  "pin_title": "What Does the Bible Say About Itself? 6 Pictures of God's Word (KJV)",
+  "pin_desc": "A lamp, a hammer, a mirror, a seed, a sword and honey. Save these 6 KJV pictures of the word of God, then start small with a free 30-day Bible study plan for beginners: one topic and one verse a day. #biblestudyforbeginners #kjv #biblefacts #biblereadingplan #christianwomen",
+  "board_id": "511580907611722752",
+  "yt_description": "A lamp, a hammer, a mirror, a seed, a sword and honey. Six pictures the King James Bible uses for the word of God, with the verse for each.\n\nFree printable: Free 30-Day Bible Study Plan for Beginners. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Free-30-Day-Bible-Study-Plan-for-Beginners\n\n#shorts #biblestudyforbeginners #kjv #biblefacts #biblereadingplan #christianwomen",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Free-30-Day-Bible-Study-Plan-for-Beginners"
+ },
+ "id": "V04",
+ "voice": "af_heart"
+}

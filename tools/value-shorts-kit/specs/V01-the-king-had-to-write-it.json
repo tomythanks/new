@@ -1,0 +1,205 @@
+{
+ "format": "highlight",
+ "slug": "the-king-had-to-write-it",
+ "title": "God Gave the King Homework",
+ "passage": {
+  "book": "Deuteronomy",
+  "file": "Deuteronomy",
+  "parts": [
+   {
+    "chapter": 17,
+    "verses": "18-19",
+    "title": "DEUTERONOMY 17"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "write",
+   "chapter": 17,
+   "verse": 18,
+   "find": "he shall write",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "read",
+   "chapter": 17,
+   "verse": 19,
+   "find": "he shall read",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "learn",
+   "chapter": 17,
+   "verse": 19,
+   "find": "learn",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "keep",
+   "chapter": 17,
+   "verse": 19,
+   "find": "keep",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "do",
+   "chapter": 17,
+   "verse": 19,
+   "find": "do them",
+   "occ": 1,
+   "color": "orange"
+  }
+ ],
+ "notes": [
+  {
+   "from": "write",
+   "to": "write",
+   "color": "blue",
+   "text": "write|first",
+   "cue": "Write"
+  },
+  {
+   "from": "read",
+   "to": "do",
+   "color": "green",
+   "text": "then|the|rest",
+   "cue": "Read"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "When a king of Israel took the throne, | God gave him homework.",
+   "show": [
+    "When a king of Israel/took the throne,",
+    "God gave him/*homework.*"
+   ]
+  },
+  {
+   "act": "pick",
+   "say": "Take one highlighter. | Turn to Deuteronomy seventeen.",
+   "show": [
+    "Take one highlighter.",
+    "Deuteronomy 17"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "He shall write him a copy | of this law in a book.",
+   "show": [
+    "He shall {blue:write}/him a copy",
+    "of this law in a book."
+   ],
+   "mark": [
+    [
+     "write",
+     "He"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Not just own a copy. | Write one.",
+   "show": [
+    "Not just own a copy.",
+    "{blue:Write} one."
+   ],
+   "focus": [
+    "write"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "And he shall read therein | all the days of his life.",
+   "show": [
+    "And he shall {green:read}",
+    "all the days of his life."
+   ],
+   "mark": [
+    [
+     "read",
+     "he"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "That he may learn to fear the Lord, | to keep these words, | and to do them.",
+   "show": [
+    "That he may {orange:learn}/to fear the LORD,",
+    "to {orange:keep} these words,",
+    "and to {orange:do} them."
+   ],
+   "mark": [
+    [
+     "learn",
+     "learn"
+    ],
+    [
+     "keep",
+     "keep"
+    ],
+    [
+     "do",
+     "do"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Look at the order. | Write. | Read. | Learn. | Then do.",
+   "show": [
+    "Look at the order.",
+    "{blue:Write.}",
+    "{green:Read.}",
+    "{orange:Learn.}",
+    "Then {orange:do.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free January plan gives you | one King James verse to write each day.",
+   "show": [
+    "This free January plan",
+    "one *KJV* verse/to write each day"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Which verse will you write first? | The link is in my bio.",
+   "show": [
+    "Which verse will/*you* write first?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "January 2027",
+  "sub": "Scripture Writing Plan"
+ },
+ "product": {
+  "name": "Free January 2027 KJV Scripture Writing Plan",
+  "url": "https://pathoftheheart.gumroad.com/l/free-january-2027-kjv-scripture-writing-plan",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "January 2027 Scripture Writing Plan",
+  "pages": [1, 4, 5, 3, 2]
+ },
+ "post": {
+  "yt_title": "God Gave Every King of Israel This Homework #shorts",
+  "first_comment": "Which verse will you write first? Tell me the reference.",
+  "pin_title": "Scripture Writing for Beginners: The Order God Gave the King (KJV)",
+  "pin_desc": "When a king of Israel took the throne, he had to write his own copy of the law. See the order in Deuteronomy 17, then start your own with a free January 2027 scripture writing plan: one King James verse a day. #scripturewriting #kjv #biblestudy #christianwomen #2027",
+  "board_id": "511580907611722280",
+  "yt_description": "When a king of Israel took the throne, he had to write his own copy of the law (Deuteronomy 17:18-19, KJV). Write, read, learn, then do. It is still a good order.\n\nFree printable: Free January 2027 KJV Scripture Writing Plan. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/free-january-2027-kjv-scripture-writing-plan\n\n#shorts #scripturewriting #kjv #biblestudy #christianwomen #2027",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/free-january-2027-kjv-scripture-writing-plan"
+ },
+ "id": "V01",
+ "voice": "af_bella"
+}

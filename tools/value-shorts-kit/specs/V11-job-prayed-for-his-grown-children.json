@@ -1,0 +1,204 @@
+{
+ "format": "highlight",
+ "slug": "job-prayed-for-his-grown-children",
+ "title": "What Job Did for His Grown Children",
+ "passage": {
+  "book": "Job",
+  "file": "Job",
+  "parts": [
+   {
+    "chapter": 1,
+    "verses": "4-5",
+    "title": "JOB 1"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "houses",
+   "chapter": 1,
+   "verse": 4,
+   "find": "in their houses",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "rose",
+   "chapter": 1,
+   "verse": 5,
+   "find": "rose up early",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "number",
+   "chapter": 1,
+   "verse": 5,
+   "find": "the number of them all",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "maybe",
+   "chapter": 1,
+   "verse": 5,
+   "find": "It may be",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "cont",
+   "chapter": 1,
+   "verse": 5,
+   "find": "continually",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "houses",
+   "to": "houses",
+   "color": "orange",
+   "text": "all|grown",
+   "cue": "grown"
+  },
+  {
+   "from": "rose",
+   "to": "cont",
+   "color": "green",
+   "text": "never|quit",
+   "cue": "heart"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Job's children were grown. | They had houses of their own. | He still did this.",
+   "show": [
+    "Job’s children/were *grown.*",
+    "They had houses/of their own.",
+    "He *still* did this."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "They were in their houses. | He rose up early in the morning. | And he brought an offering | for the number of them all.",
+   "show": [
+    "They were/{orange:in their houses.}",
+    "He {blue:rose up early}/in the morning.",
+    "He brought an offering",
+    "for {blue:the number/of them all.}"
+   ],
+   "mark": [
+    [
+     "houses",
+     "in"
+    ],
+    [
+     "rose",
+     "rose"
+    ],
+    [
+     "number",
+     "the"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Seven sons. | Three daughters. | Nobody was left out.",
+   "show": [
+    "Seven sons.",
+    "Three daughters.",
+    "*Nobody* was left out."
+   ],
+   "focus": [
+    "number"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Why? | It may be that my sons have sinned.",
+   "show": [
+    "Why?",
+    "“{pink:It may be} that/my sons have sinned”"
+   ],
+   "mark": [
+    [
+     "maybe",
+     "It"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "He did not know. | He went to God anyway. | Thus did Job continually.",
+   "show": [
+    "He did not *know.*",
+    "He went to God/*anyway.*",
+    "“Thus did Job/{green:continually}”"
+   ],
+   "mark": [
+    [
+     "cont",
+     "continually"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Your children can be grown and gone, | and still be on your heart every day.",
+   "show": [
+    "Your children can be/{orange:grown} and gone,",
+    "and still be/on your {green:heart}/every day."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "The Peace of Thy Children | gives you one prayer a week for them.",
+   "show": [
+    "The Peace of/Thy Children",
+    "one prayer a week/for *52 weeks*"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "How many children are you praying for? | The link is in my bio.",
+   "show": [
+    "How many children/are *you* praying for?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "KJV PRAYER CALENDAR",
+  "title": "The Peace of Thy Children",
+  "sub": "52 weeks for grown children"
+ },
+ "product": {
+  "name": "The Peace of Thy Children: 52-Week KJV Prayer Calendar for My Adult Children",
+  "url": "https://pathoftheheart.gumroad.com/l/the-peace-of-thy-children-kjv-prayer-calendar-for-my-adult-children",
+  "price": "$8.99",
+  "pdf_repo": null,
+  "pdf_search": "The Peace of Thy Children prayer calendar",
+  "pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "post": {
+  "yt_title": "What Job Did for His Grown Children (Job 1:5) #shorts",
+  "first_comment": "How many children are you praying for?",
+  "pin_title": "Praying for Adult Children: What Job Did Every Time (Job 1:5 KJV)",
+  "pin_desc": "Job's children were grown, and he still brought every one of them before God. A short KJV Bible study for mothers praying for adult children, with a 52-week prayer calendar to keep going. #prayingforadultchildren #christianmom #job1 #kjv #prayercalendar",
+  "board_id": "511580907611722756",
+  "yt_description": "Job's children were grown and had houses of their own. He still rose up early, for every one of them, and he did it continually (Job 1:4-5, KJV).\n\nThe printable: The Peace of Thy Children: 52-Week KJV Prayer Calendar for My Adult Children. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/the-peace-of-thy-children-kjv-prayer-calendar-for-my-adult-children\n\n#shorts #prayingforadultchildren #christianmom #job1 #kjv #prayercalendar",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/the-peace-of-thy-children-kjv-prayer-calendar-for-my-adult-children"
+ },
+ "id": "V11",
+ "voice": "af_bella"
+}

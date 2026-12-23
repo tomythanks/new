@@ -1,0 +1,208 @@
+{
+ "format": "highlight",
+ "slug": "the-second-time-jonah",
+ "title": "The Second Time",
+ "passage": {
+  "book": "Jonah",
+  "file": "Jonah",
+  "parts": [
+   {
+    "chapter": 1,
+    "verses": "2-3",
+    "title": "JONAH 1"
+   },
+   {
+    "chapter": 3,
+    "verses": "1-3",
+    "title": "JONAH 3"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "go1",
+   "chapter": 1,
+   "verse": 2,
+   "find": "Arise, go",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "flee",
+   "chapter": 1,
+   "verse": 3,
+   "find": "flee",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "second",
+   "chapter": 3,
+   "verse": 1,
+   "find": "the second time",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "go2",
+   "chapter": 3,
+   "verse": 2,
+   "find": "Arise, go",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "went",
+   "chapter": 3,
+   "verse": 3,
+   "find": "arose, and went",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "go1",
+   "to": "flee",
+   "color": "pink",
+   "text": "first|time",
+   "cue": "longer"
+  },
+  {
+   "from": "second",
+   "to": "went",
+   "color": "green",
+   "text": "second|time",
+   "cue": "second"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "If you are already behind | on your Bible plan, | read Jonah.",
+   "show": [
+    "Already *behind*",
+    "on your Bible plan?",
+    "Read *Jonah.*"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "God said, arise, go. | And Jonah rose up to flee.",
+   "show": [
+    "God said,/“{blue:Arise, go}”",
+    "Jonah rose up to {pink:flee.}"
+   ],
+   "mark": [
+    [
+     "go1",
+     "arise"
+    ],
+    [
+     "flee",
+     "flee"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Then the storm. | Then the fish. | Then three days in the dark.",
+   "show": [
+    "Then the storm.",
+    "Then the fish.",
+    "Then three days/in the dark."
+   ],
+   "focus": [
+    "flee"
+   ],
+   "dark": true
+  },
+  {
+   "act": "mark",
+   "say": "Now look at chapter three. | The word of the Lord came | the second time.",
+   "show": [
+    "Now look at *chapter 3.*",
+    "The word of the LORD came",
+    "“{green:the second time}”"
+   ],
+   "mark": [
+    [
+     "second",
+     "second"
+    ]
+   ],
+   "light": true
+  },
+  {
+   "act": "mark",
+   "say": "Arise, go. | The same call. | So Jonah arose, and went.",
+   "show": [
+    "“{blue:Arise, go}”",
+    "The *same* call.",
+    "“So Jonah/{green:arose, and went}”"
+   ],
+   "mark": [
+    [
+     "go2",
+     "Arise"
+    ],
+    [
+     "went",
+     "arose"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "God did not hand him a longer list. | He gave him a second time.",
+   "show": [
+    "God did not hand him/a *longer* list.",
+    "He gave him/{green:a second time.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free restart card | helps you begin again today.",
+   "show": [
+    "*Free* restart card",
+    "begin again today"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "What day did you stop on? | That is fine. | The link is in my bio.",
+   "show": [
+    "What day did/*you* stop on?",
+    "That is fine.",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "Restart Card",
+  "sub": "for when you fall behind"
+ },
+ "product": {
+  "name": "Free: Behind on Your Bible Reading Plan? 1-Page KJV Restart Card",
+  "url": "https://pathoftheheart.gumroad.com/l/Bible-Reading-Plan-Restart-Card-FREE",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "Restart Card Bible Reading Plan",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "Behind on Your Bible Plan? Read Jonah 3:1 #shorts",
+  "first_comment": "What day did you stop on?",
+  "pin_title": "Behind on Your Bible Reading Plan? Read Jonah 3:1 First (KJV)",
+  "pin_desc": "Jonah ran, and God came to him \"the second time\" with the same call. If you are behind on your Bible reading plan, print this free one-page restart card and begin again today. #biblereadingplan #startagain #jonah #kjv #christianwomen",
+  "board_id": "511580907611722752",
+  "yt_description": "God called Jonah, and Jonah ran. Then the word of the LORD came \"the second time\" (Jonah 3:1, KJV). Same call, new start.\n\nFree printable: Free: Behind on Your Bible Reading Plan? 1-Page KJV Restart Card. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Bible-Reading-Plan-Restart-Card-FREE\n\n#shorts #biblereadingplan #startagain #jonah #kjv #christianwomen",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Bible-Reading-Plan-Restart-Card-FREE"
+ },
+ "id": "V17",
+ "voice": "af_bella"
+}

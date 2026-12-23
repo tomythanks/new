@@ -1,0 +1,180 @@
+{
+ "format": "popup",
+ "slug": "god-gave-them-one-new-word",
+ "title": "God Gave Them One New Word",
+ "hook_title": [
+  "God gave each of them",
+  "one new word"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. Four paper luggage tags hanging on strings: ABRAM, SARAI, JACOB, SIMON. They sway, then flip to a blank gold side on the cue \"new\"."
+  },
+  {
+   "head": "Abraham",
+   "kicker": "ABRAM BECAME",
+   "tent": [
+    "Genesis 17:5",
+    "A FATHER OF MANY NATIONS"
+   ],
+   "scene": "Tent and an old terebinth tree under a starry sky, many small tents appearing on the hills on the cue \"many\".",
+   "kjv": [
+    [
+     "Genesis",
+     17,
+     5,
+     "a father of many nations have I made thee"
+    ]
+   ]
+  },
+  {
+   "head": "Sarah",
+   "kicker": "SARAI BECAME",
+   "tent": [
+    "Genesis 17:16",
+    "A MOTHER OF NATIONS"
+   ],
+   "scene": "Tent door with a striped curtain, bread on a low table and a wooden cradle that starts to rock on the cue \"mother\". No people.",
+   "kjv": [
+    [
+     "Genesis",
+     17,
+     16,
+     "she shall be a mother of nations"
+    ]
+   ]
+  },
+  {
+   "head": "Israel",
+   "kicker": "JACOB BECAME",
+   "tent": [
+    "Genesis 32:28",
+    "POWER WITH GOD AND WITH MEN"
+   ],
+   "scene": "The ford of a river before dawn, a walking staff planted in the bank, sunrise growing behind the hills. No figures wrestling.",
+   "kjv": [
+    [
+     "Genesis",
+     32,
+     28,
+     "as a prince hast thou power with God and with men"
+    ]
+   ]
+  },
+  {
+   "head": "Cephas",
+   "kicker": "SIMON BECAME",
+   "tent": [
+    "John 1:42",
+    "A STONE"
+   ],
+   "scene": "Fishing boat and nets on the shore. A large smooth stone rises in front on the cue \"stone\".",
+   "kjv": [
+    [
+     "John",
+     1,
+     42,
+     "A stone"
+    ]
+   ]
+  },
+  {
+   "head": "And you?",
+   "kicker": "ONE DAY",
+   "tent": [
+    "Revelation 2:17",
+    "A NEW NAME"
+   ],
+   "scene": "A white stone on a velvet cushion with light rays. The stone is blank and glows.",
+   "kjv": [
+    [
+     "Revelation",
+     2,
+     17,
+     "in the stone a new name written"
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "say": "God gave each of them | one new word. | Look at what it means.",
+   "show": [
+    "",
+    "",
+    "*Look at what it means.*"
+   ]
+  },
+  {
+   "say": "Abram becomes Abraham. | A father of many nations.",
+   "show": [
+    "",
+    "*“a father of many nations”*"
+   ]
+  },
+  {
+   "say": "Sarai becomes Sarah. | A mother of nations.",
+   "show": [
+    "",
+    "*“a mother of nations”*"
+   ]
+  },
+  {
+   "say": "Jacob becomes Israel. | A prince, | with power with God.",
+   "show": [
+    "",
+    "“as a prince hast thou",
+    "*power with God”*"
+   ]
+  },
+  {
+   "say": "Simon becomes Cephas. | A stone.",
+   "show": [
+    "",
+    "*“A stone”*"
+   ]
+  },
+  {
+   "say": "And to him that overcometh, | a new name. | They all got the word | before their life looked like it.",
+   "show": [
+    "",
+    "“a new name”",
+    "They all got the word",
+    "*before their life looked like it.*"
+   ]
+  },
+  {
+   "say": "What word are you asking God for this year? | This workbook helps you pray it through. | The link is in my bio.",
+   "show": [
+    "*What is your word for 2027?*",
+    "52 word ideas with KJV verses",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "head": "Your one word",
+  "title": "One Word Workbook",
+  "sub": "KJV WORD OF THE YEAR  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Christian Word of the Year Workbook | KJV One Word Printable",
+  "url": "https://pathoftheheart.gumroad.com/l/One-Word-Workbook-KJV",
+  "price": "$7.99",
+  "pdf_repo": null,
+  "pdf_search": "One Word workbook KJV word of the year",
+  "pages": [1, 7, 8, 15]
+ },
+ "post": {
+  "yt_title": "God Gave Each of Them One New Word #shorts",
+  "first_comment": "What is your one word for 2027?",
+  "pin_title": "Christian Word of the Year 2027: 4 People God Gave a New Word (KJV)",
+  "pin_desc": "Abraham, Sarah, Israel, Cephas: God gave each of them one new word before their life looked like it. Get ideas for your Christian word of the year 2027 and pray it through with a KJV workbook. #wordoftheyear #oneword2027 #christianwomen #kjv #newyear",
+  "board_id": "511580907611722753",
+  "yt_description": "Abraham, Sarah, Israel and Cephas. Each one received a new word from God before their life looked like it. What is your word for 2027?\n\nThe printable: Christian Word of the Year Workbook | KJV One Word Printable. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/One-Word-Workbook-KJV\n\n#shorts #wordoftheyear #oneword2027 #christianwomen #kjv #newyear",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/One-Word-Workbook-KJV"
+ },
+ "id": "V15",
+ "voice": "af_heart"
+}

@@ -1,0 +1,216 @@
+{
+ "format": "popup",
+ "slug": "the-six-days-side-by-side",
+ "title": "Put the 6 Days of Creation Side by Side",
+ "hook_title": [
+  "Put the 6 days of creation",
+  "side by side"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. Six blank paper panels standing in two rows of three, numbered 1 2 3 in front and 4 5 6 behind. Gold thread links 1 to 4, 2 to 5, 3 to 6."
+  },
+  {
+   "head": "Day 1 and Day 4",
+   "kicker": "SIDE BY SIDE",
+   "tent": [
+    "Light, then lights",
+    "GENESIS 1:3 AND 1:14"
+   ],
+   "scene": "Left half: plain warm light spreading over dark blue. Right half: sun, moon and stars drop in on threads on the cue \"sun\".",
+   "kjv": [
+    [
+     "Genesis",
+     1,
+     3,
+     "Let there be light"
+    ],
+    [
+     "Genesis",
+     1,
+     14,
+     "Let there be lights in the firmament"
+    ]
+   ]
+  },
+  {
+   "head": "Day 2 and Day 5",
+   "kicker": "SIDE BY SIDE",
+   "tent": [
+    "Sky and sea, then life",
+    "GENESIS 1:6 AND 1:20"
+   ],
+   "scene": "Sky above and layered waves below. On the cue \"birds\" paper birds fly in above and fish jump below.",
+   "kjv": [
+    [
+     "Genesis",
+     1,
+     6,
+     "Let there be a firmament"
+    ],
+    [
+     "Genesis",
+     1,
+     20,
+     "Let the waters bring forth abundantly"
+    ]
+   ]
+  },
+  {
+   "head": "Day 3 and Day 6",
+   "kicker": "SIDE BY SIDE",
+   "tent": [
+    "Land, then life on it",
+    "GENESIS 1:9 AND 1:24"
+   ],
+   "scene": "Green land with trees rising. On the cue \"animals\" a sheep, a lion, an elephant and a deer pop up. No human figures, only two sets of footprints.",
+   "kjv": [
+    [
+     "Genesis",
+     1,
+     9,
+     "let the dry land appear"
+    ],
+    [
+     "Genesis",
+     1,
+     24,
+     "Let the earth bring forth the living creature"
+    ]
+   ]
+  },
+  {
+   "head": "Do you see it?",
+   "kicker": "THE PATTERN",
+   "tent": [
+    "He makes, then He fills",
+    "GENESIS 1"
+   ],
+   "scene": "A dollhouse with three rooms: sky, sea, land. The rooms are empty, then on the cue \"fills\" stars, fish and animals appear in each."
+  },
+  {
+   "head": "Day 7",
+   "kicker": "AND THEN",
+   "tent": [
+    "He rested",
+    "GENESIS 2:2"
+   ],
+   "scene": "The whole finished world at sunset, everything gently still, warm light, slow rays.",
+   "kjv": [
+    [
+     "Genesis",
+     2,
+     2,
+     "he rested on the seventh day"
+    ]
+   ]
+  }
+ ],
+ "recap": {
+  "head": "Save this.",
+  "rows": [
+   [
+    "1  Light",
+    "4  Sun, moon, stars",
+    "#b98a33"
+   ],
+   [
+    "2  Sky, waters",
+    "5  Birds, fish",
+    "#4f7ea3"
+   ],
+   [
+    "3  Dry land",
+    "6  Animals, man",
+    "#75876a"
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "say": "Put the six days of creation | side by side, | and watch what happens.",
+   "show": [
+    "",
+    "",
+    "*and watch what happens.*"
+   ]
+  },
+  {
+   "say": "Day one, light. | Day four, the sun, the moon and the stars.",
+   "show": [
+    "Day 1: light",
+    "*Day 4: sun, moon and stars*"
+   ]
+  },
+  {
+   "say": "Day two, the sky and the waters. | Day five, birds and fish.",
+   "show": [
+    "Day 2: sky and waters",
+    "*Day 5: birds and fish*"
+   ]
+  },
+  {
+   "say": "Day three, dry land. | Day six, the animals, | then man and woman.",
+   "show": [
+    "Day 3: dry land",
+    "*Day 6: animals,*",
+    "*then man and woman*"
+   ]
+  },
+  {
+   "say": "First He makes the rooms. | Then He fills them.",
+   "show": [
+    "First He makes the rooms.",
+    "*Then He fills them.*"
+   ]
+  },
+  {
+   "say": "And on the seventh day, | He rested.",
+   "show": [
+    "",
+    "*“he rested on the seventh day”*"
+   ]
+  },
+  {
+   "say": "Save this for your next Bible study.",
+   "show": [
+    "*Save this for your next Bible study.*"
+   ]
+  },
+  {
+   "say": "These Genesis notes for beginners are free. | The link is in my bio.",
+   "show": [
+    "Genesis notes for beginners",
+    "*The link is in my bio.*"
+   ]
+  }
+ ],
+ "cta": {
+  "head": "Start in Genesis",
+  "title": "Genesis Study Notes",
+  "sub": "FREE KJV PRINTABLE  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Free Genesis Study Notes for Beginners | KJV",
+  "url": "https://pathoftheheart.gumroad.com/l/Free-Genesis-Study-Notes-for-Beginners-KJV",
+  "price": "free",
+  "pdf_repo": "files/gumroad/Free-Genesis-Study-Notes-for-Beginners-KJV.pdf",
+  "pdf_search": "Free Genesis Study Notes for Beginners",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "Put the 6 Days of Creation Side by Side #shorts",
+  "first_comment": "Did you see the pattern before today?",
+  "pin_title": "Days of Creation Bible Study: See the Pattern in Genesis 1 (KJV)",
+  "pin_desc": "Put the six days of creation side by side and a pattern appears: first God makes the rooms, then He fills them. Save this Genesis 1 Bible study and print the free KJV Genesis study notes for beginners. #genesis #daysofcreation #biblestudyforbeginners #kjv #freeprintable",
+  "board_id": "511580907611714104",
+  "yt_description": "Day 1 light, Day 4 sun, moon and stars. Day 2 sky and waters, Day 5 birds and fish. Day 3 land, Day 6 animals and man. He makes the rooms, then He fills them.\n\nFree printable: Free Genesis Study Notes for Beginners | KJV. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Free-Genesis-Study-Notes-for-Beginners-KJV\n\n#shorts #genesis #daysofcreation #biblestudyforbeginners #kjv #freeprintable",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Free-Genesis-Study-Notes-for-Beginners-KJV"
+ },
+ "id": "V19",
+ "voice": "af_heart"
+}

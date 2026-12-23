@@ -1,0 +1,207 @@
+{
+ "accounts": {
+  "youtube": "6b2230bf4f53adde94e0cc77",
+  "pinterest": "6b222fe4e4987315ae23b777"
+ },
+ "repo": "tomythanks/new",
+ "videos": [
+  {
+   "id": "V01",
+   "slug": "the-king-had-to-write-it",
+   "tier": 1,
+   "format": "highlight",
+   "why": "61 views, 11 downloads: top product of the last 30 days",
+   "youtube": "2026-12-27T18:00:00Z",
+   "pinterest": "2026-12-28T22:00:00Z"
+  },
+  {
+   "id": "V02",
+   "slug": "no-hope-to-hope-in-four-verses",
+   "tier": 1,
+   "format": "highlight",
+   "why": "31 views, 7 downloads, $3 tips",
+   "youtube": "2026-12-28T18:00:00Z",
+   "pinterest": "2026-12-29T22:00:00Z"
+  },
+  {
+   "id": "V03",
+   "slug": "how-to-remember-scripture-psalm-119",
+   "tier": 1,
+   "format": "highlight",
+   "why": "27 views: the paid pair of the top product",
+   "youtube": "2027-01-02T18:00:00Z",
+   "pinterest": "2027-01-03T22:00:00Z"
+  },
+  {
+   "id": "V04",
+   "slug": "the-bible-calls-itself-six-things",
+   "tier": 1,
+   "format": "popup",
+   "why": "25 views, 0 downloads: traffic is there, it needs a stronger reason to click",
+   "youtube": "2027-01-03T18:00:00Z",
+   "pinterest": "2027-01-04T22:00:00Z"
+  },
+  {
+   "id": "V05",
+   "slug": "martha-much-many-one",
+   "tier": 1,
+   "format": "highlight",
+   "why": "22 views, 10 downloads (45% convert)",
+   "youtube": "2027-01-04T18:00:00Z",
+   "pinterest": "2027-01-05T22:00:00Z"
+  },
+  {
+   "id": "V06",
+   "slug": "peace-of-god-god-of-peace",
+   "tier": 1,
+   "format": "highlight",
+   "why": "17 views on the free cards, 8 on the paid journal",
+   "youtube": "2027-01-05T18:00:00Z",
+   "pinterest": "2027-01-06T22:00:00Z"
+  },
+  {
+   "id": "V07",
+   "slug": "two-in-the-morning-bible-numbers",
+   "tier": 1,
+   "format": "popup",
+   "why": "16 views, 4 downloads",
+   "youtube": "2027-01-06T18:00:00Z",
+   "pinterest": "2027-01-07T22:00:00Z"
+  },
+  {
+   "id": "V08",
+   "slug": "the-verse-before-jeremiah-29-11",
+   "tier": 1,
+   "format": "highlight",
+   "why": "15 views, 7 downloads (47% convert)",
+   "youtube": "2027-01-07T18:00:00Z",
+   "pinterest": "2027-01-08T22:00:00Z"
+  },
+  {
+   "id": "V09",
+   "slug": "ask-seek-knock-first-letters",
+   "tier": 1,
+   "format": "highlight",
+   "why": "14 views, 4 downloads",
+   "youtube": "2027-01-08T18:00:00Z",
+   "pinterest": "2027-01-09T22:00:00Z"
+  },
+  {
+   "id": "V10",
+   "slug": "the-speech-the-prodigal-never-finished",
+   "tier": 1,
+   "format": "highlight",
+   "why": "10 views, 5 downloads (50% convert)",
+   "youtube": "2027-01-09T18:00:00Z",
+   "pinterest": "2027-01-10T22:00:00Z"
+  },
+  {
+   "id": "V11",
+   "slug": "job-prayed-for-his-grown-children",
+   "tier": 1,
+   "format": "highlight",
+   "why": "8 views, 1 paid sale ($6.29): the only paid product sold in the last 30 days",
+   "youtube": "2027-01-10T18:00:00Z",
+   "pinterest": "2027-01-11T22:00:00Z"
+  },
+  {
+   "id": "V12",
+   "slug": "the-whole-bible-in-seven-pictures",
+   "tier": 2,
+   "format": "popup",
+   "why": "2027 line: 14 views, 3 downloads. Posted early because plans are chosen before January 1",
+   "youtube": "2026-12-29T18:00:00Z",
+   "pinterest": "2026-12-30T22:00:00Z"
+  },
+  {
+   "id": "V13",
+   "slug": "three-lord-six-thee-new-year-blessing",
+   "tier": 2,
+   "format": "highlight",
+   "why": "2027 line: 13 views, 3 downloads",
+   "youtube": "2026-12-30T18:00:00Z",
+   "pinterest": "2026-12-31T22:00:00Z"
+  },
+  {
+   "id": "V14",
+   "slug": "four-words-for-your-new-planner",
+   "tier": 2,
+   "format": "highlight",
+   "why": "2027 line: 17 views on the paid planner",
+   "youtube": "2026-12-31T18:00:00Z",
+   "pinterest": "2027-01-01T22:00:00Z"
+  },
+  {
+   "id": "V15",
+   "slug": "god-gave-them-one-new-word",
+   "tier": 2,
+   "format": "popup",
+   "why": "2027 line: Word of the Year, strongest around January 1",
+   "youtube": "2027-01-01T18:00:00Z",
+   "pinterest": "2027-01-02T22:00:00Z"
+  },
+  {
+   "id": "V16",
+   "slug": "five-reminders-god-gave",
+   "tier": 2,
+   "format": "popup",
+   "why": "2027 line: free photo calendar + paid family prayer calendar",
+   "youtube": "2027-01-11T18:00:00Z",
+   "pinterest": "2027-01-12T22:00:00Z"
+  },
+  {
+   "id": "V17",
+   "slug": "the-second-time-jonah",
+   "tier": 2,
+   "format": "highlight",
+   "why": "2027 line: Restart Card + Grace Days. Mid-January is when plans slip",
+   "youtube": "2027-01-16T18:00:00Z",
+   "pinterest": "2027-01-17T22:00:00Z"
+  },
+  {
+   "id": "V18",
+   "slug": "who-is-speaking-at-the-end-of-psalm-91",
+   "tier": 3,
+   "format": "highlight",
+   "why": "10 views, 3 downloads",
+   "youtube": "2027-01-12T18:00:00Z",
+   "pinterest": "2027-01-13T22:00:00Z"
+  },
+  {
+   "id": "V19",
+   "slug": "the-six-days-side-by-side",
+   "tier": 3,
+   "format": "popup",
+   "why": "Genesis pin was your own viral topic; free notes need traffic",
+   "youtube": "2027-01-13T18:00:00Z",
+   "pinterest": "2027-01-14T22:00:00Z"
+  },
+  {
+   "id": "V20",
+   "slug": "the-bible-starts-and-ends-with-one-tree",
+   "tier": 3,
+   "format": "popup",
+   "why": "5 views, 1 download; the most visual product in the shop",
+   "youtube": "2027-01-14T18:00:00Z",
+   "pinterest": "2027-01-15T22:00:00Z"
+  },
+  {
+   "id": "V21",
+   "slug": "pray-this-in-every-room",
+   "tier": 3,
+   "format": "popup",
+   "why": "9 views, 2 downloads",
+   "youtube": "2027-01-15T18:00:00Z",
+   "pinterest": "2027-01-16T22:00:00Z"
+  },
+  {
+   "id": "V22",
+   "slug": "jesus-knew-the-ending-and-still-wept",
+   "tier": 3,
+   "format": "highlight",
+   "why": "Grief is a core need: 3 views, 2 downloads (67% convert)",
+   "youtube": "2027-01-17T18:00:00Z",
+   "pinterest": "2027-01-18T22:00:00Z"
+  }
+ ]
+}

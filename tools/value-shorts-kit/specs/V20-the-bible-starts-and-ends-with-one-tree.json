@@ -1,0 +1,208 @@
+{
+ "format": "popup",
+ "slug": "the-bible-starts-and-ends-with-one-tree",
+ "title": "The Bible Starts and Ends With the Same Tree",
+ "hook_title": [
+  "The Bible starts and ends",
+  "with the same tree"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. One very large round tree with gold fruit in the centre; the word BIBLE split by its trunk. Leaves fall slowly."
+  },
+  {
+   "head": "The tree of life",
+   "kicker": "GENESIS 2",
+   "tent": [
+    "Genesis 2:9",
+    "IN THE MIDST OF THE GARDEN"
+   ],
+   "scene": "Garden with a river and one glowing tree in the middle.",
+   "kjv": [
+    [
+     "Genesis",
+     2,
+     9,
+     "the tree of life also in the midst of the garden"
+    ]
+   ]
+  },
+  {
+   "head": "A juniper",
+   "kicker": "1 KINGS 19",
+   "tent": [
+    "1 Kings 19:5",
+    "ARISE AND EAT"
+   ],
+   "scene": "Desert dunes, a low wide juniper, and under it a cake of bread and a jar of water that appear on the cue \"eat\".",
+   "kjv": [
+    [
+     "1Kings",
+     19,
+     5,
+     "Arise and eat"
+    ]
+   ]
+  },
+  {
+   "head": "A sycomore",
+   "kicker": "LUKE 19",
+   "tent": [
+    "Luke 19:4",
+    "TO SEE HIM"
+   ],
+   "scene": "Town street with small houses and a big climbing tree. A ladder of branches lights up from the ground to the top. No person shown.",
+   "kjv": [
+    [
+     "Luke",
+     19,
+     4,
+     "climbed up into a sycomore tree to see him"
+    ]
+   ]
+  },
+  {
+   "head": "A fig tree",
+   "kicker": "JOHN 1",
+   "tent": [
+    "John 1:48",
+    "I SAW THEE"
+   ],
+   "scene": "Leafy fig tree with a bench and an open scroll in the shade, light coming through the leaves.",
+   "kjv": [
+    [
+     "John",
+     1,
+     48,
+     "when thou wast under the fig tree, I saw thee"
+    ]
+   ]
+  },
+  {
+   "head": "The cross",
+   "kicker": "1 PETER 2",
+   "tent": [
+    "1 Peter 2:24",
+    "ON THE TREE"
+   ],
+   "scene": "Three empty crosses far away on a hill at dusk, the middle one brighter. No figures. Slow rays.",
+   "kjv": [
+    [
+     "1Peter",
+     2,
+     24,
+     "in his own body on the tree"
+    ]
+   ]
+  },
+  {
+   "head": "The tree of life",
+   "kicker": "REVELATION 22",
+   "tent": [
+    "Revelation 22:2",
+    "THE HEALING OF THE NATIONS"
+   ],
+   "scene": "The same tree as scene 2, now larger, beside a river in a golden city. Leaves drift out over the page on the cue \"leaves\".",
+   "kjv": [
+    [
+     "Revelation",
+     22,
+     2,
+     "the leaves of the tree were for the healing of the nations"
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "say": "The Bible starts and ends | with the same tree. | Watch what grows in between.",
+   "show": [
+    "",
+    "",
+    "*Watch what grows in between.*"
+   ]
+  },
+  {
+   "say": "Genesis two. | The tree of life | in the midst of the garden.",
+   "show": [
+    "",
+    "",
+    "*“in the midst of the garden”*"
+   ]
+  },
+  {
+   "say": "A juniper. | Elijah wants to give up, | and an angel says, arise and eat.",
+   "show": [
+    "",
+    "Elijah wants to give up.",
+    "*“Arise and eat”*"
+   ]
+  },
+  {
+   "say": "A sycomore. | Zacchaeus climbs it | to see Jesus.",
+   "show": [
+    "",
+    "Zacchaeus climbs it",
+    "*“to see him”*"
+   ]
+  },
+  {
+   "say": "A fig tree. | Jesus tells Nathanael, | I saw thee.",
+   "show": [
+    "",
+    "Jesus tells Nathanael,",
+    "*“I saw thee”*"
+   ]
+  },
+  {
+   "say": "The cross. | He bare our sins | in his own body on the tree.",
+   "show": [
+    "",
+    "",
+    "*“in his own body on the tree”*"
+   ]
+  },
+  {
+   "say": "And the tree of life again. | Its leaves are for the healing of the nations.",
+   "show": [
+    "",
+    "*“for the healing of the nations”*"
+   ]
+  },
+  {
+   "say": "Twenty one Bible trees on one free guide. | The link is in my bio.",
+   "show": [
+    "21 Bible trees, 1 free guide",
+    "*The link is in my bio.*"
+   ]
+  }
+ ],
+ "cta": {
+  "head": "21 Bible trees",
+  "title": "21 Trees in the Bible",
+  "sub": "FREE KJV GUIDE  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "FREE 21 Trees in the Bible and Their Meanings | KJV Printable Guide",
+  "url": "https://pathoftheheart.gumroad.com/l/21-Trees-in-the-Bible-Free-KJV-Guide",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "21 Trees in the Bible",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "The Bible Starts and Ends With the Same Tree #shorts",
+  "first_comment": "Which Bible tree is your favorite?",
+  "pin_title": "Trees in the Bible and Their Meaning: From Genesis to Revelation (KJV)",
+  "pin_desc": "The Bible starts and ends with the tree of life. See the juniper, the sycomore, the fig tree and the cross in between, then print a free KJV guide to 21 trees in the Bible. #treesinthebible #treeoflife #biblefacts #kjv #freeprintable",
+  "board_id": "511580907611714104",
+  "yt_description": "The tree of life is in Genesis 2 and again in Revelation 22. In between: a juniper, a sycomore, a fig tree, and the cross.\n\nFree printable: FREE 21 Trees in the Bible and Their Meanings | KJV Printable Guide. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/21-Trees-in-the-Bible-Free-KJV-Guide\n\n#shorts #treesinthebible #treeoflife #biblefacts #kjv #freeprintable",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/21-Trees-in-the-Bible-Free-KJV-Guide"
+ },
+ "id": "V20",
+ "voice": "af_heart"
+}

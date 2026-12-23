@@ -1,0 +1,219 @@
+{
+ "format": "popup",
+ "slug": "five-reminders-god-gave",
+ "title": "5 Reminders God Gave Because We Forget",
+ "hook_title": [
+  "God knows we forget.",
+  "So He gave reminders."
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. A paper hand is not used. Show a big red string bow tied on a peg in the centre, with five small tags around it: BOW, STONES, BLUE, DOOR, BREAD."
+  },
+  {
+   "head": "A rainbow",
+   "kicker": "LOOK UP",
+   "tent": [
+    "Genesis 9:13",
+    "THE BOW IN THE CLOUD"
+   ],
+   "scene": "Wide paper rainbow of 6 bands growing from left to right over the ark on a green mountain, clouds each side.",
+   "kjv": [
+    [
+     "Genesis",
+     9,
+     13,
+     "I do set my bow in the cloud"
+    ]
+   ]
+  },
+  {
+   "head": "Twelve stones",
+   "kicker": "LOOK DOWN",
+   "tent": [
+    "Joshua 4:6",
+    "WHAT MEAN YE BY THESE STONES?"
+   ],
+   "scene": "Jordan river behind. Twelve stones drop into a stack one by one, finishing on the cue \"stones\".",
+   "kjv": [
+    [
+     "Joshua",
+     4,
+     6,
+     "What mean ye by these stones?"
+    ]
+   ]
+  },
+  {
+   "head": "A blue thread",
+   "kicker": "LOOK CLOSE",
+   "tent": [
+    "Numbers 15:38",
+    "A RIBBAND OF BLUE"
+   ],
+   "scene": "The edge of a cream robe hanging on a line, with tassels and one bright blue ribbon that waves.",
+   "kjv": [
+    [
+     "Numbers",
+     15,
+     38,
+     "a ribband of blue"
+    ]
+   ]
+  },
+  {
+   "head": "A doorpost",
+   "kicker": "LOOK HOME",
+   "tent": [
+    "Deuteronomy 6:9",
+    "ON THE POSTS OF THY HOUSE"
+   ],
+   "scene": "Front of a small stone house with an open wooden door and lamp light inside. Lines of writing appear on the posts on the cue \"write\".",
+   "kjv": [
+    [
+     "Deuteronomy",
+     6,
+     9,
+     "write them upon the posts of thy house"
+    ]
+   ]
+  },
+  {
+   "head": "Bread",
+   "kicker": "REMEMBER ME",
+   "tent": [
+    "Luke 22:19",
+    "IN REMEMBRANCE OF ME"
+   ],
+   "scene": "A table with a broken loaf and a cup, warm window light behind. The loaf separates into two halves on the cue \"remembrance\".",
+   "kjv": [
+    [
+     "Luke",
+     22,
+     19,
+     "this do in remembrance of me"
+    ]
+   ]
+  }
+ ],
+ "recap": {
+  "head": "Save this.",
+  "rows": [
+   [
+    "A rainbow",
+    "Genesis 9:13",
+    "#7a4a67"
+   ],
+   [
+    "12 stones",
+    "Joshua 4:6",
+    "#75876a"
+   ],
+   [
+    "Blue thread",
+    "Numbers 15:38",
+    "#37477f"
+   ],
+   [
+    "Doorposts",
+    "Deuteronomy 6:9",
+    "#c4513f"
+   ],
+   [
+    "Bread",
+    "Luke 22:19",
+    "#b98a33"
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "say": "God knows we forget. | So He gave His people reminders.",
+   "show": [
+    "",
+    ""
+   ]
+  },
+  {
+   "say": "A rainbow. | I do set my bow in the cloud.",
+   "show": [
+    "",
+    "*“I do set my bow in the cloud”*"
+   ]
+  },
+  {
+   "say": "Twelve stones, | so children would ask, | what mean ye by these stones?",
+   "show": [
+    "",
+    "so children would ask,",
+    "*“What mean ye by these stones?”*"
+   ]
+  },
+  {
+   "say": "A blue thread, | that ye may look upon it | and remember.",
+   "show": [
+    "",
+    "“that ye may look upon it,",
+    "*and remember”*"
+   ]
+  },
+  {
+   "say": "Words on the doorposts. | Write them | upon the posts of thy house.",
+   "show": [
+    "",
+    "",
+    "*“upon the posts of thy house”*"
+   ]
+  },
+  {
+   "say": "And bread. | This do in remembrance of me.",
+   "show": [
+    "",
+    "*“this do in remembrance of me”*"
+   ]
+  },
+  {
+   "say": "Save this. | What reminds you of God at home?",
+   "show": [
+    "",
+    "*What reminds you of God at home?*"
+   ]
+  },
+  {
+   "say": "This free calendar puts a King James verse | on your wall every month. | The link is in my bio.",
+   "show": [
+    "A KJV verse on your wall",
+    "*every month of 2027*",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "head": "A verse on the wall",
+  "title": "2027 Photo Calendar",
+  "sub": "FREE KJV PRINTABLE  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Free 2027 Scripture Photo Calendar Printable | KJV Bible Verse Calendar",
+  "url": "https://pathoftheheart.gumroad.com/l/2027-Scripture-Photo-Calendar-Printable-Free",
+  "price": "free",
+  "pdf_repo": "files/gumroad/2027-Scripture-Photo-Calendar-Printable-Free/2027-Scripture-Photo-Calendar-US-Letter.pdf",
+  "pdf_search": "2027 Scripture Photo Calendar US Letter",
+  "pages": [
+   1,
+   2
+  ]
+ },
+ "post": {
+  "yt_title": "5 Reminders God Gave Because We Forget #shorts",
+  "first_comment": "What reminds you of God at home?",
+  "pin_title": "5 Reminders God Gave in the Bible (KJV) + Free 2027 Scripture Calendar",
+  "pin_desc": "A rainbow, twelve stones, a blue thread, words on the doorposts and bread. God gave His people things to look at so they would remember. Add one to your wall with a free 2027 KJV scripture calendar. #scripturecalendar #2027calendar #kjv #christianhome #freeprintable",
+  "board_id": "511580907611720287",
+  "yt_description": "A rainbow, twelve stones, a blue thread, words on the doorposts and bread. Five things God told His people to look at and remember.\n\nFree printable: Free 2027 Scripture Photo Calendar Printable | KJV Bible Verse Calendar. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/2027-Scripture-Photo-Calendar-Printable-Free\n\n#shorts #scripturecalendar #2027calendar #kjv #christianhome #freeprintable",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/2027-Scripture-Photo-Calendar-Printable-Free"
+ },
+ "id": "V16",
+ "voice": "af_heart"
+}

@@ -1,0 +1,219 @@
+{
+ "format": "highlight",
+ "slug": "ask-seek-knock-first-letters",
+ "title": "The First Letters of Ask, Seek, Knock",
+ "passage": {
+  "book": "Matthew",
+  "file": "Matthew",
+  "parts": [
+   {
+    "chapter": 7,
+    "verses": "7-8",
+    "title": "MATTHEW 7"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "ask",
+   "chapter": 7,
+   "verse": 7,
+   "find": "Ask",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "seek",
+   "chapter": 7,
+   "verse": 7,
+   "find": "seek",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "knock",
+   "chapter": 7,
+   "verse": 7,
+   "find": "knock",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "every",
+   "chapter": 7,
+   "verse": 8,
+   "find": "every one",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "rec",
+   "chapter": 7,
+   "verse": 8,
+   "find": "receiveth",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "find",
+   "chapter": 7,
+   "verse": 8,
+   "find": "findeth",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "open",
+   "chapter": 7,
+   "verse": 8,
+   "find": "opened",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "ask",
+   "to": "knock",
+   "color": "blue",
+   "text": "your|part",
+   "cue": "hands"
+  },
+  {
+   "from": "every",
+   "to": "open",
+   "color": "green",
+   "text": "His|part",
+   "cue": "His"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Here is an easy way to remember | what Jesus said about prayer.",
+   "show": [
+    "An easy way/to remember",
+    "what *Jesus* said/about prayer."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Ask. | Seek. | Knock.",
+   "show": [
+    "{blue:A}sk",
+    "{blue:S}eek",
+    "{blue:K}nock"
+   ],
+   "mark": [
+    [
+     "ask",
+     "Ask"
+    ],
+    [
+     "seek",
+     "Seek"
+    ],
+    [
+     "knock",
+     "Knock"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Now read only the first letters. | They spell ask.",
+   "show": [
+    "Now read only/the *first letters.*",
+    "{blue:A · S · K}"
+   ],
+   "focus": [
+    "ask",
+    "seek",
+    "knock"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "And here is the promise. | Every one that asketh receiveth. | He that seeketh findeth. | And it shall be opened.",
+   "show": [
+    "And here is/the *promise.*",
+    "“{green:every one} that/asketh {green:receiveth}”",
+    "“he that seeketh/{green:findeth}”",
+    "“it shall be {green:opened}”"
+   ],
+   "mark": [
+    [
+     "every",
+     "Every"
+    ],
+    [
+     "rec",
+     "receiveth"
+    ],
+    [
+     "find",
+     "findeth"
+    ],
+    [
+     "open",
+     "opened"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "First your voice. | Then your feet. | Then your hands on the door. | And the answer is always His.",
+   "show": [
+    "First your *voice.*",
+    "Then your *feet.*",
+    "Then your *hands*/on the door.",
+    "The answer/is {green:His.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free seven day prayer challenge | walks you through ask, seek and knock.",
+   "show": [
+    "*Free* 7-day/prayer challenge",
+    "ask, seek and knock"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "What are you asking for this week? | The link is in my bio.",
+   "show": [
+    "What are *you*/asking for this week?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "7-Day Prayer Challenge",
+  "sub": "ask, seek, knock"
+ },
+ "product": {
+  "name": "7-Day Bible Prayer Challenge (KJV) | Ask, Seek, Knock",
+  "url": "https://pathoftheheart.gumroad.com/l/7-Day-Bible-Prayer-Challenge",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "7-Day Bible Prayer Challenge",
+  "pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "post": {
+  "yt_title": "Read the First Letters of Ask, Seek, Knock #shorts",
+  "first_comment": "What are you asking for this week?",
+  "pin_title": "Ask Seek Knock Bible Study: An Easy Way to Remember Matthew 7:7 (KJV)",
+  "pin_desc": "The first letters of ask, seek and knock spell \"ask.\" Mark Matthew 7:7-8 in two colors and see your part and His part. Then try the free 7-day KJV prayer challenge. #askseekknock #matthew77 #howtopray #kjv #prayerchallenge",
+  "board_id": "511580907611711058",
+  "yt_description": "Ask, seek, knock. In English the first letters spell ask. A simple way to remember Matthew 7:7-8 when you do not know how to pray.\n\nFree printable: 7-Day Bible Prayer Challenge (KJV) | Ask, Seek, Knock. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/7-Day-Bible-Prayer-Challenge\n\n#shorts #askseekknock #matthew77 #howtopray #kjv #prayerchallenge",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/7-Day-Bible-Prayer-Challenge"
+ },
+ "id": "V09",
+ "voice": "af_bella"
+}

@@ -1,0 +1,238 @@
+{
+ "format": "highlight",
+ "slug": "peace-of-god-god-of-peace",
+ "title": "The Peace of God and the God of Peace",
+ "passage": {
+  "book": "Philippians",
+  "file": "Philippians",
+  "parts": [
+   {
+    "chapter": 4,
+    "verses": "7-9",
+    "title": "PHILIPPIANS 4"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "pog",
+   "chapter": 4,
+   "verse": 7,
+   "find": "the peace of God",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "gop",
+   "chapter": 4,
+   "verse": 9,
+   "find": "the God of peace",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "t1",
+   "chapter": 4,
+   "verse": 8,
+   "find": "true",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "t2",
+   "chapter": 4,
+   "verse": 8,
+   "find": "honest",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "t3",
+   "chapter": 4,
+   "verse": 8,
+   "find": "just",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "t4",
+   "chapter": 4,
+   "verse": 8,
+   "find": "pure",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "t5",
+   "chapter": 4,
+   "verse": 8,
+   "find": "lovely",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "t6",
+   "chapter": 4,
+   "verse": 8,
+   "find": "good report",
+   "occ": 1,
+   "color": "orange"
+  }
+ ],
+ "notes": [
+  {
+   "from": "t1",
+   "to": "t6",
+   "color": "orange",
+   "text": "think|on|these",
+   "cue": "think"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Two phrases in Philippians four | look almost the same. | They are not.",
+   "show": [
+    "Two phrases in/*Philippians 4*",
+    "look almost the same.",
+    "*They are not.*"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Verse seven. | The peace of God.",
+   "show": [
+    "Verse 7",
+    "“{blue:the peace of God}”"
+   ],
+   "mark": [
+    [
+     "pog",
+     "The"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Verse nine. | The God of peace.",
+   "show": [
+    "Verse 9",
+    "“{green:the God of peace}”"
+   ],
+   "mark": [
+    [
+     "gop",
+     "The"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "First, His peace. | Then, God Himself.",
+   "show": [
+    "First, {blue:His peace.}",
+    "Then, {green:God Himself.}"
+   ],
+   "focus": [
+    "pog",
+    "gop"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "And what sits in between? | Whatsoever things are true. | Honest. | Just. | Pure. | Lovely. | Of good report.",
+   "show": [
+    "And what sits/*in between?*",
+    "Things that are {orange:true}",
+    "{orange:honest}",
+    "{orange:just}",
+    "{orange:pure}",
+    "{orange:lovely}",
+    "of {orange:good report}"
+   ],
+   "mark": [
+    [
+     "t1",
+     "true"
+    ],
+    [
+     "t2",
+     "Honest"
+    ],
+    [
+     "t3",
+     "Just"
+    ],
+    [
+     "t4",
+     "Pure"
+    ],
+    [
+     "t5",
+     "Lovely"
+    ],
+    [
+     "t6",
+     "good"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Six things to think on, | right between His peace | and His presence.",
+   "show": [
+    "*Six things*/to {orange:think} on,",
+    "between {blue:His peace}",
+    "and {green:His presence.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "These twenty free verse cards | help you let go of one thought | and choose another.",
+   "show": [
+    "*20 free* verse cards",
+    "Let go of one thought",
+    "and *choose* another"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Which of the six do you need today? | The link is in my bio.",
+   "show": [
+    "Which of the six/do *you* need today?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "20 FREE KJV CARDS",
+  "title": "Let Go &amp; Choose",
+  "sub": "print, cut and keep close"
+ },
+ "product": {
+  "name": "Let Go & Choose: 20 KJV Bible Verse Cards to Renew Your Mind",
+  "url": "https://pathoftheheart.gumroad.com/l/Let-Go-and-Choose-FREE-20-KJV-Verse-Cards",
+  "price": "free",
+  "pdf_repo": "files/gumroad/Let-Go-and-Choose-FREE-20-KJV-Verse-Cards.pdf",
+  "pdf_search": "Let Go and Choose KJV Verse Cards",
+  "pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "post": {
+  "yt_title": "\"Peace of God\" or \"God of Peace\"? Philippians 4 Has Both #shorts",
+  "first_comment": "Which one do you need today: true, honest, just, pure, lovely, or of good report?",
+  "pin_title": "Philippians 4:8 Bible Study: What to Think On When You Worry (KJV)",
+  "pin_desc": "The peace of God in verse 7, the God of peace in verse 9, and six things to think on in between. Mark them in your Bible, then print 20 free KJV verse cards to help renew your mind. #philippians48 #renewyourmind #kjv #bibleversecards #biblestudy",
+  "board_id": "511580907611719063",
+  "yt_description": "Philippians 4:7 gives you the peace of God. Verse 9 gives you the God of peace. In between are six things to think on.\n\nFree printable: Let Go & Choose: 20 KJV Bible Verse Cards to Renew Your Mind. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Let-Go-and-Choose-FREE-20-KJV-Verse-Cards\n\n#shorts #philippians48 #renewyourmind #kjv #bibleversecards #biblestudy",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Let-Go-and-Choose-FREE-20-KJV-Verse-Cards"
+ },
+ "id": "V06",
+ "voice": "af_bella"
+}

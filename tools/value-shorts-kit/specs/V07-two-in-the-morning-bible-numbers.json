@@ -1,0 +1,226 @@
+{
+ "format": "popup",
+ "slug": "two-in-the-morning-bible-numbers",
+ "title": "5 Bible Numbers for 2 AM",
+ "hook_title": [
+  "It is 2 in the morning.",
+  "Who do you call?"
+ ],
+ "scenes": [
+  {
+   "head": "",
+   "scene": "Hook. A bedside table at night: a big vintage rotary phone in the centre, a clock showing 2:00, a small lamp, moon and stars behind. The phone receiver rocks gently."
+  },
+  {
+   "head": "Afraid?",
+   "kicker": "CALL",
+   "tent": [
+    "Isaiah 41:10",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Small sheltering tent under a stormy teal sky, with large protective wings of light behind it. Rain on threads.",
+   "kjv": [
+    [
+     "Isaiah",
+     41,
+     10,
+     "Fear thou not; for I am with thee"
+    ]
+   ]
+  },
+  {
+   "head": "Overwhelmed?",
+   "kicker": "CALL",
+   "tent": [
+    "Psalm 61:2",
+    "KING JAMES VERSION"
+   ],
+   "scene": "High waves moving across the front. A tall rock rises out of the water on the cue \"rock\", with a warm light on top.",
+   "kjv": [
+    [
+     "Psalms",
+     61,
+     2,
+     "lead me to the rock that is higher than I"
+    ]
+   ]
+  },
+  {
+   "head": "Tired?",
+   "kicker": "CALL",
+   "tent": [
+    "Matthew 11:28",
+    "KING JAMES VERSION"
+   ],
+   "scene": "A heavy sack set down beside a dusty road, next to a shady tree with a bench and a water jar. The sack drops on the cue \"come\".",
+   "kjv": [
+    [
+     "Matthew",
+     11,
+     28,
+     "Come unto me"
+    ]
+   ]
+  },
+  {
+   "head": "Confused?",
+   "kicker": "CALL",
+   "tent": [
+    "Proverbs 3:5",
+    "KING JAMES VERSION"
+   ],
+   "scene": "A signpost at a crossroads with three blank arms spinning. On the cue \"trust\" they stop and one path lights up to the hills.",
+   "kjv": [
+    [
+     "Proverbs",
+     3,
+     5,
+     "Trust in the LORD with all thine heart"
+    ]
+   ]
+  },
+  {
+   "head": "Hopeless?",
+   "kicker": "CALL",
+   "tent": [
+    "Romans 15:13",
+    "KING JAMES VERSION"
+   ],
+   "scene": "Dark field, then sunrise with big rays, and paper flowers opening one by one on the cue \"fill\".",
+   "kjv": [
+    [
+     "Romans",
+     15,
+     13,
+     "the God of hope fill you with all joy"
+    ]
+   ]
+  }
+ ],
+ "recap": {
+  "head": "Save these numbers.",
+  "rows": [
+   [
+    "Afraid",
+    "Isaiah 41:10",
+    "#2f7a78"
+   ],
+   [
+    "Overwhelmed",
+    "Psalm 61:2",
+    "#4f7ea3"
+   ],
+   [
+    "Tired",
+    "Matthew 11:28",
+    "#7a4a67"
+   ],
+   [
+    "Confused",
+    "Proverbs 3:5",
+    "#c4513f"
+   ],
+   [
+    "Hopeless",
+    "Romans 15:13",
+    "#b98a33"
+   ]
+  ]
+ },
+ "beats": [
+  {
+   "say": "It is two in the morning. | Who do you call?",
+   "show": [
+    "",
+    ""
+   ]
+  },
+  {
+   "say": "Afraid? | Isaiah forty one ten. | Fear thou not, | for I am with thee.",
+   "show": [
+    "",
+    "",
+    "“Fear thou not;",
+    "*for I am with thee”*"
+   ]
+  },
+  {
+   "say": "Overwhelmed? | Psalm sixty one two. | Lead me to the rock | that is higher than I.",
+   "show": [
+    "",
+    "",
+    "“Lead me to the rock",
+    "*that is higher than I”*"
+   ]
+  },
+  {
+   "say": "Tired? | Matthew eleven twenty eight. | Come unto me.",
+   "show": [
+    "",
+    "",
+    "*“Come unto me”*"
+   ]
+  },
+  {
+   "say": "Confused? | Proverbs three five. | Trust in the Lord | with all thine heart.",
+   "show": [
+    "",
+    "",
+    "“Trust in the LORD",
+    "*with all thine heart”*"
+   ]
+  },
+  {
+   "say": "Hopeless? | Romans fifteen thirteen. | The God of hope | fill you with all joy.",
+   "show": [
+    "",
+    "",
+    "“the God of hope",
+    "*fill you with all joy”*"
+   ]
+  },
+  {
+   "say": "Save these numbers. | Someone you love may need one.",
+   "show": [
+    "",
+    "*Someone you love may need one.*"
+   ]
+  },
+  {
+   "say": "All ten numbers are on one free page. | The link is in my bio.",
+   "show": [
+    "All 10 numbers on one page",
+    "*The link is in my bio.*"
+   ]
+  }
+ ],
+ "cta": {
+  "head": "10 numbers, 1 page",
+  "title": "Bible Emergency Numbers",
+  "sub": "FREE PRINTABLE  ·  LINK IN MY BIO"
+ },
+ "product": {
+  "name": "Free Bible Emergency Numbers Printable Pack (KJV)",
+  "url": "https://pathoftheheart.gumroad.com/l/Free-Bible-Emergency-Numbers-Printable",
+  "price": "free",
+  "pdf_repo": "files/gumroad/Bible-Emergency-Numbers-FREE-Pack.pdf",
+  "pdf_search": "Bible Emergency Numbers FREE Pack",
+  "pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "post": {
+  "yt_title": "5 Bible \"Numbers\" to Call at 2 AM (KJV) #shorts",
+  "first_comment": "Which number do you need tonight?",
+  "pin_title": "Bible Emergency Numbers: 5 KJV Verses for 2 AM",
+  "pin_desc": "Afraid, overwhelmed, tired, confused or hopeless? Save these 5 Bible emergency numbers from the King James Version, then print the free one-page list of 10 for your fridge or your Bible. #bibleemergencynumbers #bibleversesforanxiety #kjv #freeprintable #christianwomen",
+  "board_id": "511580907611700256",
+  "yt_description": "Afraid: Isaiah 41:10. Overwhelmed: Psalm 61:2. Tired: Matthew 11:28. Confused: Proverbs 3:5. Hopeless: Romans 15:13. Save them before you need them.\n\nFree printable: Free Bible Emergency Numbers Printable Pack (KJV). The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Free-Bible-Emergency-Numbers-Printable\n\n#shorts #bibleemergencynumbers #bibleversesforanxiety #kjv #freeprintable #christianwomen",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Free-Bible-Emergency-Numbers-Printable"
+ },
+ "id": "V07",
+ "voice": "af_heart"
+}

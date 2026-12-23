@@ -1,0 +1,228 @@
+{
+ "format": "highlight",
+ "slug": "no-hope-to-hope-in-four-verses",
+ "title": "From No Hope to Hope in Four Verses",
+ "passage": {
+  "book": "Lamentations",
+  "file": "Lamentations",
+  "parts": [
+   {
+    "chapter": 3,
+    "verses": "17-23",
+    "title": "LAMENTATIONS 3"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "gone",
+   "chapter": 3,
+   "verse": 18,
+   "find": "my hope is perished",
+   "occ": 1,
+   "color": "pink"
+  },
+  {
+   "id": "have",
+   "chapter": 3,
+   "verse": 21,
+   "find": "have I hope",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "recall",
+   "chapter": 3,
+   "verse": 21,
+   "find": "I recall",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "merc",
+   "chapter": 3,
+   "verse": 22,
+   "find": "mercies",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "new",
+   "chapter": 3,
+   "verse": 23,
+   "find": "new every morning",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "faith",
+   "chapter": 3,
+   "verse": 23,
+   "find": "faithfulness",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "gone",
+   "to": "gone",
+   "color": "pink",
+   "text": "no|hope",
+   "cue": "waiting"
+  },
+  {
+   "from": "recall",
+   "to": "faith",
+   "color": "green",
+   "text": "he|told|himself",
+   "cue": "telling"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "In four verses, this man goes | from no hope, to hope. | What happened in between?",
+   "show": [
+    "In *four verses*/this man goes",
+    "from no hope, *to hope.*",
+    "What happened/in between?"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Verse eighteen. | My hope is perished.",
+   "show": [
+    "Verse 18",
+    "“My {pink:hope is perished}”"
+   ],
+   "mark": [
+    [
+     "gone",
+     "hope"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Three verses later. | Therefore have I hope.",
+   "show": [
+    "Three verses later",
+    "“Therefore {green:have I hope}”"
+   ],
+   "mark": [
+    [
+     "have",
+     "have"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Did his trouble end? | No. | The city was still in ruins.",
+   "show": [
+    "Did his trouble end?",
+    "No.",
+    "The city was still/in ruins."
+   ],
+   "focus": [
+    "gone",
+    "have"
+   ],
+   "dark": true
+  },
+  {
+   "act": "mark",
+   "say": "Only one thing changed. | This I recall to my mind.",
+   "show": [
+    "Only *one thing* changed.",
+    "“This {blue:I recall}/to my mind”"
+   ],
+   "mark": [
+    [
+     "recall",
+     "I"
+    ]
+   ],
+   "light": true
+  },
+  {
+   "act": "mark",
+   "say": "The Lord's mercies. | New every morning. | Great is thy faithfulness.",
+   "show": [
+    "The LORD’s {green:mercies.}",
+    "{green:New} every morning.",
+    "Great is/thy {green:faithfulness.}"
+   ],
+   "mark": [
+    [
+     "merc",
+     "mercies"
+    ],
+    [
+     "new",
+     "New"
+    ],
+    [
+     "faith",
+     "faithfulness"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "He stopped waiting to feel hopeful, | and started telling himself | what he knew about God.",
+   "show": [
+    "He stopped waiting/to feel hopeful,",
+    "and started/telling himself",
+    "what he *knew*/about God."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "That is what a journal page is for. | This one is free to print.",
+   "show": [
+    "That is what a/journal page is for.",
+    "*Free* to print."
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "What do you need to recall today? | The link is in my bio.",
+   "show": [
+    "What do *you* need/to recall today?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "Bible Study Journal",
+  "sub": "for women"
+ },
+ "product": {
+  "name": "Free Bible Study Journal for Women",
+  "url": "https://pathoftheheart.gumroad.com/l/free-bible-study-journal",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "Bible Study Journal for Women",
+  "pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "post": {
+  "yt_title": "From No Hope to Hope in 4 Verses (Lamentations 3) #shorts",
+  "first_comment": "What do you need to recall today? One line is enough.",
+  "pin_title": "Lamentations 3 Bible Study: How He Went From No Hope to Hope (KJV)",
+  "pin_desc": "His trouble did not end, but his hope came back. Mark Lamentations 3:18-23 with three colors and see the one thing that changed. Then print a free Bible study journal page and write down what you know about God. #lamentations3 #biblejournaling #kjv #biblestudy #hope",
+  "board_id": "511580907611495024",
+  "yt_description": "In Lamentations 3:18 his hope is perished. By verse 21 he has hope again, and the city is still in ruins. The only thing that changed is what he recalled.\n\nFree printable: Free Bible Study Journal for Women. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/free-bible-study-journal\n\n#shorts #lamentations3 #biblejournaling #kjv #biblestudy #hope",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/free-bible-study-journal"
+ },
+ "id": "V02",
+ "voice": "af_bella"
+}

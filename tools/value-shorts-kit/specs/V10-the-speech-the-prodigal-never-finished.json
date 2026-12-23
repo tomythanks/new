@@ -1,0 +1,228 @@
+{
+ "format": "highlight",
+ "slug": "the-speech-the-prodigal-never-finished",
+ "title": "The Speech the Prodigal Never Finished",
+ "passage": {
+  "book": "Luke",
+  "file": "Luke",
+  "parts": [
+   {
+    "chapter": 15,
+    "verses": "18-22",
+    "title": "LUKE 15"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "hired",
+   "chapter": 15,
+   "verse": 19,
+   "find": "make me as one of",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "saw",
+   "chapter": 15,
+   "verse": 20,
+   "find": "saw him",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "comp",
+   "chapter": 15,
+   "verse": 20,
+   "find": "compassion",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "ran",
+   "chapter": 15,
+   "verse": 20,
+   "find": "ran",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "fell",
+   "chapter": 15,
+   "verse": 20,
+   "find": "fell on his neck",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "kiss",
+   "chapter": 15,
+   "verse": 20,
+   "find": "kissed him",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "robe",
+   "chapter": 15,
+   "verse": 22,
+   "find": "the best robe",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "hired",
+   "to": "hired",
+   "color": "orange",
+   "text": "his|plan",
+   "cue": "servant"
+  },
+  {
+   "from": "saw",
+   "to": "robe",
+   "color": "blue",
+   "text": "his|father",
+   "cue": "father"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "The prodigal son practiced a speech. | He never got to finish it.",
+   "show": [
+    "The prodigal son/*practiced* a speech.",
+    "He never got/to *finish* it."
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "This was the last line. | Make me as one of thy hired servants.",
+   "show": [
+    "This was the last line.",
+    "“{orange:make me as one of}/thy hired servants”"
+   ],
+   "mark": [
+    [
+     "hired",
+     "Make"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Now watch his father. | He saw him. | Had compassion. | Ran. | Fell on his neck. | And kissed him.",
+   "show": [
+    "Now watch his *father.*",
+    "{blue:saw him}",
+    "had {blue:compassion}",
+    "{blue:ran}",
+    "{blue:fell on his neck}",
+    "and {blue:kissed him}"
+   ],
+   "mark": [
+    [
+     "saw",
+     "saw"
+    ],
+    [
+     "comp",
+     "compassion"
+    ],
+    [
+     "ran",
+     "Ran"
+    ],
+    [
+     "fell",
+     "Fell"
+    ],
+    [
+     "kiss",
+     "kissed"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "Five things. | And the son has not said one word yet.",
+   "show": [
+    "*Five* things.",
+    "And the son has not/said *one word* yet."
+   ],
+   "focus": [
+    "saw",
+    "kiss"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Then he starts his speech, | and his father calls for the best robe.",
+   "show": [
+    "Then he starts/his speech,",
+    "and his father calls/for {green:the best robe.}"
+   ],
+   "mark": [
+    [
+     "robe",
+     "the"
+    ]
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "The line about being a servant | is never spoken. | His father got there first.",
+   "show": [
+    "The {orange:servant} line",
+    "is *never spoken.*",
+    "His {blue:father}/got there first."
+   ]
+  },
+  {
+   "act": "page",
+   "say": "This free reading plan | is all about God, our Father.",
+   "show": [
+    "*Free* reading plan",
+    "God, Our Father"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Who needs to hear this today? | The link is in my bio.",
+   "show": [
+    "Who needs/to hear this today?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE KJV PRINTABLE",
+  "title": "God, Our Father",
+  "sub": "Bible reading plan"
+ },
+ "product": {
+  "name": "Free God, Our Father Bible Reading Plan | KJV Printable Study Bundle",
+  "url": "https://pathoftheheart.gumroad.com/l/God-Our-Father-FREE-Bible-Reading-Plan",
+  "price": "free",
+  "pdf_repo": null,
+  "pdf_search": "God Our Father Bible Reading Plan",
+  "pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "post": {
+  "yt_title": "The Prodigal Son Never Finished His Speech #shorts",
+  "first_comment": "Who needs to hear this today?",
+  "pin_title": "Prodigal Son Bible Study: The Line He Never Got to Say (Luke 15 KJV)",
+  "pin_desc": "He practiced a speech, and his father got there first. Mark what the father does in Luke 15:20 and find the line the prodigal son never says. Free God, Our Father Bible reading plan included. #prodigalson #luke15 #godthefather #kjv #biblestudy",
+  "board_id": "511580907611722752",
+  "yt_description": "He planned to say \"make me as one of thy hired servants\" (Luke 15:19). Compare verse 21. His father sees, has compassion, runs, embraces and kisses him before he says a word.\n\nFree printable: Free God, Our Father Bible Reading Plan | KJV Printable Study Bundle. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/God-Our-Father-FREE-Bible-Reading-Plan\n\n#shorts #prodigalson #luke15 #godthefather #kjv #biblestudy",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/God-Our-Father-FREE-Bible-Reading-Plan"
+ },
+ "id": "V10",
+ "voice": "af_bella"
+}

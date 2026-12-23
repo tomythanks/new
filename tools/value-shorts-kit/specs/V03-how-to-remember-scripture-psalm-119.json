@@ -1,0 +1,214 @@
+{
+ "format": "highlight",
+ "slug": "how-to-remember-scripture-psalm-119",
+ "title": "The Order for Remembering Scripture",
+ "passage": {
+  "book": "The Psalms",
+  "file": "Psalms",
+  "parts": [
+   {
+    "chapter": 119,
+    "verses": "10-16",
+    "title": "PSALM 119"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "sought",
+   "chapter": 119,
+   "verse": 10,
+   "find": "have I sought",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "hid",
+   "chapter": 119,
+   "verse": 11,
+   "find": "have I hid",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "decl",
+   "chapter": 119,
+   "verse": 13,
+   "find": "have I declared",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "rej",
+   "chapter": 119,
+   "verse": 14,
+   "find": "I have rejoiced",
+   "occ": 1,
+   "color": "blue"
+  },
+  {
+   "id": "med",
+   "chapter": 119,
+   "verse": 15,
+   "find": "I will meditate",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "del",
+   "chapter": 119,
+   "verse": 16,
+   "find": "I will delight",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "forg",
+   "chapter": 119,
+   "verse": 16,
+   "find": "I will not forget",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "sought",
+   "to": "rej",
+   "color": "blue",
+   "text": "have I",
+   "cue": "Hiding"
+  },
+  {
+   "from": "med",
+   "to": "forg",
+   "color": "green",
+   "text": "I will",
+   "cue": "forgetting"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Want to remember Scripture? | Psalm one nineteen shows you | what comes first.",
+   "show": [
+    "Want to *remember*/Scripture?",
+    "Psalm 119 shows you",
+    "what comes *first.*"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Mark what he has already done. | Have I sought. | Have I hid. | Have I declared. | I have rejoiced.",
+   "show": [
+    "Mark what he has/*already done.*",
+    "“{blue:have I sought}”",
+    "“{blue:have I hid}”",
+    "“{blue:have I declared}”",
+    "“{blue:I have rejoiced}”"
+   ],
+   "mark": [
+    [
+     "sought",
+     "Have"
+    ],
+    [
+     "hid",
+     "Have"
+    ],
+    [
+     "decl",
+     "Have"
+    ],
+    [
+     "rej",
+     "I"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Now mark what comes next. | I will meditate. | I will delight. | I will not forget.",
+   "show": [
+    "Now mark/*what comes next.*",
+    "“{green:I will meditate}”",
+    "“{green:I will delight}”",
+    "“{green:I will not forget}”"
+   ],
+   "mark": [
+    [
+     "med",
+     "I"
+    ],
+    [
+     "del",
+     "I"
+    ],
+    [
+     "forg",
+     "I"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "He does not start with | I will not forget.",
+   "show": [
+    "He does not start with",
+    "“I will not forget.”"
+   ],
+   "focus": [
+    "forg"
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Hiding the word comes first. | Not forgetting it | comes last.",
+   "show": [
+    "{blue:Hiding} the word/comes first.",
+    "{green:Not forgetting} it",
+    "comes *last.*"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "Hide It in My Heart is a full year | of King James verses to write by hand.",
+   "show": [
+    "Hide It in My Heart",
+    "a full year of *KJV*/to write by hand"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Which verse is already hidden in your heart? | The link is in my bio.",
+   "show": [
+    "Which verse is already/in *your* heart?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "KJV PRINTABLE",
+  "title": "Hide It in My Heart",
+  "sub": "2027 Scripture Writing Plan"
+ },
+ "product": {
+  "name": "Hide It in My Heart: 2027 KJV Scripture Writing Plan",
+  "url": "https://pathoftheheart.gumroad.com/l/hide-it-in-my-heart-2027-kjv-scripture-writing-plan",
+  "price": "$8.99",
+  "pdf_repo": null,
+  "pdf_search": "Hide It in My Heart 2027",
+  "pages": [1, 6, 7, 4, 5]
+ },
+ "post": {
+  "yt_title": "Want to Remember Scripture? Psalm 119 Shows the Order #shorts",
+  "first_comment": "Which verse is already hidden in your heart?",
+  "pin_title": "How to Memorize Scripture: The Order in Psalm 119 (KJV)",
+  "pin_desc": "Mark every \"have I\" and every \"I will\" in Psalm 119:10-16 and see what comes first when you want to remember Scripture. Then write a verse by hand with this 2027 KJV scripture writing plan. #scripturememory #psalm119 #kjv #scripturewriting #christianwomen",
+  "board_id": "511580907611722280",
+  "yt_description": "In Psalm 119:10-16 he says four things he has already done with the word, then three things he will do. Not forgetting comes last. Hiding it comes first.\n\nThe printable: Hide It in My Heart: 2027 KJV Scripture Writing Plan. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/hide-it-in-my-heart-2027-kjv-scripture-writing-plan\n\n#shorts #scripturememory #psalm119 #kjv #scripturewriting #christianwomen",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/hide-it-in-my-heart-2027-kjv-scripture-writing-plan"
+ },
+ "id": "V03",
+ "voice": "af_bella"
+}

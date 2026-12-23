@@ -1,0 +1,211 @@
+{
+ "format": "highlight",
+ "slug": "martha-much-many-one",
+ "title": "Martha: Much, Many, One",
+ "passage": {
+  "book": "Luke",
+  "file": "Luke",
+  "parts": [
+   {
+    "chapter": 10,
+    "verses": "39-42",
+    "title": "LUKE 10"
+   }
+  ]
+ },
+ "marks": [
+  {
+   "id": "heard",
+   "chapter": 10,
+   "verse": 39,
+   "find": "heard his word",
+   "occ": 1,
+   "color": "green"
+  },
+  {
+   "id": "cumb",
+   "chapter": 10,
+   "verse": 40,
+   "find": "cumbered",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "much",
+   "chapter": 10,
+   "verse": 40,
+   "find": "much serving",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "care",
+   "chapter": 10,
+   "verse": 41,
+   "find": "careful and troubled",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "many",
+   "chapter": 10,
+   "verse": 41,
+   "find": "many things",
+   "occ": 1,
+   "color": "orange"
+  },
+  {
+   "id": "one",
+   "chapter": 10,
+   "verse": 42,
+   "find": "one thing",
+   "occ": 1,
+   "color": "green"
+  }
+ ],
+ "notes": [
+  {
+   "from": "cumb",
+   "to": "many",
+   "color": "orange",
+   "text": "much|and|many",
+   "cue": "Much"
+  },
+  {
+   "from": "one",
+   "to": "one",
+   "color": "green",
+   "text": "one",
+   "cue": "one"
+  }
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "say": "Martha was serving Jesus Himself. | So why did He correct her?",
+   "show": [
+    "Martha was serving/*Jesus Himself.*",
+    "So why did/He *correct* her?"
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Mark these words. | Cumbered. | Much serving. | Careful and troubled. | Many things.",
+   "show": [
+    "Mark these words.",
+    "“{orange:cumbered}”",
+    "“{orange:much} serving”",
+    "“{orange:careful and troubled}”",
+    "“{orange:many} things”"
+   ],
+   "mark": [
+    [
+     "cumb",
+     "Cumbered"
+    ],
+    [
+     "much",
+     "Much"
+    ],
+    [
+     "care",
+     "Careful"
+    ],
+    [
+     "many",
+     "Many"
+    ]
+   ]
+  },
+  {
+   "act": "mark",
+   "say": "Now a second color. | One thing is needful. | And Mary? | She heard his word.",
+   "show": [
+    "Now a *second color.*",
+    "“{green:one thing} is needful”",
+    "And Mary?",
+    "She “{green:heard his word}”"
+   ],
+   "mark": [
+    [
+     "one",
+     "One"
+    ],
+    [
+     "heard",
+     "heard"
+    ]
+   ]
+  },
+  {
+   "act": "focus",
+   "say": "He never said the meal was wrong. | He said one thing | was needful.",
+   "show": [
+    "He never said/the meal was wrong.",
+    "He said *one thing*",
+    "was needful."
+   ],
+   "focus": [
+    "many",
+    "one"
+   ]
+  },
+  {
+   "act": "reveal",
+   "say": "Look at the page now. | Much. | Many. | Then, one.",
+   "show": [
+    "Look at the page now.",
+    "{orange:Much.}",
+    "{orange:Many.}",
+    "Then, {green:one.}"
+   ]
+  },
+  {
+   "act": "page",
+   "say": "These six free pages | give you a quiet place to start.",
+   "show": [
+    "*Six free* pages",
+    "a quiet place to start"
+   ]
+  },
+  {
+   "act": "cta",
+   "say": "Are you Martha or Mary this week? | The link is in my bio.",
+   "show": [
+    "Are you *Martha*/or *Mary* this week?",
+    "The link is in my bio."
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "FREE PRINTABLE",
+  "title": "6 Bible Study Pages",
+  "sub": "to start today"
+ },
+ "product": {
+  "name": "Free Bible Study Printables for Women: 6 Pages to Start Today",
+  "url": "https://pathoftheheart.gumroad.com/l/Bible-Study-Printables-for-Women",
+  "price": "free",
+  "pdf_repo": "files/gumroad/FREE-Bible-Study-Printables-for-Women.pdf",
+  "pdf_search": "FREE Bible Study Printables for Women",
+  "pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "post": {
+  "yt_title": "Why Did Jesus Correct Martha? Look at These Words #shorts",
+  "first_comment": "Are you Martha or Mary this week?",
+  "pin_title": "Mary and Martha Bible Study: Much, Many and One (Luke 10 KJV)",
+  "pin_desc": "Mark \"much\" and \"many\" in one color and \"one thing\" in another, and Luke 10 opens up. A simple Mary and Martha Bible study for busy women, with 6 free printable pages to start today. #maryandmartha #luke10 #biblestudyforwomen #kjv #freeprintable",
+  "board_id": "511580907611720287",
+  "yt_description": "Mark \"much\" and \"many\" in Luke 10:39-42, then mark \"one.\" The King James text shows you what Jesus was saying to Martha before anyone explains it.\n\nFree printable: Free Bible Study Printables for Women: 6 Pages to Start Today. The link is on my channel page.\nhttps://pathoftheheart.gumroad.com/l/Bible-Study-Printables-for-Women\n\n#shorts #maryandmartha #luke10 #biblestudyforwomen #kjv #freeprintable",
+  "pin_link": "https://pathoftheheart.gumroad.com/l/Bible-Study-Printables-for-Women"
+ },
+ "id": "V05",
+ "voice": "af_bella"
+}
