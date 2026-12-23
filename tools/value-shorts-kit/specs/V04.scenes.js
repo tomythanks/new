@@ -24,8 +24,8 @@ spread('hook',sunray('#f6e2b8','#fbf3e2','rgba(201,152,60,.30)','rgba(255,255,25
  add(.8,ridge([1.9,2.05,2.2,2.35,2.25,2.05,1.95],'#2b3a6c'),0,.06);add(.95,ext(ph,'#6a6f9c',.03),0,.1);
  [[-1.85,2.7,'#1d2c55'],[-1.35,2.2,'#253865'],[1.9,2.6,'#1d2c55']].forEach(([x,h,c],i)=>add(1.2,cypress(h,c),x,.12+i*.04,o=>{o.position.y=.6}));
  const [gcv,gx]=cv(256,256);const gg=gx.createRadialGradient(128,128,4,128,128,126);gg.addColorStop(0,'rgba(255,214,130,1)');gg.addColorStop(.35,'rgba(255,190,95,.5)');gg.addColorStop(1,'rgba(255,170,80,0)');gx.fillStyle=gg;gx.fillRect(0,0,256,256);
- const lg=new T.MeshBasicMaterial({map:new T.CanvasTexture(gcv),transparent:true,opacity:0,side:T.DoubleSide,blending:T.AdditiveBlending,depthWrite:false});
- add(1.36,new T.Mesh(new T.PlaneGeometry(4.2,3.6),lg),.35,.1,(o,t)=>{o.position.y=2.15;lg.opacity=.62*io((t-f)/.6)*(1+.06*Math.sin(t*9))});
+ const lg=new T.MeshBasicMaterial({map:new T.CanvasTexture(gcv),color:'#ff9a2e',transparent:true,opacity:0,side:T.DoubleSide,blending:T.AdditiveBlending,depthWrite:false});
+ add(1.36,new T.Mesh(new T.PlaneGeometry(4.2,3.6),lg),.35,.1,(o,t)=>{o.position.y=2.15;lg.opacity=.95*io((t-f)/.6)*(1+.06*Math.sin(t*9))});
  [[.45,1.72,.2,1],[.75,1.5,.25,1],[.55,1.98,.14,0],[.46,2.2,.09,0]].forEach(([x,y,r,on],i)=>{const m=new T.MeshBasicMaterial({color:'#6f739c',side:T.DoubleSide});add(1.3,el(r*1.35,r*.55,'#fff',.05,m),x,.2,(o,t)=>{o.position.y=y;m.color.set('#6f739c').lerp(new T.Color('#ffdf98'),on?io((t-f)/.6):.0)})});
  add(1.9,ridge([1.0,1.05,1.1,1.1,1.05,1.0,.9],'#343f70'),0,.2);
  const fl=G(flameS(.95,'#ff9d3c'),at(flameS(.62,'#ffe08a'),0,.05,.03));const l=G(lampF(1.12),at(fl,1.2,.6,.1));
