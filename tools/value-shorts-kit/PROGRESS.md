@@ -2,7 +2,6 @@
 
 - V12 | commit 92f41ac | ALREADY PUBLISHED by another session, do not post again | YouTube 6b2bf5aaf26bf60f79796e17 (2026-12-23 16:24Z, youtube.com/watch?v=x_47TupIPdk) | Pinterest 6b2bf5b676961e00adb345aa (2026-12-23 16:27Z, pin 511580838947021675)
 - V13 | commit 92f41ac | ALREADY PUBLISHED by another session, do not post again | YouTube 6b2bf5fa2e16f5e064a664ce (2026-12-23 16:25Z, youtube.com/watch?v=_zZ_rCnkpjE) | Pinterest 6b2bf605e84e713b2566d630 (2026-12-23 16:28Z, pin 511580838947021678)
-- V02 | SKIPPED: PDF "Bible_Study_Journal_for_Women_FREE_Sample" (728758 bytes on Gumroad) not found in Drive or files/gumroad
 - V01 | commit 3224cbc521c35921f6aa6b093462cf43b9943858 | YouTube 6b2bf7011355c304b4f0774e 2026-12-28T18:00Z (Dec 27 already had 2 Shorts) | Pinterest 6b2bf7021355c304b4f07757 2026-12-28T22:00Z
 - V14 | commit 198825f550caa84b1287ae315cf8bf47e553248b | YouTube 6b2bf808f0c8a3a30c6316cc 2026-12-31T18:00Z | Pinterest 6b2bf80af0c8a3a30c6316e0 2027-01-01T22:00Z
 - V15 | commit 6a12fdbc8874e126e468cc9100a72ca3b2ee103d | YouTube 6b2bf84070db32a8d424251e 2027-01-01T18:00Z | Pinterest 6b2bf84170db32a8d424252a 2027-01-02T22:00Z
@@ -13,6 +12,13 @@
 - V11 | commit b1e9254817af1bca19873ea95e17e3ce3f8435f1 | YouTube 6b2bfaf54c5e923574aaadb5 2027-01-10T18:00Z | Pinterest 6b2bfaf79da0dbe5cbd9b890 2027-01-11T22:00Z
 - V07 | commit fa421a0a1bd10e066168c2716364723860c9e5ce | YouTube 6b2bfb089da0dbe5cbd9b8e6 2027-01-06T18:00Z | Pinterest 6b2bfb09cdbc3cc2d07cee80 2027-01-07T22:00Z
 - V17 | commit fa421a0a1bd10e066168c2716364723860c9e5ce | YouTube 6b2bfb0acdbc3cc2d07cee85 2027-01-16T18:00Z | Pinterest 6b2bfb0b82d3db095f8d11cf 2027-01-17T22:00Z
-- V08, V09, V10, V18, V20, V21, V22 | SKIPPED: exact PDF not found in Drive (title search) or files/gumroad. Gumroad names and bytes: V08 Free_Finding_My_Purpose_Bible_Study_Bundle 512997; V09 7-Day-Bible-Prayer-Challenge-KJV 110716; V10 God-Our-Father-FREE-Bible-Reading-Plan 167312; V18 psalm-91-study-notes-printable 69003; V20 21-Trees-in-the-Bible-Free-KJV-Guide 168648; V21 Pray-Over-Your-Home-Free-Room-Prayer-Cards 427322; V22 Bedtime-Prayers-for-a-Grieving-Heart 106729
 - V16 | commit b039fa1a863bada295e2b8f4e2678d8cd9a91999 | YouTube 6b2bfd7e1c8f57e80e6cd820 2027-01-11T18:00Z | Pinterest 6b2bfd7fb1f3320778238c90 2027-01-12T22:00Z
 - V19 | commit b039fa1a863bada295e2b8f4e2678d8cd9a91999 | YouTube 6b2bfd8033687ad1a187ad69 2027-01-13T18:00Z | Pinterest 6b2bfd8133687ad1a187ad77 2027-01-14T22:00Z
+- V02 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcd6897cf12b2f3599ee 2026-12-30T18:00Z (Dec 28 and 29 already full) | Pinterest 6b2cbcfe58a559ee346a6e03 2026-12-31T22:00Z
+- V08 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcd7897cf12b2f3599f4 2027-01-07T18:00Z | Pinterest 6b2cbcfe32ec67a8e35f5c0b 2027-01-08T22:00Z
+- V09 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcd8544a0ee81f7b1639 2027-01-08T18:00Z | Pinterest 6b2cbcff1e63acf8ae34f7de 2027-01-09T22:00Z
+- V10 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcd91e63acf8ae34f753 2027-01-09T18:00Z | Pinterest 6b2cbd001e63acf8ae34f7f5 2027-01-10T22:00Z
+- V18 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcdaefec87f444cd2da5 2027-01-12T18:00Z | Pinterest 6b2cbd001e63acf8ae34f7fa 2027-01-13T22:00Z
+- V20 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcdcefec87f444cd2db1 2027-01-14T18:00Z | Pinterest 6b2cbd0158a559ee346a6e24 2027-01-15T22:00Z
+- V21 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcdd1e63acf8ae34f75e 2027-01-15T18:00Z | Pinterest 6b2cbd01efec87f444cd2e81 2027-01-16T22:00Z
+- V22 | commit edeba0589b59c89614f3407d5b048be96ba49bf1 | YouTube 6b2cbcdfefec87f444cd2dce 2027-01-17T18:00Z | Pinterest 6b2cbd0232ec67a8e35f5c26 2027-01-18T22:00Z
