@@ -1,5 +1,7 @@
 # Biên bản bàn giao: Book-grid motion Shorts (cập nhật 2026-12-22)
 
+**CHỈ LÀM BẢN CÓ VOICE (Tomy, 2026-12-25):** từ list kids-4-8 trở đi chỉ dựng, host và đăng `<slug>-voiceover.mp4` (bản B) cho mọi kênh. Không làm bản chỉ có nhạc (bản A). Video đã đăng hoặc đang nháp thì giữ nguyên.
+
 Đọc file này TRƯỚC khi làm list tiếp theo. Mỗi phiên làm 1 list, đúng thứ tự trong `queue.json`.
 
 ## 1. Trạng thái hiện tại
@@ -22,8 +24,8 @@
 4. Viết `<slug>.list.json` (copy cấu trúc từ list gần nhất, ví dụ `faith-fiction/`). Hook, header, end, cta, vo_hook phải KHÁC mọi list trước.
 5. prep → montage 9 cover → so với pin bằng mắt → stills → render → sheets → xem HẾT sheet.
 6. Host vào `videos/book-grid/<folder>/` + README, queue item → `review`, kiểm tra raw URL (SHA) có cùng size.
-7. Gửi Tomy 2 MP4 + bảng list + link, nhờ nghe tên tác giả. **DỪNG chờ "OK".**
-8. Sau OK: Zernio YouTube (B) + Buffer Pinterest (A) + Buffer Bluesky (B) + Buffer Substack Note (A, nháp) → queue `done` + commit → báo bảng.
+7. Gửi Tomy MP4 bản voice + bảng list + link, nhờ nghe tên tác giả. **DỪNG chờ "OK".**
+8. Sau OK: Zernio YouTube (B) + Buffer Pinterest (B) + Buffer Bluesky (B) + Buffer Substack Note (B, nháp) → queue `done` + commit → báo bảng.
 
 ## 4. Quy tắc cố định (Tomy đã chốt)
 - Theme Dads navy/rust/beige cho MỌI list: bg #E8E1D6, main #1F2D44, accent #B4562A, edge #D6CAB6, ink #282828, grey #5A5A5A.
@@ -40,7 +42,7 @@
 - Buffer org `67e512bcae35c3a518d85b0e` (Asia/Ho_Chi_Minh). `upload_asset` từ raw URL.
   - Pinterest `68677fb4acfb098c69050abd`, thumbnailOffset 1600. Board: Women `511580907611723833`, Men `511580907611723646`, Kids `511580907611723737`.
   - Bluesky `6b223a3db77058c040e1a293` (video B, không thumbnailOffset).
-  - Substack `6b0d22c38541f09ecbf24ab5`: ĐẦY → luôn `saveToDraft: true`, 20:00 ICT, video A, thumbnailOffset 1600.
+  - Substack `6b0d22c38541f09ecbf24ab5`: ĐẦY → luôn `saveToDraft: true`, 20:00 ICT, video B, thumbnailOffset 1600.
 - Slot Buffer (free = 10 scheduled/kênh), đếm ngày 2026-12-22 sau list romance: Bluesky 6/10, Pinterest 10/10 (đầy tới khi pin 2026-12-23 đăng), Substack 7/10 (một số bài cũ đã đăng sớm nên trống chỗ). Luôn `list_posts` status scheduled trước khi tạo; kênh đầy → `saveToDraft: true`, báo id nháp, không đặt nhắc nhở.
 
 ## 6. Nhạc đã dùng (đổi key + tempo mỗi list)

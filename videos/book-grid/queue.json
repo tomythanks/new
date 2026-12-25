@@ -1,5 +1,5 @@
 {
-  "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts). Theme for every list: Dads navy/rust/beige (Tomy, 2026-12-16). Version B also goes to Bluesky via Buffer, same day 21:00 ICT (Tomy, 2026-12-17).",
+  "rules": "One list per run, poh-book-grid-video skill. Take the first 'todo'; skip (mark done) if videos/book-grid/<folder>/ already has MP4s. Never remake 'done', never mix lists. blocked = list data, ISBN or cover could not be verified (reason in note). review = built, waiting for Tomy's OK. done = posted (ids in posts). Theme for every list: Dads navy/rust/beige (Tomy, 2026-12-16). Version B also goes to Bluesky via Buffer, same day 21:00 ICT (Tomy, 2026-12-17). Voiced Version B ONLY for every channel, no music-only Version A (Tomy, 2026-12-25).",
   "statuses": "todo | review | blocked | done",
   "items": [
     {
