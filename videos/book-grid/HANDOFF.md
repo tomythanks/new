@@ -37,8 +37,9 @@
 - Đăng, lên lịch, push: chỉ sau khi Tomy nói OK.
 
 ## 5. Kênh và ID
-- Zernio YouTube account: `6b2230bf4f53adde94e0cc77`. `posts_create` dùng `schedule_minutes`:
-  `echo $(( ( $(date -u -d <YYYY-MM-DD>T14:00:00Z +%s) - $(date -u +%s) ) / 60 ))` (thường ra 21:01 ICT, chấp nhận). `media_urls` = raw URL bản B, title = posts.youtube.title, content = description.
+- Zernio YouTube account: `6b2230bf4f53adde94e0cc77`. Cách gọi tool (v2, và v1 nếu connector chưa đổi): `tools/ZERNIO.md`.
+  - v2: `create_post`, `scheduledFor` = `<YYYY-MM-DD>T21:00:00+07:00`, video = raw URL bản B, title = posts.youtube.title, content = description.
+  - v1: `posts_create` với `schedule_minutes`: `echo $(( ( $(date -u -d <YYYY-MM-DD>T14:00:00Z +%s) - $(date -u +%s) ) / 60 ))` (thường ra 21:01 ICT, chấp nhận), `media_urls` = raw URL bản B.
 - Buffer org `67e512bcae35c3a518d85b0e` (Asia/Ho_Chi_Minh). `upload_asset` từ raw URL.
   - Pinterest `68677fb4acfb098c69050abd`, thumbnailOffset 1600. Board: Women `511580907611723833`, Men `511580907611723646`, Kids `511580907611723737`.
   - Bluesky `6b223a3db77058c040e1a293` (video B, không thumbnailOffset).
@@ -70,6 +71,6 @@
 - `prep` đôi khi chạy lỗi im lặng → chạy lại.
 - Classifier đôi khi chặn lệnh Bash trong `/home/user/new` lần đầu → chạy lại y hệt.
 - Push: `git fetch -q --depth=5 origin main && git rebase -q origin/main` rồi `git -c push.negotiate=true push -q origin HEAD:main`.
-- Phiên bị restart giữa lúc lên lịch → `list_posts` (Buffer) và `posts_list` (Zernio) TRƯỚC khi tạo lại, tránh đăng trùng.
+- Phiên bị restart giữa lúc lên lịch → `list_posts` (Buffer) và `list_posts` / `posts_list` (Zernio v2 / v1) TRƯỚC khi tạo lại, tránh đăng trùng.
 - Gửi MP4 cho Tomy: copy vào `.review/` trong repo đang mở (đã exclude, không commit), rồi SendUserFile. Không đưa đường dẫn /tmp.
 - Video không được commit vào repo site path-of-the-heart.

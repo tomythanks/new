@@ -18,6 +18,7 @@ Specs are finished: script, KJV marks, titles, descriptions, dates. Do not rewri
 10. Add a line to PROGRESS.md: id, commit, Zernio post ids, times. Read this file first when you resume; never redo a finished video.
 
 ## Posting
+Tool names and the exact request for Zernio v2 (and v1): `tools/ZERNIO.md`.
 - YouTube (account 6b2230bf4f53adde94e0cc77): time = schedule.youtube (UTC). Title yt_title, description yt_description, first comment first_comment if Zernio supports it, public, not made for kids, custom cover if supported.
 - Pinterest (account 6b222fe4e4987315ae23b777): time = schedule.pinterest (UTC). pin_title, pin_desc, pin_link, board_id, cover image.
 - FIRST list the scheduled and published posts. Same title or same file already there: do not post again. If that day already has 2 Shorts, use the next free day at the same hour.
