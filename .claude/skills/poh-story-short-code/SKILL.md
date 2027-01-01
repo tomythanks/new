@@ -57,7 +57,12 @@ python3 film.py render && python3 film.py mix && python3 film.py join out.mp4
 5. **Check** `work/sheet.jpg` and `work/final.jpg`: dark or flat scenes, captions covering a face or the verse, repeated expressions. Loudness near -15 LUFS, peak below -1 dB.
 6. **Show Tomy the MP4.** Say honestly where Ruth's shots repeat, that you could not hear the audio, and which seconds to listen to.
 
-## Posting (after Tomy's OK on the video)
+## Posting: once Tomy approves a video, post it to every channel, without asking again
 1. In `tomythanks/new`, add `videos/<slug>/<slug>-short.mp4` and `<slug>-cover.jpg`, commit to `main`, take the commit SHA. The video link is `https://raw.githubusercontent.com/tomythanks/new/<SHA>/videos/<slug>/<slug>-short.mp4`.
-2. YouTube through the Zernio connector, as `tools/ZERNIO.md` in that repo says. Title up to 100 characters ending in #shorts, a free POH product that fits the story in the description, category 22, not made for kids, `containsSyntheticMedia: true`.
-3. List the posts of that day first. The usual slot is 18:00 UTC (1 PM Eastern). Read the post back after creating it, and give Tomy the time in Vietnam time.
+2. **YouTube** through Zernio, as `tools/ZERNIO.md` in that repo says. Title up to 100 characters ending in #shorts, a free POH product that fits the story in the description, category 22, not made for kids, `containsSyntheticMedia: true`. List that day's posts first. Usual slot: 18:00 UTC (1 PM Eastern).
+3. **Pinterest, Substack, Bluesky** through Buffer: `upload_asset` once with the video link, then one `customScheduled` post each, 30 minutes apart after YouTube. The free plan holds 10 scheduled posts per channel: count first, and save what does not fit as a draft.
+   - Pinterest: the board that matches the theme (grown children = "Prayers for My Adult Children"), keyword title, `url` = the free Gumroad product.
+   - Substack: a short Note ending in a question, with the product link.
+   - Bluesky: under 300 characters, with the product link and one hashtag.
+   - `thumbnailOffset` = the most emotional frame, in ms. Say on each that the story is fictional, with AI pictures and voice.
+4. Check each saved post, then give Tomy one list: channel, Vietnam time.
